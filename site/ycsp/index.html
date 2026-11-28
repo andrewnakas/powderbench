@@ -32,6 +32,8 @@
     .hz .val { font-size: 1.45rem; font-weight: 700; color: var(--accent-2); line-height: 1.3; }
     .hz .rng { color: var(--muted); font-size: .75rem; }
     .pick .p6 { color: var(--muted); font-size: .85rem; margin-top: 8px; text-align: center; }
+    .pick .storm-lab { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; text-align: center; margin-top: 10px; }
+    .hz.storm { margin-top: 2px; font-weight: 600; color: var(--ink); font-size: 1rem; }
     .pick .p6 b { color: var(--ink); }
     .recent td.hit { color: var(--accent-2); font-weight: 600; }
     .recent th.obs, .recent td.obs { color: var(--ink); font-weight: 700; }
@@ -207,7 +209,7 @@
   const row = (rows, sid, h) => (rows || []).find((r) => r.station_id === sid && r.horizon_h === h);
 
   function leaguesOf(d) {
-    const out = [{ key: "yc", short: "Yellowstone Club", title: d.title, ours: d.ours || "yc-gbm", text: d.text || {},
+    const out = [{ key: "yc", short: "Yellowstone Club", title: d.title, ours: d.ours || "yc-gbm", storm: d.storm, text: d.text || {},
                    plots: d.plots, rounds: d.rounds || [], observed: d.observed, loggers: d.loggers, leaderboard: d.leaderboard }];
     const SHORT = { bb: "Bridger Bowl" };
     for (const [k, v] of Object.entries(d.leagues || {})) out.push({ key: k, short: SHORT[k] || v.title || k, ...v });
@@ -289,6 +291,13 @@
             text: r && r.p10 != null ? fmt(r.p10) + "–" + fmt(r.p90) + '"' : "" })));
       });
       card.append(hz);
+      // the storm entry: the same model unweighted, so storm days count fully
+      const storm = L.storm && rd.forecasts[L.storm];
+      if (storm && [24, 48, 72].some((h) => row(storm, p.id, h))) {
+        const sz = el("div", { class: "hz storm", title: name(L.storm) + ": tuned on every day's error in inches, so storm days count fully; nearer the totals in big storms" });
+        [24, 48, 72].forEach((h) => { const r = row(storm, p.id, h); sz.append(el("div", { text: r ? fmt(r.snowfall_in) + '"' : "–" })); });
+        card.append(el("div", { class: "storm-lab", text: "Storm model" }), sz);
+      }
       const r72 = row(ours, p.id, 72);
       if (r72 && r72.prob_6in != null)
         card.append(el("div", { class: "p6" }, "Chance of 6\"+ by " + day(rd.target_days[2], { weekday: "short" }) + ": ",
