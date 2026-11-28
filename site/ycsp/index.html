@@ -31,6 +31,10 @@
     .hz .lab { color: var(--muted); font-size: .75rem; line-height: 1.2; }
     .hz .val { font-size: 1.45rem; font-weight: 700; color: var(--accent-2); line-height: 1.3; }
     .hz .rng { color: var(--muted); font-size: .75rem; }
+    .pick .p6 { color: var(--muted); font-size: .85rem; margin-top: 8px; text-align: center; }
+    .pick .p6 b { color: var(--ink); }
+    .recent td.hit { color: var(--accent-2); font-weight: 600; }
+    .recent th.obs, .recent td.obs { color: var(--ink); font-weight: 700; }
     .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
     table.t { border-collapse: collapse; width: 100%; font-size: .9rem; }
     table.t th, table.t td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap;
@@ -55,6 +59,7 @@
     .seg button, .btnsm { background: var(--panel-2); color: var(--muted); border: 1px solid var(--line); border-radius: 8px;
                           padding: 6px 10px; font: inherit; font-size: .85rem; cursor: pointer; }
     .seg button.on { color: var(--ink); border-color: var(--accent); }
+    .seg button:disabled { opacity: .4; cursor: default; }
     .btnsm:hover, .seg button:hover { color: var(--ink); }
     .ctl { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin: 4px 0 12px; }
     .ctl .lab { color: var(--muted); font-size: .8rem; margin-right: 6px; }
@@ -255,6 +260,7 @@
       app.append(el("div", { class: "card note", text: "Round " + rounds[0].round_id + " (" + day(rounds[0].target_days[0]) +
         " on) takes forecasts until " + new Date(rounds[0].cutoff_utc).toLocaleString() + "; they show here once posted." }));
     if (rd) renderRound(app, L, rd);
+    renderRecent(app, L, rd);
     app.append(el("div", { id: "blend" }));
     drawBlender(L);
     renderLast(app, L);
@@ -279,9 +285,14 @@
         const r = row(ours, p.id, h);
         hz.append(el("div", {}, el("div", { class: "lab", text: labs[i] }),
           el("div", { class: "val", text: r ? fmt(r.snowfall_in) + '"' : "–" }),
-          el("div", { class: "rng", text: r && r.p10 != null ? fmt(r.p10) + "–" + fmt(r.p90) : "" })));
+          el("div", { class: "rng", title: "10th to 90th percentile: a 1 in 10 chance of less, and of more",
+            text: r && r.p10 != null ? fmt(r.p10) + "–" + fmt(r.p90) + '"' : "" })));
       });
       card.append(hz);
+      const r72 = row(ours, p.id, 72);
+      if (r72 && r72.prob_6in != null)
+        card.append(el("div", { class: "p6" }, "Chance of 6\"+ by " + day(rd.target_days[2], { weekday: "short" }) + ": ",
+          el("b", { text: Math.round(100 * r72.prob_6in) + "%" })));
       // every forecast for this plot
       const det = el("details", { class: "plot" }, el("summary", { text: "All forecasts" }));
       const tb = el("table", { class: "t" });
@@ -345,8 +356,8 @@
   const STATE = {};
   function stateOf(L) {
     if (STATE[L.key]) return STATE[L.key];
-    const saved = prefs.get("ycsp_blend_" + L.key) || {};
-    const s = { plot: null, scope: "plot", period: null, hz: 72, mode: "total", w: {}, show: {} , ...saved, msg: "" };
+    const saved = prefs.get("ycsp_blend2_" + L.key) || {};
+    const s = { plot: null, scope: "all", period: null, hz: 72, mode: "total", w: {}, show: {} , ...saved, msg: "" };
     if (!saved.w) {
       s.w = { [L.ours]: 100 };
       for (const t of [L.ours, "baseline-consensus", "baseline-gfs", "baseline-ecmwf"]) s.show[t] = true;
@@ -354,7 +365,7 @@
     STATE[L.key] = s;
     return s;
   }
-  const save = (L) => { const { msg, expand, ...s } = stateOf(L); prefs.set("ycsp_blend_" + L.key, s); };
+  const save = (L) => { const { msg, expand, ...s } = stateOf(L); prefs.set("ycsp_blend2_" + L.key, s); };
 
   function periodsOf(h) {
     const live = new Set(h.live || []);
@@ -876,6 +887,74 @@
       el("td", { text: name(t) }), el("td", { text: fmt(m.powder_score) }), el("td", { text: fmt(m.mae, 2) }))));
     const det = el("details", { class: "plot" }, el("summary", { text: "Scores for this round" }), el("div", { class: "scroll" }, st));
     app.append(el("div", { class: "card" }, det));
+  }
+
+  // recent rounds against what the boards show so far, before the official scoring
+  // (D+3): per plot, the observed day-1 (and 2-day) total and every forecaster's,
+  // forecasters ordered by their miss over the plots with snow data
+  function renderRecent(app, L, current) {
+    const obsOf = (pid, dt) => { const r = ((L.observed[pid] || {}).days || []).find((x) => x.date === dt); return r && r.in != null ? r : null; };
+    const truthOf = (rd, pid, h) => {
+      const days = rd.target_days.slice(0, h / 24).map((dt) => obsOf(pid, dt));
+      return days.every(Boolean) ? { in: days.reduce((a, r) => a + r.in, 0), est: days.some((r) => r.source !== TEXT.primary_source) } : null;
+    };
+    const cand = (L.rounds || []).filter((r) => r !== current && L.observed && L.plots.some((p) => truthOf(r, p.id, 24)));
+    if (!cand.length) return;
+    // the snowiest of the recent rounds first: that is where forecasts differ
+    const snow = (rd) => L.plots.reduce((a, p) => a + ((truthOf(rd, p.id, 24) || {}).in || 0), 0);
+    let pick = cand.slice().sort((a, b) => snow(b) - snow(a) || (a.round_id < b.round_id ? 1 : -1))[0];
+    let hz = 24;
+    const box = el("div", { class: "card recent" });
+    app.append(el("h2", { text: "How the forecasts did" }));
+    app.append(el("p", { class: "sub", text: "Recent rounds against the study-plot boards so far (italics: logger readings, not yet the patrol's records). " +
+      "Unofficial until the round is scored three days on. Forecasters are ordered by their average miss at these plots; the nearest to what fell is highlighted." }));
+    app.append(box);
+    const draw = () => {
+      box.replaceChildren();
+      const bar = el("div", { class: "ctl" });
+      const seg = el("div", { class: "seg" });
+      for (const r of cand.slice().sort((a, b) => (a.round_id < b.round_id ? 1 : -1))) {
+        const b = el("button", { class: r === pick ? "on" : "", text: day(r.target_days[0]) + (snow(r) > 0 ? " · " + fmt(snow(r) / L.plots.filter((p) => truthOf(r, p.id, 24)).length) + '" avg' : "") });
+        b.onclick = () => { pick = r; if (!L.plots.some((p) => truthOf(pick, p.id, hz))) hz = 24; draw(); };
+        seg.append(b);
+      }
+      const hseg = el("div", { class: "seg" });
+      for (const [h, lab] of [[24, "Day 1"], [48, "2-day total"], [72, "3-day total"]]) {
+        const ok = L.plots.some((p) => truthOf(pick, p.id, h));
+        const b = el("button", { class: hz === h ? "on" : "", text: lab });
+        if (!ok) { b.disabled = true; b.title = "Not all of these days are observed yet"; }
+        b.onclick = () => { if (ok) { hz = h; draw(); } };
+        hseg.append(b);
+      }
+      bar.append(el("span", {}, el("span", { class: "lab", text: "Round" }), seg), el("span", {}, el("span", { class: "lab", text: "Total" }), hseg));
+      box.append(bar);
+      const plots = L.plots.filter((p) => truthOf(pick, p.id, hz));
+      const T = Object.fromEntries(plots.map((p) => [p.id, truthOf(pick, p.id, hz)]));
+      const rows = [];
+      for (const [team, fr] of Object.entries(pick.forecasts)) {
+        if (team === "baseline-zeros") continue;
+        const v = plots.map((p) => { const r = row(fr, p.id, hz); return r ? r.snowfall_in : null; });
+        const errs = v.map((x, i) => (x == null ? null : Math.abs(x - T[plots[i].id].in))).filter((x) => x != null);
+        if (!errs.length) continue;
+        rows.push({ team, v, mae: errs.reduce((a, b) => a + b, 0) / errs.length, n: errs.length });
+      }
+      rows.sort((a, b) => (b.n - a.n) || (a.mae - b.mae));
+      const best = plots.map((p, i) => Math.min(...rows.filter((r) => r.v[i] != null).map((r) => Math.abs(r.v[i] - T[p.id].in))));
+      const tb = el("table", { class: "t" });
+      tb.append(el("tr", {}, el("th", { text: "Forecaster" }), ...plots.map((p) => el("th", { text: p.name })), el("th", { text: "Avg miss" })));
+      tb.append(el("tr", {}, el("td", { class: "obs", text: "Observed" }),
+        ...plots.map((p) => el("td", { class: "obs" + (T[p.id].est ? " est" : ""), text: fmt(T[p.id].in) + '"' })), el("td", { text: "" })));
+      for (const r of rows) {
+        tb.append(el("tr", r.team === OURS ? { class: "ours" } : {}, el("td", { text: name(r.team) }),
+          ...r.v.map((x, i) => el("td", { class: x != null && Math.abs(x - T[plots[i].id].in) === best[i] ? "hit" : "", text: x == null ? "–" : fmt(x) })),
+          el("td", { text: fmt(r.mae) + (r.n < plots.length ? "*" : "") })));
+      }
+      box.append(el("div", { class: "scroll" }, tb));
+      const ex = L.plots.filter((p) => !T[p.id]).map((p) => p.name);
+      box.append(el("p", { class: "note", text: "Round " + day(pick.target_days[0]) + ", " + S_hzLabel(hz) + ". " +
+        (ex.length ? "No board data yet: " + ex.join(", ") + ". " : "") + "* = missing some plots." }));
+    };
+    draw();
   }
 
   function renderObserved(app, L) {
