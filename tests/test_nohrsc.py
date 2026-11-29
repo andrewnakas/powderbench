@@ -47,7 +47,7 @@ def test_daily_assigns_days_and_flags(monkeypatch):
         ("e", "E", 45.0, -111.0, 5000, "2026-01-11 14:00", 60.0, 24.0),  # implausible
         ("f", "F", 45.0, -111.0, 5000, "2026-01-11 14:00", 9.0, 6.0),  # 6 h report ignored
     ], columns=nohrsc.COLS)
-    monkeypatch.setattr(nohrsc, "fetch_reports", lambda b, e: raw)
+    monkeypatch.setattr(nohrsc, "fetch_reports", lambda b, e, ids=None: raw)
     ids = [f"{x}:MT:NOHRSC" for x in "abcdef"]
     out = nohrsc.daily(ids, date(2026, 1, 10), date(2026, 1, 10), {i: MST for i in ids}).set_index("station_id")
     assert out.loc["a:MT:NOHRSC", "snow24"] == 5.0 and out.loc["b:MT:NOHRSC", "snow24"] == 3.0

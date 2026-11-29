@@ -121,10 +121,18 @@ def fetch_file(day: date) -> pd.DataFrame:
     return df
 
 
-def fetch_reports(begin: date, end: date) -> pd.DataFrame:
-    """Every report received from `begin` 00 UTC to `end` 00 UTC + 1 day."""
-    frames = [fetch_file(begin + timedelta(days=i)) for i in range((end - begin).days + 2)]
-    frames = [f for f in frames if len(f)]
+def fetch_reports(begin: date, end: date, ids: set[str] | None = None) -> pd.DataFrame:
+    """Every 24 h report received from `begin` 00 UTC to `end` 00 UTC + 1 day
+    (only those of `ids` when given: each file is filtered as it is read, so a
+    long history stays small)."""
+    frames = []
+    for i in range((end - begin).days + 2):
+        f = fetch_file(begin + timedelta(days=i))
+        f = f[f["duration_h"] == 24]
+        if ids is not None:
+            f = f[f["id"].isin(ids)]
+        if len(f):
+            frames.append(f)
     if not frames:
         return pd.DataFrame(columns=COLS)
     return pd.concat(frames, ignore_index=True).drop_duplicates(["id", "time_utc", "duration_h"])
@@ -145,7 +153,7 @@ def daily(station_ids: list[str], begin: date, end: date, zones: dict[str, objec
     (default: a solar offset from the report's longitude)."""
     zones = zones or {}
     by_id = {nohrsc_id(s): s for s in station_ids}
-    raw = fetch_reports(begin, end + timedelta(days=1))
+    raw = fetch_reports(begin, end + timedelta(days=1), set(by_id))
     raw = raw[(raw["duration_h"] == 24) & raw["id"].isin(by_id)]
     got: dict[tuple[str, date], list[tuple[float, float]]] = {}
     off: set[tuple[str, date]] = set()
