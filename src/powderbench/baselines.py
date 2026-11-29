@@ -279,7 +279,8 @@ def all_baselines(league: League, target_day: date, mode: str = "live") -> dict[
         CLIMO_TEAM: safe(CLIMO_TEAM, lambda: climatology.climatology_prediction(target_day, league)),
         "baseline-persistence": safe("baseline-persistence", persistence),
         "baseline-openmeteo": safe("baseline-openmeteo",
-                                   lambda: openmeteo_prediction(league, target_day, "best_match", mode)),
+                                   lambda: openmeteo_prediction(league, target_day, "best_match", mode,
+                                                                featured_only=league.openmeteo_featured_only)),
     }
     subs.update(model_baselines(league, target_day, mode))
     if mode == "live" and _in_conus(league):

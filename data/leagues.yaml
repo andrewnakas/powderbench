@@ -37,6 +37,9 @@ leagues:
     resolve_after: { days: 4, hour_utc: 16 }
     season_start_month: 10 # water year
     active_months: [10, 11, 12, 1, 2, 3, 4, 5]
+    # 2,898 stations: the Open-Meteo baseline runs on the 132 featured only,
+    # so the league adds no more Open-Meteo calls than a small league
+    openmeteo_featured_only: true
   - name: resorts-na
     label: "Resorts · North America"
     status: trial

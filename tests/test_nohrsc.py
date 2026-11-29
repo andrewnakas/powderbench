@@ -56,3 +56,13 @@ def test_daily_assigns_days_and_flags(monkeypatch):
     assert out.loc["e:MT:NOHRSC", "qc_flag"] == "implausible_jump"
     assert out.loc["f:MT:NOHRSC", "qc_flag"] == "missing"
     assert out["valid"].sum() == 2
+
+
+def test_nohrsc_league_runs_openmeteo_on_featured_only():
+    from powderbench.leagues import get_league
+    from powderbench.stations import station_ids
+
+    lg = get_league("nohrsc")
+    assert lg.openmeteo_featured_only and lg.resolve_after_days == 4
+    assert not get_league("observers").openmeteo_featured_only
+    assert 0 < len(station_ids("nohrsc", featured_only=True)) < 200 < len(station_ids("nohrsc"))
