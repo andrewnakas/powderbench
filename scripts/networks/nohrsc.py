@@ -19,6 +19,13 @@ State: the nearest GHCN-Daily station within MATCH_KM, else the CoCoRaHS id.
 Featured: per state, the FEATURED_PER_STATE snowiest within NEAR_SKI_KM of a
 ski area with 2+ lifts (the Open-Meteo baseline runs there only).
 
+Climatology pass: once `powderbench build-climatology --league nohrsc` has
+run, re-running this script keeps only stations whose climatology (built with
+the league's own day rule, so observers who read the board near noon get
+nothing) has an h24 mean on >= MIN_WINTER_DOYS of the ~90 Dec-Feb days and
+>= MIN_SEASON_IN in a mean Oct-May season, and removes the dropped stations'
+climatology rows.
+
     python scripts/networks/nohrsc.py --record /path/stats.csv --ghcnd-stations /path/ghcnd-stations.txt
 """
 
@@ -44,6 +51,8 @@ MIN_SEASON_IN = 30.0
 MATCH_KM = 3.0
 NEAR_SKI_KM = 15.0
 FEATURED_PER_STATE = 5
+CLIMO = ROOT / "data" / "climatology" / "nohrsc.csv.gz"
+MIN_WINTER_DOYS = 60
 COCORAHS = re.compile(r"(?:CAN-)?([A-Z]{2})-[A-Z]{2,3}-\d+")
 SHEF = re.compile(r"[A-Z0-9]{3,4}[A-Z]\d|[A-Z]{3,5}")
 
@@ -124,6 +133,27 @@ def main() -> int:
                 "tier": "network", "network": net, "external_id": sid,
                 "_ski": ski_km, "_snow": float(r["mean_season_in"]),
             })
+    if CLIMO.exists():
+        import pandas as pd
+
+        c = pd.read_csv(CLIMO, dtype={"station_id": str})
+        h = c.dropna(subset=["h24_mean"])
+        winter = h[(h["doy"] <= 59) | (h["doy"] >= 335)].groupby("station_id").size()
+        season = h[(h["doy"] >= 274) | (h["doy"] <= 151)].groupby("station_id")["h24_mean"].sum()
+        keep = []
+        for row in rows:
+            sid = row["station_id"]
+            if winter.get(sid, 0) < MIN_WINTER_DOYS:
+                drop("thin climatology")
+            elif season.get(sid, 0.0) < MIN_SEASON_IN:
+                drop("low snow (climatology)")
+            else:
+                row["_snow"] = float(season[sid])
+                keep.append(row)
+        rows = keep
+        kept = {r["station_id"] for r in rows}
+        if not c["station_id"].isin(kept).all():
+            c[c["station_id"].isin(kept)].to_csv(CLIMO, index=False)
     by_state: dict = {}
     for row in rows:
         if row["_ski"] <= NEAR_SKI_KM:
