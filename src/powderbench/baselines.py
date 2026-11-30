@@ -80,6 +80,14 @@ def openmeteo_prediction(league: League, target_day: date, model: str = "best_ma
     3 target days. featured_only keeps secondary models inside Open-Meteo's
     free daily call budget (it bills per location)."""
     stations = list(load_stations(league.name, featured_only=featured_only))
+    region = OM_MODEL_REGION.get(model)
+    if region:
+        # Open-Meteo rejects a whole batch when one point is outside a regional
+        # model's domain (HRRR has no data in Alaska)
+        inside = [s for s in stations if _in_region(s, region)]
+        if stations and not inside:
+            return pd.DataFrame()
+        stations = inside
     end = target_day + timedelta(days=2)
     fetch = openmeteo.forecast_daily_snowfall if mode == "live" else openmeteo.hindcast_daily_snowfall
     return _cumulative(fetch(stations, target_day, end, model=model), target_day)
@@ -132,17 +140,24 @@ MODEL_BASELINES = {
 CONSENSUS_TEAM = "baseline-consensus"
 
 
+# Open-Meteo models that only cover one region: stations outside it are left out
+OM_MODEL_REGION = {"ncep_hrrr_conus": "conus", "ncep_nbm_conus": "conus"}
+
+
+def _in_region(s, region: str) -> bool:
+    if region == "conus":
+        return 24 <= s.latitude <= 50 and -125 <= s.longitude <= -66
+    if region == "alps":
+        return 43 <= s.latitude <= 48.5 and 5 <= s.longitude <= 17
+    if region == "japan":
+        return s.state == "JP"
+    return False
+
+
 def _region_ok(league: League, region: str | None) -> bool:
     if region is None:
         return True
-    sts = load_stations(league.name, featured_only=True)
-    if region == "conus":
-        return any(24 <= s.latitude <= 50 and -125 <= s.longitude <= -66 for s in sts)
-    if region == "alps":
-        return any(43 <= s.latitude <= 48.5 and 5 <= s.longitude <= 17 for s in sts)
-    if region == "japan":
-        return any(s.state == "JP" for s in sts)
-    return False
+    return any(_in_region(s, region) for s in load_stations(league.name, featured_only=True))
 
 
 def direct_enabled() -> bool:
