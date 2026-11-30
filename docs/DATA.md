@@ -223,6 +223,50 @@ Data Service. COOP data is US public domain; CoCoRaHS data is CC BY 3.0
   league resolves at D+6. Responses less than 45 days old are never cached, so
   late reports are picked up on re-fetch.
 
+## Ground truth: same-day observer reports (nohrsc league)
+
+The nohrsc league scores against the same kind of measurement as the observers
+league, a person reading a snowboard, but as reported the same day to NOAA's
+**National Operational Hydrologic Remote Sensing Center** (NOHRSC daily
+snowfall reports, nohrsc.noaa.gov/nsa). NOHRSC collects CoCoRaHS and NWS
+cooperative-observer reports within hours. They are provisional; GHCN-Daily is
+the checked copy days later. US government work (public domain); CoCoRaHS data
+CC BY 3.0 (© CoCoRaHS, cocorahs.org).
+
+- **Files**: one text file every 6 h with the reports received in the 24 h
+  before it; the 00 UTC file of each day covers every report once. Archive
+  since 2005-12 (before ~2007 without coordinates). Files gain a few late
+  reports for a day or two after they are posted (+0.3–1% measured on
+  2026-11-29), so they are cached only once 3 days old.
+- **Day alignment — from each report's own time.** Every report carries the
+  UTC time its 24 h window ended. In the station's local time (IANA zone, DST
+  aware) a window ending at hour e covers e hours of that day and 24 − e of
+  the day before; the report goes to the day holding ≥14 h of it, so a 07:00
+  reading is the day before and a 17:00 reading the same day. Windows ending
+  10:00–14:00 split a storm across two days and are voided (`off_hour`).
+  Checked against GHCN-Daily for 293 random CoCoRaHS stations over 2023 to
+  2025: for 291 the NOHRSC day D equals the GHCN value dated D+1 (median
+  r = 0.99998, 100% of days within 0.15").
+- **Stations**: `scripts/networks/nohrsc.py` → `data/stations/nohrsc.csv`,
+  from a per-station record of the whole archive: a stable station id
+  (CoCoRaHS or NWS; the archive's ad hoc lat_lon labels are left out), a
+  report since 2026-10-15 and a solid 2024-25 or 2025-26 season, ≥3 seasons
+  with ≥54 Dec–Feb days reported, and ≥30" of new snow in a mean Oct–May
+  season (snow country, at any elevation: mountains, lake-effect belts and the
+  northern plains). Then a climatology pass (2010-10 to 2025-06, built with
+  the day rule above): an h24 climatology on >= 60 of the ~90 Dec-Feb days and
+  >= 30" in a mean Oct-May season; it drops 555 stations, among them observers
+  who read the board near noon (every report `off_hour`). 2,898 stations
+  (1,887 CoCoRaHS, 1,011 NWS). **Featured**: per state, the five snowiest
+  within 15 km of a ski area with 2+ lifts (132); Open-Meteo baselines run on
+  those only.
+- **QC** (voided for everyone): no 24 h report, `off_hour`, two reports for
+  the same day that disagree (`conflicting_reports`), negative or >48".
+  6 h and multi-day reports are not used.
+- **Latency**: day D+2's snow is read the morning of D+3 and is in NOHRSC's
+  files within hours; the league resolves at D+4 (the observers league waits
+  until D+6 for GHCN-Daily).
+
 ## Network census — North America (2026-10)
 
 | Source | Status | Why |
@@ -236,7 +280,7 @@ Data Service. COOP data is US public domain; CoCoRaHS data is CC BY 3.0
 | BC automated snow pillows (AWDB network MSNT) | **live** (stations, 41) | BC government pillows served by NRCS AWDB; depth + SWE, regular SNOTEL QC |
 | BC ASWS, direct feed (OGL-BC) | **live** (stations, 47) | BC's own hourly depth/SWE, read at local midnight like CDEC (AWDB's MSNT day is the 08:00 PST reading, see above); 3 depth-only stations use SNOLITE's neighbour-pillow rule; gated against archived ECMWF IFS over three winters; 41 more stay on AWDB |
 | ECCC climate-daily `TOTAL_SNOW` (OGL-Canada) | **live, trial** (observers) | 8 mountain stations still measure snowfall daily (Whistler, Silver Star, Grouse, Kananaskis, Barkerville featured) |
-| IEM real-time COOP/CoCoRaHS | next | same-day provisional observers truth |
+| NOAA NOHRSC daily snowfall reports (COOP + CoCoRaHS) | **trial** (nohrsc) | same-day measured new snow, 2,898 snow-country stations, day from each report's own time; matches GHCN-Daily exactly a day later |
 | NWS Local Storm Reports (IEM) | planned | storm-total "Storm Mode" events |
 | Synoptic / NWAC / UAC / CAIC / Avalanche Canada | permission requested | see [OUTREACH.md](OUTREACH.md) |
 | OnTheSnow, OpenSnow, Snow-Forecast, Skiresort.info | rejected | ToS prohibit scraping/redistribution |

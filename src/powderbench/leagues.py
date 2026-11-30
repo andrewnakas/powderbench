@@ -29,6 +29,9 @@ class League:
     # leagues stop opening rounds (and the site marks them OFF-SEASON) instead
     # of grinding out empty summer rounds.
     active_months: tuple[int, ...] | None = None
+    # the Open-Meteo baseline bills per location against a daily budget: a
+    # league with thousands of stations runs it on its featured ones only
+    openmeteo_featured_only: bool = False
 
     def in_season(self, d: date) -> bool:
         return self.active_months is None or d.month in self.active_months
@@ -68,6 +71,7 @@ def load_leagues() -> tuple[League, ...]:
             resolve_after_hour_utc=entry["resolve_after"]["hour_utc"],
             season_start_month=entry["season_start_month"],
             active_months=tuple(entry["active_months"]) if entry.get("active_months") else None,
+            openmeteo_featured_only=bool(entry.get("openmeteo_featured_only", False)),
         )
         for entry in raw["leagues"]
     )

@@ -192,6 +192,33 @@ register(TruthSource(
 ))
 
 
+def _nohrsc_daily(ids: list[str], league: League, begin: date, end: date) -> pd.DataFrame:
+    from .networks import nohrsc
+    from .nwp import station_zone
+
+    wanted = set(ids)
+    zones = {s.station_id: station_zone(s.latitude, s.longitude) for s in load_stations(league.name)
+             if s.station_id in wanted}
+    return nohrsc.daily(ids, begin, end, zones)
+
+
+register(TruthSource(
+    name="nohrsc",
+    fetch=_nohrsc_daily,
+    history_begin=date(2016, 10, 1),
+    climatology=(date(2010, 10, 1), _CLIM_END),
+    measured=True,
+    note=(
+        "Truth is measured new snow from CoCoRaHS volunteers and NWS cooperative observers, "
+        "as reported the same day to NOAA's National Operational Hydrologic Remote Sensing "
+        "Center (NOHRSC): a person, a snowboard and a ruler. Each report carries the time its "
+        "24 hours ended, so the snow goes to the local day that holds most of it. Reports are "
+        "provisional (GHCN-Daily is the checked copy, days later). Scores resolve ~4 days after "
+        "each round."
+    ),
+))
+
+
 register(TruthSource(
     name="eccc",
     fetch=_eccc_daily,
