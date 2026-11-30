@@ -442,7 +442,7 @@ stations:
   # ---- Resorts league — resort-reported snow, scraped from each resort's own
   # site (src/powderbench/resortfeeds/registry.py has the audit trail).
   # Coordinates mirror the era5 points; elevation is what the report refers to.
-  - { station_id: "mt-hutt:NZ:RESORT", slug: mt-hutt, name: "Mt Hutt", resort: "Mt Hutt", region: "Canterbury, NZ", state: NZ, elevation_ft: 6230, latitude: -43.4710, longitude: 171.5300, league: resorts }
+  - { station_id: "mt-hutt:NZ:RESORT", slug: mt-hutt, name: "Mt Hutt", resort: "Mt Hutt", region: "Canterbury, NZ", state: NZ, elevation_ft: 6230, latitude: -43.4925, longitude: 171.5340, league: resorts }
   - { station_id: "remarkables:NZ:RESORT", slug: remarkables, name: "The Remarkables", resort: "The Remarkables", region: "Otago, NZ", state: NZ, elevation_ft: 6230, latitude: -45.0540, longitude: 168.8120, league: resorts }
   - { station_id: "coronet-peak:NZ:RESORT", slug: coronet-peak, name: "Coronet Peak", resort: "Coronet Peak", region: "Otago, NZ", state: NZ, elevation_ft: 4920, latitude: -44.9210, longitude: 168.7340, league: resorts }
   - { station_id: "thredbo:AU:RESORT", slug: thredbo, name: "Thredbo", resort: "Thredbo", region: "Snowy Mountains, AU", state: AU, elevation_ft: 6230, latitude: -36.5040, longitude: 148.2900, league: resorts }
@@ -450,11 +450,11 @@ stations:
   - { station_id: "turoa:NZ:RESORT", slug: turoa, name: "Tūroa", resort: "Tūroa / Ruapehu", region: "North Island, NZ", state: NZ, elevation_ft: 6560, latitude: -39.3060, longitude: 175.5290, league: resorts }
   - { station_id: "whakapapa:NZ:RESORT", slug: whakapapa, name: "Whakapapa", resort: "Whakapapa / Ruapehu", region: "North Island, NZ", state: NZ, elevation_ft: 6560, latitude: -39.2530, longitude: 175.5610, league: resorts }
   - { station_id: "chapelco:AR:RESORT", slug: chapelco, name: "Chapelco", resort: "Chapelco", region: "Neuquén Andes, Argentina", state: AR, elevation_ft: 6560, latitude: -40.2030, longitude: -71.3030, league: resorts }
-  - { station_id: "la-hoya:AR:RESORT", slug: la-hoya, name: "La Hoya", resort: "La Hoya / Esquel", region: "Chubut, Argentina", state: AR, elevation_ft: 5910, latitude: -42.8460, longitude: -71.2720, league: resorts }
+  - { station_id: "la-hoya:AR:RESORT", slug: la-hoya, name: "La Hoya", resort: "La Hoya / Esquel", region: "Chubut, Argentina", state: AR, elevation_ft: 5910, latitude: -42.8209, longitude: -71.2568, league: resorts }
   - { station_id: "portillo:CL:RESORT", slug: portillo, name: "Portillo", resort: "Ski Portillo", region: "Aconcagua, Chile", state: CL, elevation_ft: 9450, latitude: -32.8360, longitude: -70.1290, league: resorts }
   - { station_id: "valle-nevado:CL:RESORT", slug: valle-nevado, name: "Valle Nevado", resort: "Valle Nevado / Tres Valles", region: "Santiago Andes, Chile", state: CL, elevation_ft: 9925, latitude: -33.3560, longitude: -70.2490, league: resorts }
-  - { station_id: "antillanca:CL:RESORT", slug: antillanca, name: "Antillanca", resort: "Antillanca", region: "Los Lagos, Chile", state: CL, elevation_ft: 3940, latitude: -40.7710, longitude: -72.1530, league: resorts }
-  - { station_id: "las-lenas:AR:RESORT", slug: las-lenas, name: "Las Leñas", resort: "Las Leñas", region: "Mendoza Andes, Argentina", state: AR, elevation_ft: 11250, latitude: -35.1450, longitude: -70.0810, league: resorts }
+  - { station_id: "antillanca:CL:RESORT", slug: antillanca, name: "Antillanca", resort: "Antillanca", region: "Los Lagos, Chile", state: CL, elevation_ft: 3940, latitude: -40.7668, longitude: -72.1989, league: resorts }
+  - { station_id: "las-lenas:AR:RESORT", slug: las-lenas, name: "Las Leñas", resort: "Las Leñas", region: "Mendoza Andes, Argentina", state: AR, elevation_ft: 11250, latitude: -35.1370, longitude: -70.1028, league: resorts }
   # North American resort snow reports (resorts-na league; docs/RESORTS.md)
   - { station_id: "alta:US:RESORT", slug: alta, name: "Alta (Collins study plot)", resort: "Alta", region: "Wasatch, UT", state: UT, elevation_ft: 9662, latitude: 40.5884, longitude: -111.6386, league: resorts-na }
   - { station_id: "mt-baker:US:RESORT", slug: mt-baker, name: "Mt Baker (Pan Dome)", resort: "Mt Baker", region: "North Cascades, WA", state: WA, elevation_ft: 5020, latitude: 48.8572, longitude: -121.6646, league: resorts-na }
@@ -462,8 +462,8 @@ stations:
   - { station_id: "mt-hood-meadows:US:RESORT", slug: mt-hood-meadows, name: "Mt Hood Meadows (Mid-Mountain)", resort: "Mt Hood Meadows", region: "Mt Hood, OR", state: OR, elevation_ft: 6546, latitude: 45.3317, longitude: -121.6648, league: resorts-na }
   - { station_id: "sugar-bowl:US:RESORT", slug: sugar-bowl, name: "Sugar Bowl (Summit)", resort: "Sugar Bowl", region: "Tahoe, CA", state: CA, elevation_ft: 8383, latitude: 39.3046, longitude: -120.3349, league: resorts-na }
   - { station_id: "loveland:US:RESORT", slug: loveland, name: "Loveland", resort: "Loveland", region: "Continental Divide, CO", state: CO, elevation_ft: 11000, latitude: 39.6800, longitude: -105.8979, league: resorts-na }
-  - { station_id: "telluride:US:RESORT", slug: telluride, name: "Telluride", resort: "Telluride", region: "San Juans, CO", state: CO, elevation_ft: 11000, latitude: 37.9367, longitude: -107.8123, league: resorts-na }
-  - { station_id: "lake-louise:CA:RESORT", slug: lake-louise, name: "Lake Louise (Upper Mountain)", resort: "Lake Louise", region: "Canadian Rockies, AB", state: CA, elevation_ft: 7900, latitude: 51.4420, longitude: -116.1620, league: resorts-na }
+  - { station_id: "telluride:US:RESORT", slug: telluride, name: "Telluride", resort: "Telluride", region: "San Juans, CO", state: CO, elevation_ft: 11000, latitude: 37.9197, longitude: -107.8348, league: resorts-na }
+  - { station_id: "lake-louise:CA:RESORT", slug: lake-louise, name: "Lake Louise (Upper Mountain)", resort: "Lake Louise", region: "Canadian Rockies, AB", state: CA, elevation_ft: 7900, latitude: 51.4526, longitude: -116.1312, league: resorts-na }
   - { station_id: "marmot-basin:CA:RESORT", slug: marmot-basin, name: "Marmot Basin", resort: "Marmot Basin", region: "Canadian Rockies, AB", state: CA, elevation_ft: 6500, latitude: 52.8000, longitude: -118.0830, league: resorts-na }
   - { station_id: "red-mountain:CA:RESORT", slug: red-mountain, name: "Red Mountain", resort: "Red Mountain", region: "Kootenays, BC", state: CA, elevation_ft: 5500, latitude: 49.1030, longitude: -117.8460, league: resorts-na }
   - { station_id: "le-massif:CA:RESORT", slug: le-massif, name: "Le Massif de Charlevoix", resort: "Le Massif", region: "Quebec", state: CA, elevation_ft: 2600, latitude: 47.2830, longitude: -70.5830, league: resorts-na }
@@ -488,9 +488,9 @@ stations:
   - { station_id: "holiday-valley:US:RESORT", slug: holiday-valley, name: "Holiday Valley", resort: "Holiday Valley", region: "Western New York", state: NY, elevation_ft: 2000, latitude: 42.2640, longitude: -78.6710, league: resorts-na }
   - { station_id: "elk-mountain:US:RESORT", slug: elk-mountain, name: "Elk Mountain", resort: "Elk Mountain", region: "Pennsylvania", state: PA, elevation_ft: 2500, latitude: 41.7200, longitude: -75.5600, league: resorts-na }
   - { station_id: "timberline-wv:US:RESORT", slug: timberline-wv, name: "Timberline (WV)", resort: "Timberline WV", region: "Allegheny Highlands, WV", state: WV, elevation_ft: 4000, latitude: 39.0300, longitude: -79.4000, league: resorts-na }
-  - { station_id: "wintergreen:US:RESORT", slug: wintergreen, name: "Wintergreen", resort: "Wintergreen", region: "Blue Ridge, VA", state: VA, elevation_ft: 3500, latitude: 37.9300, longitude: -78.9700, league: resorts-na }
+  - { station_id: "wintergreen:US:RESORT", slug: wintergreen, name: "Wintergreen", resort: "Wintergreen", region: "Blue Ridge, VA", state: VA, elevation_ft: 3500, latitude: 37.9181, longitude: -78.9407, league: resorts-na }
   - { station_id: "crystal-mountain-mi:US:RESORT", slug: crystal-mountain-mi, name: "Crystal Mountain (MI)", resort: "Crystal Mountain", region: "Northern Michigan", state: MI, elevation_ft: 1100, latitude: 44.5200, longitude: -85.9900, league: resorts-na }
-  - { station_id: "caberfae:US:RESORT", slug: caberfae, name: "Caberfae Peaks", resort: "Caberfae", region: "Northern Michigan", state: MI, elevation_ft: 1500, latitude: 44.2500, longitude: -85.6200, league: resorts-na }
+  - { station_id: "caberfae:US:RESORT", slug: caberfae, name: "Caberfae Peaks", resort: "Caberfae", region: "Northern Michigan", state: MI, elevation_ft: 1500, latitude: 44.2418, longitude: -85.7188, league: resorts-na }
   - { station_id: "nubs-nob:US:RESORT", slug: nubs-nob, name: "Nub's Nob", resort: "Nub's Nob", region: "Northern Michigan", state: MI, elevation_ft: 1300, latitude: 45.4650, longitude: -84.9200, league: resorts-na }
   - { station_id: "cascade-mountain:US:RESORT", slug: cascade-mountain, name: "Cascade Mountain (WI)", resort: "Cascade", region: "Wisconsin", state: WI, elevation_ft: 1100, latitude: 43.5000, longitude: -89.5200, league: resorts-na }
   - { station_id: "monarch:US:RESORT", slug: monarch, name: "Monarch Mountain", resort: "Monarch Mountain", region: "Sawatch Range, CO", state: CO, elevation_ft: 10790, latitude: 38.5120, longitude: -106.3320, league: resorts-na }
