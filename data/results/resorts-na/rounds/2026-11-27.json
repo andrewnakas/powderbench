@@ -1,0 +1,572 @@
+{
+ "round_id": "2026-11-27",
+ "league": "resorts-na",
+ "resolved_utc": "2026-12-02T13:38:29+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 75,
+  "station_horizons_voided": 69
+ },
+ "biggest_24h": {
+  "station_id": "lost-trail:US:RESORT",
+  "resort": "Lost Trail Powder Mountain",
+  "inches": 5.0
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.7466,
+   "rmse": 1.4339,
+   "bias": -0.2206,
+   "mae_by_horizon": {
+    "24": 0.7379,
+    "48": 0.7791,
+    "72": 0.7231
+   },
+   "powder_score": 20.13,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.9348,
+   "rmse": 1.819,
+   "bias": -0.6181,
+   "mae_by_horizon": {
+    "24": 0.6012,
+    "48": 1.2288,
+    "72": 1.034
+   },
+   "powder_score": 0.0,
+   "n_skill": 75,
+   "pinball": 0.3746,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0007,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.1447,
+     "powder_score": 0.0,
+     "bias": 0.1447
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.7065,
+   "rmse": 1.3193,
+   "bias": -0.1481,
+   "mae_by_horizon": {
+    "24": 0.5811,
+    "48": 0.7402,
+    "72": 0.824
+   },
+   "powder_score": 24.42,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.7475,
+   "rmse": 1.3517,
+   "bias": -0.1923,
+   "mae_by_horizon": {
+    "24": 0.6162,
+    "48": 0.846,
+    "72": 0.8044
+   },
+   "powder_score": 20.04,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.6497,
+   "rmse": 3.165,
+   "bias": 0.8518,
+   "mae_by_horizon": {
+    "24": 1.1935,
+    "48": 1.8874,
+    "72": 1.9571
+   },
+   "powder_score": -76.48,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.0417,
+   "rmse": 1.7355,
+   "bias": 0.0279,
+   "mae_by_horizon": {
+    "24": 0.8281,
+    "48": 1.1907,
+    "72": 1.1462
+   },
+   "powder_score": -11.44,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0518,
+     "powder_score": 64.25,
+     "bias": 0.0518
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.7941,
+   "rmse": 1.4775,
+   "bias": -0.4484,
+   "mae_by_horizon": {
+    "24": 0.5864,
+    "48": 0.9247,
+    "72": 0.9107
+   },
+   "powder_score": 15.05,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-nbm": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.8485,
+   "rmse": 1.4138,
+   "bias": 0.208,
+   "mae_by_horizon": {
+    "24": 0.641,
+    "48": 0.9385,
+    "72": 1.0071
+   },
+   "powder_score": 9.23,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-ndfd": {
+   "n_scorable": 75,
+   "n_scored": 40,
+   "coverage": 0.5333,
+   "mae": 0.5553,
+   "rmse": 1.3499,
+   "bias": -0.4938,
+   "mae_by_horizon": {
+    "24": 0.2852,
+    "48": 0.8537
+   },
+   "powder_score": 19.63,
+   "n_skill": 40,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 3,
+     "coverage": 0.75,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.6978,
+   "rmse": 3.9354,
+   "bias": 0.9758,
+   "mae_by_horizon": {
+    "24": 1.3918,
+    "48": 1.8176,
+    "72": 1.9453
+   },
+   "powder_score": -81.63,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.2005,
+   "rmse": 2.3238,
+   "bias": -0.2939,
+   "mae_by_horizon": {
+    "24": 0.8064,
+    "48": 1.3071,
+    "72": 1.5691
+   },
+   "powder_score": -28.43,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.9396,
+   "rmse": 3.4042,
+   "bias": 0.9135,
+   "mae_by_horizon": {
+    "24": 1.6973,
+    "48": 2.0093,
+    "72": 2.162
+   },
+   "powder_score": -107.5,
+   "n_skill": 75,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 1.0205,
+   "rmse": 2.1315,
+   "bias": -1.0205,
+   "mae_by_horizon": {
+    "24": 0.61,
+    "48": 1.3487,
+    "72": 1.1778
+   },
+   "powder_score": -9.18,
+   "n_skill": 75,
+   "pinball": 0.5103,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "deep-powder": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.9487,
+   "rmse": 1.7013,
+   "bias": -0.3239,
+   "mae_by_horizon": {
+    "24": 0.7021,
+    "48": 1.0917,
+    "72": 1.0996
+   },
+   "powder_score": -1.49,
+   "n_skill": 75,
+   "pinball": 0.3521,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0004,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.9985,
+   "rmse": 1.6172,
+   "bias": 0.1639,
+   "mae_by_horizon": {
+    "24": 0.7404,
+    "48": 1.0887,
+    "72": 1.2187
+   },
+   "powder_score": -6.82,
+   "n_skill": 75,
+   "pinball": 0.4095,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0015,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "open-powder-ensemble": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.8943,
+   "rmse": 1.544,
+   "bias": 0.0636,
+   "mae_by_horizon": {
+    "24": 0.6464,
+    "48": 0.9642,
+    "72": 1.123
+   },
+   "powder_score": 4.33,
+   "n_skill": 75,
+   "pinball": 0.3223,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0057,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "open-powder-ml": {
+   "n_scorable": 75,
+   "n_scored": 75,
+   "coverage": 1.0,
+   "mae": 0.9968,
+   "rmse": 1.7168,
+   "bias": 0.3005,
+   "mae_by_horizon": {
+    "24": 0.7393,
+    "48": 1.1021,
+    "72": 1.2004
+   },
+   "powder_score": -6.64,
+   "n_skill": 75,
+   "pinball": 0.3272,
+   "n_pinball": 75,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0032,
+   "n_brier6": 28,
+   "tracks": {
+    "region:Northern Michigan": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  }
+ }
+}

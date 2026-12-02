@@ -1,0 +1,4381 @@
+{
+ "round_id": "2026-11-27",
+ "league": "alps",
+ "resolved_utc": "2026-12-02T13:39:56+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 1805,
+  "station_horizons_voided": 334
+ },
+ "biggest_24h": {
+  "station_id": "40:AT:GEO",
+  "resort": "Irdning-Gumpenstein",
+  "inches": 2.4
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1506,
+   "rmse": 0.3734,
+   "bias": -0.022,
+   "mae_by_horizon": {
+    "24": 0.0999,
+    "48": 0.1029,
+    "72": 0.2563
+   },
+   "powder_score": 60.14,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.1389,
+     "powder_score": 67.54,
+     "bias": -0.0073
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0739,
+     "powder_score": -40.91,
+     "bias": 0.0214
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.1456,
+     "powder_score": -111.33,
+     "bias": 0.0288
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1564,
+     "powder_score": 81.47,
+     "bias": 0.0466
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2431,
+     "powder_score": 66.95,
+     "bias": -0.0805
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3188,
+     "powder_score": 66.89,
+     "bias": -0.1688
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0356,
+     "powder_score": null,
+     "bias": 0.0356
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.023,
+     "powder_score": null,
+     "bias": 0.023
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0308,
+     "powder_score": 66.26,
+     "bias": 0.0308
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0947,
+     "powder_score": 85.89,
+     "bias": 0.0484
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.252,
+     "powder_score": -59.98,
+     "bias": 0.1548
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0406,
+     "powder_score": 74.68,
+     "bias": 0.0406
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2288,
+     "powder_score": null,
+     "bias": 0.2157
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0621,
+     "powder_score": 76.34,
+     "bias": 0.002
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.3362,
+     "powder_score": -53.68,
+     "bias": 0.3362
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0432,
+     "powder_score": 62.86,
+     "bias": -0.0167
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1038,
+     "powder_score": null,
+     "bias": 0.1038
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2279,
+     "powder_score": 53.69,
+     "bias": -0.2071
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1663,
+     "powder_score": 75.98,
+     "bias": -0.0381
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2438,
+     "powder_score": 38.49,
+     "bias": -0.1526
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.038,
+     "powder_score": 88.14,
+     "bias": -0.0319
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.8118,
+     "powder_score": -6.05,
+     "bias": -0.547
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0678,
+     "powder_score": 92.18,
+     "bias": 0.0678
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.205,
+     "powder_score": 54.21,
+     "bias": -0.0342
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0165,
+     "powder_score": 94.97,
+     "bias": 0.0165
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0792,
+     "powder_score": 48.22,
+     "bias": 0.0681
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0037,
+     "powder_score": null,
+     "bias": 0.0037
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0478,
+     "powder_score": null,
+     "bias": 0.0478
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1493,
+     "powder_score": 82.25,
+     "bias": 0.0087
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4057,
+     "powder_score": 21.67,
+     "bias": -0.3071
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0332,
+     "powder_score": 90.43,
+     "bias": 0.0118
+    }
+   },
+   "late": false
+  },
+  "baseline-arome": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1019,
+   "rmse": 0.3775,
+   "bias": -0.0976,
+   "mae_by_horizon": {
+    "24": 0.0866,
+    "48": 0.0845,
+    "72": 0.1369
+   },
+   "powder_score": 72.89,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0958,
+     "powder_score": 77.32,
+     "bias": -0.0799
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0893,
+     "powder_score": -30.95,
+     "bias": -0.0419
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1042,
+     "powder_score": 87.66,
+     "bias": -0.1042
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2233,
+     "powder_score": -41.75,
+     "bias": 0.0658
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0053,
+     "powder_score": 96.52,
+     "bias": 0.0053
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1454,
+     "powder_score": null,
+     "bias": 0.1211
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.027,
+     "powder_score": 89.73,
+     "bias": -0.0266
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1193,
+     "powder_score": 45.45,
+     "bias": 0.1193
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0329,
+     "powder_score": 71.71,
+     "bias": -0.0317
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1366,
+     "powder_score": 80.28,
+     "bias": -0.1078
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2024,
+     "powder_score": 48.41,
+     "bias": -0.2024
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.28,
+     "bias": -0.0375
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.8242,
+     "powder_score": -7.67,
+     "bias": -0.7506
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1348,
+     "powder_score": 68.76,
+     "bias": -0.1213
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0047,
+     "powder_score": null,
+     "bias": 0.0047
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.098,
+     "powder_score": 88.35,
+     "bias": -0.0955
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 195,
+   "n_scored": 184,
+   "coverage": 0.9436,
+   "mae": 0.3888,
+   "rmse": 0.7845,
+   "bias": 0.2476,
+   "mae_by_horizon": {
+    "24": 0.1169,
+    "48": 0.375,
+    "72": 0.7036
+   },
+   "powder_score": 0.0,
+   "n_skill": 184,
+   "pinball": 0.2739,
+   "n_pinball": 184,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0028,
+   "n_brier6": 64,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1763,
+     "coverage": 0.9767,
+     "mae": 0.4303,
+     "powder_score": 0.0,
+     "bias": 0.3312
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0525,
+     "powder_score": 0.0,
+     "bias": 0.0525
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 143,
+     "coverage": 0.9597,
+     "mae": 0.0688,
+     "powder_score": 0.0,
+     "bias": -0.0413
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.8442,
+     "powder_score": 0.0,
+     "bias": 0.7889
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 60,
+     "coverage": 0.9524,
+     "mae": 0.7481,
+     "powder_score": 0.0,
+     "bias": 0.6155
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.963,
+     "powder_score": 0.0,
+     "bias": 0.8038
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0914,
+     "powder_score": 0.0,
+     "bias": 0.0914
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.6713,
+     "powder_score": 0.0,
+     "bias": 0.6701
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1575,
+     "powder_score": 0.0,
+     "bias": 0.0
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 88,
+     "coverage": 0.9362,
+     "mae": 0.1621,
+     "powder_score": 0.0,
+     "bias": 0.1621
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 94,
+     "coverage": 0.9792,
+     "mae": 0.2681,
+     "powder_score": 0.0,
+     "bias": 0.2094
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.2188,
+     "powder_score": 0.0,
+     "bias": 0.2188
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.1162,
+     "powder_score": 0.0,
+     "bias": 0.0645
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 6,
+     "coverage": 0.6667,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4922,
+     "powder_score": 0.0,
+     "bias": 0.1638
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.6924,
+     "powder_score": 0.0,
+     "bias": 0.448
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 66,
+     "coverage": 0.9565,
+     "mae": 0.4101,
+     "powder_score": 0.0,
+     "bias": 0.0868
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 41,
+     "coverage": 0.9762,
+     "mae": 0.2689,
+     "powder_score": 0.0,
+     "bias": 0.2497
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7655,
+     "powder_score": 0.0,
+     "bias": -0.7655
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.8673,
+     "powder_score": 0.0,
+     "bias": 0.8673
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 257,
+     "coverage": 0.9449,
+     "mae": 0.4566,
+     "powder_score": 0.0,
+     "bias": 0.2617
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.3282,
+     "powder_score": 0.0,
+     "bias": 0.3282
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.153,
+     "powder_score": 0.0,
+     "bias": 0.153
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.8411,
+     "powder_score": 0.0,
+     "bias": 0.7944
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 12,
+     "coverage": 0.8,
+     "mae": 0.6103,
+     "powder_score": 0.0,
+     "bias": 0.5053
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.3469,
+     "powder_score": 0.0,
+     "bias": 0.3469
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1011,
+   "rmse": 0.375,
+   "bias": -0.097,
+   "mae_by_horizon": {
+    "24": 0.0859,
+    "48": 0.0839,
+    "72": 0.1359
+   },
+   "powder_score": 73.07,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0961,
+     "powder_score": 77.24,
+     "bias": -0.0794
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": -27.67,
+     "bias": -0.0476
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1056,
+     "powder_score": 87.49,
+     "bias": -0.1053
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2104,
+     "powder_score": 70.47,
+     "bias": -0.2096
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3024,
+     "powder_score": 68.6,
+     "bias": -0.3
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1911,
+     "powder_score": -21.35,
+     "bias": 0.0593
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1859,
+     "powder_score": null,
+     "bias": 0.1756
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0352,
+     "powder_score": 86.61,
+     "bias": -0.0295
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1302,
+     "powder_score": 40.48,
+     "bias": 0.1302
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0334,
+     "powder_score": 71.24,
+     "bias": -0.0297
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0057,
+     "powder_score": null,
+     "bias": 0.0057
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2632,
+     "powder_score": 46.53,
+     "bias": -0.2582
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1611,
+     "powder_score": 76.73,
+     "bias": -0.069
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2071,
+     "powder_score": 47.33,
+     "bias": -0.2034
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.05,
+     "bias": -0.0363
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.8141,
+     "powder_score": -6.34,
+     "bias": -0.7004
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.134,
+     "powder_score": 68.95,
+     "bias": -0.1232
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.099,
+     "powder_score": 88.23,
+     "bias": -0.0956
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4607,
+     "powder_score": 5.82,
+     "bias": -0.4589
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1211,
+   "rmse": 0.3631,
+   "bias": -0.0657,
+   "mae_by_horizon": {
+    "24": 0.1024,
+    "48": 0.1018,
+    "72": 0.162
+   },
+   "powder_score": 68.06,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.1165,
+     "powder_score": 72.63,
+     "bias": -0.0476
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0353,
+     "powder_score": 32.78,
+     "bias": -0.0101
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.1157,
+     "powder_score": -66.18,
+     "bias": -0.0128
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1241,
+     "powder_score": 85.3,
+     "bias": -0.049
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2296,
+     "powder_score": 68.2,
+     "bias": -0.167
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3045,
+     "powder_score": 68.38,
+     "bias": -0.2766
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0188,
+     "powder_score": null,
+     "bias": 0.0188
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0037,
+     "powder_score": null,
+     "bias": 0.0037
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0087,
+     "powder_score": 90.47,
+     "bias": 0.0087
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0385,
+     "powder_score": 94.26,
+     "bias": -0.0216
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2456,
+     "powder_score": -55.91,
+     "bias": 0.1487
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0025,
+     "powder_score": 98.58,
+     "bias": 0.0025
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2333,
+     "powder_score": null,
+     "bias": 0.2257
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0536,
+     "powder_score": 79.73,
+     "bias": -0.0085
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.3513,
+     "powder_score": -60.59,
+     "bias": 0.3513
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0421,
+     "powder_score": 63.72,
+     "bias": -0.0203
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0194,
+     "powder_score": null,
+     "bias": 0.0194
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.61,
+     "bias": -0.2401
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.234,
+     "powder_score": 66.21,
+     "bias": 0.0302
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2347,
+     "powder_score": 41.21,
+     "bias": -0.167
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0417,
+     "powder_score": 87.22,
+     "bias": -0.0288
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7973,
+     "powder_score": -4.15,
+     "bias": -0.5246
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0048,
+     "powder_score": 99.45,
+     "bias": 0.0048
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1713,
+     "powder_score": 60.79,
+     "bias": -0.0755
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.036,
+     "powder_score": 89.03,
+     "bias": 0.036
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1057,
+     "powder_score": 30.94,
+     "bias": -0.0459
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0529,
+     "powder_score": null,
+     "bias": 0.0529
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0169,
+     "powder_score": null,
+     "bias": 0.0169
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1196,
+     "powder_score": 85.79,
+     "bias": -0.0549
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4443,
+     "powder_score": 10.9,
+     "bias": -0.4077
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0504,
+     "powder_score": 85.48,
+     "bias": -0.0212
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1059,
+   "rmse": 0.3696,
+   "bias": -0.0894,
+   "mae_by_horizon": {
+    "24": 0.0902,
+    "48": 0.0884,
+    "72": 0.1414
+   },
+   "powder_score": 71.81,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.1129,
+     "powder_score": 73.36,
+     "bias": -0.0582
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0595,
+     "powder_score": -13.34,
+     "bias": 0.0069
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.1099,
+     "powder_score": -59.1,
+     "bias": -0.0231
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1156,
+     "powder_score": 86.3,
+     "bias": -0.0951
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2183,
+     "powder_score": 69.36,
+     "bias": -0.185
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3185,
+     "powder_score": 66.92,
+     "bias": -0.2587
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0889,
+     "powder_score": null,
+     "bias": 0.0889
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.017,
+     "powder_score": null,
+     "bias": 0.017
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1936,
+     "powder_score": -22.92,
+     "bias": 0.0361
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0018,
+     "powder_score": 98.84,
+     "bias": 0.0018
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.5826,
+     "powder_score": null,
+     "bias": 0.5826
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0552,
+     "powder_score": 78.97,
+     "bias": -0.0035
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1747,
+     "powder_score": 20.16,
+     "bias": 0.1747
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0573,
+     "powder_score": 50.71,
+     "bias": 0.0021
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0737,
+     "powder_score": null,
+     "bias": 0.0737
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2352,
+     "powder_score": 52.22,
+     "bias": -0.1662
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.2457,
+     "powder_score": 64.51,
+     "bias": 0.0128
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2145,
+     "powder_score": 45.64,
+     "bias": -0.1951
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.28,
+     "bias": -0.0375
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.9938,
+     "powder_score": -29.81,
+     "bias": -0.5533
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.146,
+     "powder_score": 66.23,
+     "bias": -0.1034
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0998,
+     "powder_score": 34.79,
+     "bias": -0.0509
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0414,
+     "powder_score": null,
+     "bias": 0.0414
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1028,
+     "powder_score": 87.78,
+     "bias": -0.0864
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1036,
+   "rmse": 0.3755,
+   "bias": -0.0936,
+   "mae_by_horizon": {
+    "24": 0.0882,
+    "48": 0.0862,
+    "72": 0.1386
+   },
+   "powder_score": 72.32,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0992,
+     "powder_score": 76.45,
+     "bias": -0.0744
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0701,
+     "powder_score": -5.72,
+     "bias": -0.0674
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1055,
+     "powder_score": 87.5,
+     "bias": -0.1055
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2897,
+     "powder_score": -83.91,
+     "bias": 0.1666
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2398,
+     "powder_score": null,
+     "bias": 0.2398
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0357,
+     "powder_score": 86.41,
+     "bias": -0.0297
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1033,
+     "powder_score": 52.77,
+     "bias": 0.1033
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0507,
+     "powder_score": 56.37,
+     "bias": -0.0087
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1739,
+     "powder_score": 74.89,
+     "bias": -0.0277
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2219,
+     "powder_score": 43.49,
+     "bias": -0.188
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0415,
+     "powder_score": 87.75,
+     "bias": -0.0311
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7923,
+     "powder_score": -3.49,
+     "bias": -0.6218
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1355,
+     "powder_score": 68.59,
+     "bias": -0.1204
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0515,
+     "powder_score": 84.31,
+     "bias": 0.0515
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0977,
+     "powder_score": 88.39,
+     "bias": -0.0977
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.0996,
+   "rmse": 0.3772,
+   "bias": -0.0993,
+   "mae_by_horizon": {
+    "24": 0.0845,
+    "48": 0.0824,
+    "72": 0.1342
+   },
+   "powder_score": 73.32,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0936,
+     "powder_score": 77.81,
+     "bias": -0.0822
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0275,
+     "powder_score": 47.65,
+     "bias": -0.0251
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0721,
+     "powder_score": -7.4,
+     "bias": -0.0654
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1075,
+     "powder_score": 87.27,
+     "bias": -0.1036
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2028,
+     "powder_score": -28.78,
+     "bias": 0.095
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1407,
+     "powder_score": null,
+     "bias": 0.0889
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0428,
+     "powder_score": 83.68,
+     "bias": -0.0201
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0553,
+     "powder_score": 74.71,
+     "bias": 0.0553
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0332,
+     "powder_score": 71.44,
+     "bias": -0.0312
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1336,
+     "powder_score": 80.71,
+     "bias": -0.0936
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.206,
+     "powder_score": 47.49,
+     "bias": -0.206
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0393,
+     "powder_score": 88.11,
+     "bias": -0.0297
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7919,
+     "powder_score": -3.44,
+     "bias": -0.7369
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1299,
+     "powder_score": 69.89,
+     "bias": -0.1287
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1002,
+     "powder_score": 88.09,
+     "bias": -0.0938
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4595,
+     "powder_score": 6.87,
+     "bias": -0.4498
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.0995,
+   "rmse": 0.377,
+   "bias": -0.0992,
+   "mae_by_horizon": {
+    "24": 0.0845,
+    "48": 0.0824,
+    "72": 0.1338
+   },
+   "powder_score": 73.32,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0909,
+     "powder_score": 78.42,
+     "bias": -0.0862
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0715,
+     "powder_score": -8.25,
+     "bias": -0.0659
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1058,
+     "powder_score": 87.46,
+     "bias": -0.1052
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1199,
+     "powder_score": 23.85,
+     "bias": -0.0209
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0765,
+     "powder_score": null,
+     "bias": 0.0338
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0391,
+     "powder_score": 85.1,
+     "bias": -0.0248
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0329,
+     "powder_score": 71.7,
+     "bias": -0.0317
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1251,
+     "powder_score": 81.94,
+     "bias": -0.1193
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.206,
+     "powder_score": 47.49,
+     "bias": -0.206
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0388,
+     "powder_score": 88.03,
+     "bias": -0.0323
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7921,
+     "powder_score": -3.46,
+     "bias": -0.7644
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1293,
+     "powder_score": 70.04,
+     "bias": -0.1293
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 88.11,
+     "bias": -0.0954
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4582,
+     "powder_score": 6.53,
+     "bias": -0.4545
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 195,
+   "n_scored": 191,
+   "coverage": 0.9795,
+   "mae": 2.3907,
+   "rmse": 4.6387,
+   "bias": 2.3074,
+   "mae_by_horizon": {
+    "24": 1.4364,
+    "48": 2.3045,
+    "72": 3.5137
+   },
+   "powder_score": -562.65,
+   "n_skill": 181,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1781,
+     "coverage": 0.9867,
+     "mae": 2.9145,
+     "powder_score": -584.67,
+     "bias": 2.8234
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.2352,
+     "powder_score": -256.06,
+     "bias": 0.1612
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 89,
+     "coverage": 0.9468,
+     "mae": 3.3686,
+     "powder_score": -288.6,
+     "bias": 3.2598
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 2.9034,
+     "powder_score": -273.31,
+     "bias": 2.8909
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 45,
+     "coverage": 0.9375,
+     "mae": 3.1024,
+     "powder_score": -222.94,
+     "bias": 3.1006
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.15,
+     "powder_score": null,
+     "bias": 3.15
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 2.2359,
+     "powder_score": -2345.95,
+     "bias": 2.2359
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 4.6539,
+     "powder_score": -593.28,
+     "bias": 4.6539
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 24,
+     "coverage": 0.8,
+     "mae": 6.6926,
+     "powder_score": -3299.27,
+     "bias": 6.4958
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 7.5641,
+     "powder_score": -4800.97,
+     "bias": 7.5641
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.3607,
+     "powder_score": null,
+     "bias": 0.3607
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 94,
+     "coverage": 0.9792,
+     "mae": 1.3109,
+     "powder_score": -318.7,
+     "bias": 1.2606
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 3.3627,
+     "powder_score": -2794.28,
+     "bias": 3.3111
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.0493,
+     "powder_score": null,
+     "bias": 1.0493
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 1.575,
+     "powder_score": -220.01,
+     "bias": 1.3123
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 27,
+     "coverage": 0.931,
+     "mae": 0.4811,
+     "powder_score": 35.31,
+     "bias": 0.2186
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 1.8481,
+     "powder_score": -344.96,
+     "bias": 1.7489
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 39,
+     "coverage": 0.9286,
+     "mae": 0.4543,
+     "powder_score": -349.81,
+     "bias": 0.3937
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 1.4436,
+     "powder_score": -88.57,
+     "bias": -0.1312
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 10.9288,
+     "powder_score": -1160.09,
+     "bias": 10.9288
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.9453,
+     "powder_score": -111.09,
+     "bias": 0.7126
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 2.362,
+     "powder_score": -619.76,
+     "bias": 2.362
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.6122,
+     "powder_score": -300.15,
+     "bias": 0.4371
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": null,
+     "bias": 0.2627
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 5.111,
+     "powder_score": -507.63,
+     "bias": 5.0601
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 6.7664,
+     "powder_score": -1079.48,
+     "bias": 6.7664
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 18,
+     "coverage": 0.8571,
+     "mae": 0.1751,
+     "powder_score": 56.74,
+     "bias": 0.0876
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1121,
+   "rmse": 0.3681,
+   "bias": -0.0806,
+   "mae_by_horizon": {
+    "24": 0.0979,
+    "48": 0.0964,
+    "72": 0.144
+   },
+   "powder_score": 70.81,
+   "n_skill": 184,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.1179,
+     "powder_score": 72.22,
+     "bias": -0.0558
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.2198,
+     "powder_score": -218.44,
+     "bias": 0.0983
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1055,
+     "powder_score": 87.5,
+     "bias": -0.1055
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2139,
+     "powder_score": 69.97,
+     "bias": -0.206
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3081,
+     "powder_score": 68.0,
+     "bias": -0.2898
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0002,
+     "powder_score": null,
+     "bias": 0.0002
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1641,
+     "powder_score": -4.21,
+     "bias": 0.0067
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1741,
+     "powder_score": null,
+     "bias": 0.1741
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0368,
+     "powder_score": 85.98,
+     "bias": -0.0288
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1687,
+     "powder_score": 22.91,
+     "bias": 0.1687
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.1214,
+     "powder_score": -4.49,
+     "bias": 0.0677
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0277,
+     "powder_score": null,
+     "bias": 0.0277
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.265,
+     "powder_score": 46.16,
+     "bias": -0.2142
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.2031,
+     "powder_score": 70.67,
+     "bias": -0.0299
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2108,
+     "powder_score": 46.57,
+     "bias": -0.2012
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0415,
+     "powder_score": 87.77,
+     "bias": -0.0336
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.8057,
+     "powder_score": -5.24,
+     "bias": -0.7138
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1367,
+     "powder_score": 68.38,
+     "bias": -0.1204
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0977,
+     "powder_score": 88.39,
+     "bias": -0.0977
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0415,
+     "powder_score": 88.04,
+     "bias": -0.0335
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.0998,
+   "rmse": 0.3774,
+   "bias": -0.0998,
+   "mae_by_horizon": {
+    "24": 0.0845,
+    "48": 0.0824,
+    "72": 0.1346
+   },
+   "powder_score": 73.36,
+   "n_skill": 184,
+   "pinball": 0.0499,
+   "n_pinball": 195,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 68,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.089,
+     "powder_score": 78.88,
+     "bias": -0.089
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0687,
+     "powder_score": -4.01,
+     "bias": -0.0687
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1055,
+     "powder_score": 87.5,
+     "bias": -0.1055
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.0787,
+     "powder_score": 50.01,
+     "bias": -0.0787
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0328,
+     "powder_score": null,
+     "bias": -0.0328
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0328,
+     "powder_score": 87.5,
+     "bias": -0.0328
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0323,
+     "powder_score": 72.22,
+     "bias": -0.0323
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1222,
+     "powder_score": 82.35,
+     "bias": -0.1222
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.206,
+     "powder_score": 47.49,
+     "bias": -0.206
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.28,
+     "bias": -0.0375
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7874,
+     "powder_score": -2.85,
+     "bias": -0.7874
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1293,
+     "powder_score": 70.04,
+     "bias": -0.1293
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0977,
+     "powder_score": 88.39,
+     "bias": -0.0977
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "deep-powder": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1008,
+   "rmse": 0.3777,
+   "bias": -0.0987,
+   "mae_by_horizon": {
+    "24": 0.0845,
+    "48": 0.0824,
+    "72": 0.1379
+   },
+   "powder_score": 73.08,
+   "n_skill": 184,
+   "pinball": 0.048,
+   "n_pinball": 195,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 68,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0891,
+     "powder_score": 78.85,
+     "bias": -0.0889
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0687,
+     "powder_score": -4.01,
+     "bias": -0.0687
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1077,
+     "powder_score": 87.25,
+     "bias": -0.1034
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.21
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3018,
+     "powder_score": 68.65,
+     "bias": -0.3018
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.0787,
+     "powder_score": 50.01,
+     "bias": -0.0787
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0328,
+     "powder_score": null,
+     "bias": -0.0328
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0328,
+     "powder_score": 87.5,
+     "bias": -0.0328
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0323,
+     "powder_score": 72.22,
+     "bias": -0.0323
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1222,
+     "powder_score": 82.35,
+     "bias": -0.1222
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.206,
+     "powder_score": 47.49,
+     "bias": -0.206
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.28,
+     "bias": -0.0375
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7874,
+     "powder_score": -2.85,
+     "bias": -0.7874
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1293,
+     "powder_score": 70.04,
+     "bias": -0.1293
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0977,
+     "powder_score": 88.39,
+     "bias": -0.0977
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0375,
+     "powder_score": 89.19,
+     "bias": -0.0375
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1106,
+   "rmse": 0.3702,
+   "bias": -0.0825,
+   "mae_by_horizon": {
+    "24": 0.0913,
+    "48": 0.0898,
+    "72": 0.1537
+   },
+   "powder_score": 70.62,
+   "n_skill": 184,
+   "pinball": 0.1215,
+   "n_pinball": 195,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0004,
+   "n_brier6": 68,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.107,
+     "powder_score": 74.74,
+     "bias": -0.0629
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0363,
+     "powder_score": 30.88,
+     "bias": -0.0149
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.1103,
+     "powder_score": -61.52,
+     "bias": -0.0207
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1161,
+     "powder_score": 86.25,
+     "bias": -0.0795
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2166,
+     "powder_score": 69.75,
+     "bias": -0.1849
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3064,
+     "powder_score": 68.18,
+     "bias": -0.2777
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0144,
+     "powder_score": null,
+     "bias": 0.0144
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0033,
+     "powder_score": null,
+     "bias": 0.0033
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0036,
+     "powder_score": 96.09,
+     "bias": 0.0036
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.038,
+     "powder_score": 94.34,
+     "bias": -0.0206
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2141,
+     "powder_score": -35.91,
+     "bias": 0.0846
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.005,
+     "powder_score": 96.85,
+     "bias": 0.005
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.203,
+     "powder_score": null,
+     "bias": 0.203
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0429,
+     "powder_score": 83.65,
+     "bias": -0.0189
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1556,
+     "powder_score": 28.9,
+     "bias": 0.1556
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0513,
+     "powder_score": 55.81,
+     "bias": -0.0093
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0256,
+     "powder_score": null,
+     "bias": 0.0256
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.256,
+     "powder_score": 47.99,
+     "bias": -0.2377
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1839,
+     "powder_score": 73.44,
+     "bias": -0.0398
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.216,
+     "powder_score": 45.2,
+     "bias": -0.1919
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0394,
+     "powder_score": 88.19,
+     "bias": -0.0328
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.823,
+     "powder_score": -7.5,
+     "bias": -0.6563
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0084,
+     "powder_score": 99.04,
+     "bias": 0.0084
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1458,
+     "powder_score": 66.44,
+     "bias": -0.1077
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0133,
+     "powder_score": 95.94,
+     "bias": 0.0133
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0887,
+     "powder_score": 42.05,
+     "bias": -0.0598
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0106,
+     "powder_score": null,
+     "bias": 0.0106
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0061,
+     "powder_score": null,
+     "bias": 0.0061
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.1084,
+     "powder_score": 87.12,
+     "bias": -0.0766
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4506,
+     "powder_score": 8.8,
+     "bias": -0.4293
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.038,
+     "powder_score": 89.05,
+     "bias": -0.0313
+    }
+   },
+   "late": false
+  },
+  "open-powder-ensemble": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.0999,
+   "rmse": 0.3769,
+   "bias": -0.0984,
+   "mae_by_horizon": {
+    "24": 0.0851,
+    "48": 0.083,
+    "72": 0.1338
+   },
+   "powder_score": 73.16,
+   "n_skill": 184,
+   "pinball": 0.0486,
+   "n_pinball": 195,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 68,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0917,
+     "powder_score": 78.22,
+     "bias": -0.0841
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0269,
+     "powder_score": 48.67,
+     "bias": -0.0256
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.07,
+     "powder_score": -5.33,
+     "bias": -0.0673
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1061,
+     "powder_score": 87.43,
+     "bias": -0.1025
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.21,
+     "powder_score": 70.53,
+     "bias": -0.2093
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3014,
+     "powder_score": 68.7,
+     "bias": -0.2998
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0011,
+     "powder_score": null,
+     "bias": 0.0011
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0002,
+     "powder_score": 99.8,
+     "bias": 0.0002
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0303,
+     "powder_score": 95.48,
+     "bias": -0.0303
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.1471,
+     "powder_score": 6.62,
+     "bias": 0.0143
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": null,
+     "bias": 0.0447
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0378,
+     "powder_score": 85.6,
+     "bias": -0.0266
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0411,
+     "powder_score": 81.21,
+     "bias": 0.0411
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0341,
+     "powder_score": 70.67,
+     "bias": -0.0304
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1401,
+     "powder_score": 79.76,
+     "bias": -0.0967
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2061,
+     "powder_score": 47.45,
+     "bias": -0.205
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0366,
+     "powder_score": 88.65,
+     "bias": -0.0309
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7918,
+     "powder_score": -3.44,
+     "bias": -0.7452
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1309,
+     "powder_score": 69.68,
+     "bias": -0.1271
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0011,
+     "powder_score": null,
+     "bias": 0.0011
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0962,
+     "powder_score": 88.57,
+     "bias": -0.0936
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4593,
+     "powder_score": 6.34,
+     "bias": -0.4526
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0394,
+     "powder_score": 88.64,
+     "bias": -0.0356
+    }
+   },
+   "late": false
+  },
+  "open-powder-ml": {
+   "n_scorable": 195,
+   "n_scored": 195,
+   "coverage": 1.0,
+   "mae": 0.1057,
+   "rmse": 0.3739,
+   "bias": -0.0887,
+   "mae_by_horizon": {
+    "24": 0.0913,
+    "48": 0.0896,
+    "72": 0.1382
+   },
+   "powder_score": 71.47,
+   "n_skill": 184,
+   "pinball": 0.0501,
+   "n_pinball": 195,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 68,
+   "tracks": {
+    "full": {
+     "n_scorable": 1805,
+     "n_scored": 1805,
+     "coverage": 1.0,
+     "mae": 0.0976,
+     "powder_score": 76.81,
+     "bias": -0.0766
+    },
+    "region:BE": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.0263,
+     "powder_score": 49.94,
+     "bias": -0.0263
+    },
+    "region:Bayern": {
+     "n_scorable": 149,
+     "n_scored": 149,
+     "coverage": 1.0,
+     "mae": 0.0689,
+     "powder_score": -4.01,
+     "bias": -0.0685
+    },
+    "region:Bernese Oberland": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.1064,
+     "powder_score": 87.4,
+     "bias": -0.1028
+    },
+    "region:Central Switzerland": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.2068,
+     "powder_score": 70.97,
+     "bias": -0.2036
+    },
+    "region:Eastern Switzerland": {
+     "n_scorable": 48,
+     "n_scored": 48,
+     "coverage": 1.0,
+     "mae": 0.3048,
+     "powder_score": 68.35,
+     "bias": -0.2989
+    },
+    "region:FR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GL": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GR": {
+     "n_scorable": 56,
+     "n_scored": 56,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Graub\u00fcnden": {
+     "n_scorable": 200,
+     "n_scored": 200,
+     "coverage": 1.0,
+     "mae": 0.0319,
+     "powder_score": 95.25,
+     "bias": -0.0282
+    },
+    "region:K\u00e4rnten": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.2184,
+     "powder_score": -38.66,
+     "bias": 0.0963
+    },
+    "region:Lombardia": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.0093,
+     "powder_score": 94.46,
+     "bias": 0.0093
+    },
+    "region:Nieder\u00f6sterreich": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1795,
+     "powder_score": null,
+     "bias": 0.1738
+    },
+    "region:Northern French Alps": {
+     "n_scorable": 96,
+     "n_scored": 96,
+     "coverage": 1.0,
+     "mae": 0.0358,
+     "powder_score": 86.35,
+     "bias": -0.0298
+    },
+    "region:Ober\u00f6sterreich": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0344,
+     "powder_score": 84.26,
+     "bias": 0.0344
+    },
+    "region:Piedmont": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0494,
+     "powder_score": 57.45,
+     "bias": -0.0083
+    },
+    "region:SG": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SZ": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2627,
+     "powder_score": 46.63,
+     "bias": -0.2627
+    },
+    "region:Salzburg": {
+     "n_scorable": 29,
+     "n_scored": 29,
+     "coverage": 1.0,
+     "mae": 0.1494,
+     "powder_score": 78.42,
+     "bias": -0.0839
+    },
+    "region:South Tyrol": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.2313,
+     "powder_score": 41.02,
+     "bias": -0.1789
+    },
+    "region:Southern French Alps": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0344,
+     "powder_score": 87.65,
+     "bias": -0.0259
+    },
+    "region:Steiermark": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7863,
+     "powder_score": -2.71,
+     "bias": -0.7052
+    },
+    "region:Ticino": {
+     "n_scorable": 49,
+     "n_scored": 49,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tirol": {
+     "n_scorable": 272,
+     "n_scored": 272,
+     "coverage": 1.0,
+     "mae": 0.1349,
+     "powder_score": 68.74,
+     "bias": -0.1228
+    },
+    "region:Trentino": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0117,
+     "powder_score": 96.44,
+     "bias": 0.0117
+    },
+    "region:UR": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0876,
+     "powder_score": 42.77,
+     "bias": -0.0876
+    },
+    "region:VD": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:VS": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Valais": {
+     "n_scorable": 133,
+     "n_scored": 133,
+     "coverage": 1.0,
+     "mae": 0.0999,
+     "powder_score": 88.13,
+     "bias": -0.0943
+    },
+    "region:Vaud & Fribourg Alps": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.4619,
+     "powder_score": 5.38,
+     "bias": -0.4619
+    },
+    "region:Vorarlberg": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0399,
+     "powder_score": 88.5,
+     "bias": -0.0342
+    }
+   },
+   "late": false
+  }
+ }
+}
