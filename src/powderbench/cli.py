@@ -243,8 +243,12 @@ def resolve(
         result = resolve_round(lg, _parse_date(round_date))
         typer.echo(json.dumps(result, indent=1, default=str) if result else "not resolvable yet")
     else:
-        for rid in resolve_matured(get_league(league) if league else None):
+        failures: list[str] = []
+        for rid in resolve_matured(get_league(league) if league else None, failures=failures):
             typer.echo(f"resolved {rid}")
+        for f in failures:
+            # a GitHub Actions annotation: shows on the run page, run stays green so results still commit
+            typer.echo(f"::warning title=Round not resolved::{f}")
 
 
 @app.command()
