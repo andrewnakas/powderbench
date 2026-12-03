@@ -13,6 +13,7 @@
 # - open-round.yml every hour with league=missing. It opens only a round whose
 #   cutoff is under 24 h away and that was never opened (its scheduled run
 #   was dropped or cancelled, as alps 2026-11-25 was), so it is a no-op otherwise.
+# - resolve.yml once a day from 16:10 UTC, if its 16:00 cron has not started it.
 name: Keeper
 
 on:
