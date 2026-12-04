@@ -10,7 +10,7 @@
   <style>
     /* private league page: everything below the sign-in comes from the
        password-gated API; this file holds no league data */
-    .pv { padding: 28px 0 56px; }
+    .pv { padding-top: 28px; padding-bottom: 56px; }  /* keeps .wrap's side gutter (was 0 on phones) */
     .pv h1 { margin: 0 0 4px; font-size: 1.6rem; }
     .pv h2 { margin: 32px 0 10px; font-size: 1.2rem; }
     .pv .sub { color: var(--muted); margin: 0 0 8px; font-size: .92rem; }
@@ -35,6 +35,13 @@
     .pick .storm-lab { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; text-align: center; margin-top: 10px; }
     .hz.storm { margin-top: 2px; font-weight: 600; color: var(--ink); font-size: 1rem; }
     .pick .p6 b { color: var(--ink); }
+    /* "surprise snow possible": the middle estimate is small, the upper range is not */
+    .warn { border-color: #8a6a1f; border-left: 4px solid #f0b94a; margin: 4px 0 14px; }
+    .warn h3 { margin: 0 0 6px; font-size: 1.05rem; color: #ffd27a; }
+    .warn p { margin: 6px 0; line-height: 1.45; }
+    .warn ul { margin: 6px 0; padding-left: 20px; line-height: 1.5; }
+    .warn .note { margin-top: 10px; }
+    .pick .sur { color: #ffd27a; font-size: .85rem; margin-top: 8px; text-align: center; }
     .recent td.hit { color: var(--accent-2); font-weight: 600; }
     .recent th.obs, .recent td.obs { color: var(--ink); font-weight: 700; }
     .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
@@ -278,6 +285,26 @@
       " to " + day(rd.target_days[2]) }));
     app.append(el("p", { class: "sub", text: "Round " + rd.round_id + ", forecasts locked " + cutoff.toLocaleString() + ". " + (TEXT.round || "") }));
     const ours = rd.forecasts[OURS];
+    // flagged in the page data (private repo, ycpb/surprise.py): plot-windows whose middle estimate is
+    // small while the upper range is high, with what happened on such days in held-out forecasts
+    const when = (h) => (h === 24 ? "on " + labs[0] : labs[[24, 48, 72].indexOf(h)]);
+    const pct = (v) => Math.round(100 * v) + "%";
+    const firstFlag = new Map();  // plot -> its earliest flagged window (the data lists windows in order)
+    for (const f of rd.surprise || []) if (!firstFlag.has(f.station_id)) firstFlag.set(f.station_id, f);
+    if (firstFlag.size) {
+      const order = (sid) => L.plots.findIndex((x) => x.id === sid);
+      const flagged = [...firstFlag.values()].sort((a, b) => order(a.station_id) - order(b.station_id));
+      const lead = flagged.reduce((a, b) => (b.horizon_h < a.horizon_h ? b : a));
+      const plotName = (sid) => (L.plots.find((x) => x.id === sid) || { name: sid }).name;
+      app.append(el("div", { class: "card warn", role: "status" },
+        el("h3", { text: "⚠ Surprise snow possible" }),
+        el("p", { text: "The forecast is small, but its upper range is high:" }),
+        el("ul", {}, ...flagged.map((f) => el("li", { text: plotName(f.station_id) + ": " + fmt(f.main_in) + '" forecast ' +
+          when(f.horizon_h) + ", upper range " + fmt(f.p90) + '"' }))),
+        el("p", { text: "On past days like this, at least 1\" fell " + pct(lead.ge1) + " of the time and 3\" or more " +
+          pct(lead.ge3) + " of the time." }),
+        TEXT.surprise ? el("p", { class: "note", text: TEXT.surprise }) : null));
+    }
     const grid = el("div", { class: "picks" });
     for (const p of L.plots) {
       const card = el("div", { class: "card pick" },
@@ -298,6 +325,10 @@
         [24, 48, 72].forEach((h) => { const r = row(storm, p.id, h); sz.append(el("div", { text: r ? fmt(r.snowfall_in) + '"' : "–" })); });
         card.append(el("div", { class: "storm-lab", text: "Storm model" }), sz);
       }
+      const sf = firstFlag.get(p.id);
+      if (sf) card.append(el("div", { class: "sur", title: "Middle estimate " + fmt(sf.main_in) + '", upper range ' + fmt(sf.p90) +
+        '": on past days like this, 1"+ fell ' + pct(sf.ge1) + " of the time, 3\"+ " + pct(sf.ge3) },
+        "⚠ Surprise snow possible " + when(sf.horizon_h)));
       const r72 = row(ours, p.id, 72);
       if (r72 && r72.prob_6in != null)
         card.append(el("div", { class: "p6" }, "Chance of 6\"+ by " + day(rd.target_days[2], { weekday: "short" }) + ": ",
