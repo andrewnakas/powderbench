@@ -356,15 +356,21 @@
       card.append(hz);
       // the league's storm entry (data.json "storm"): its number and, when it has them, its chances of
       // 6" and 10"+ for each running total
+      // when the storm entry is the headline itself, only its chances are added under the big numbers
       const storm = L.storm && rd.forecasts[L.storm];
+      const stormIsOurs = L.storm === OURS;
+      let chancesShown = false;
       if (storm && [24, 48, 72].some((h) => row(storm, p.id, h))) {
-        const sz = el("div", { class: "hz storm", title: name(L.storm) + ": built for big storms (fine-scale model at the plot); " +
-          "below it, its chance of 6\" and 10\" or more by the end of each day" });
-        [24, 48, 72].forEach((h) => { const r = row(storm, p.id, h); sz.append(el("div", { text: r ? fmt(r.snowfall_in) + '"' : "–" })); });
-        card.append(el("div", { class: "storm-lab", text: "Storm model" }), sz);
+        if (!stormIsOurs) {
+          const sz = el("div", { class: "hz storm", title: name(L.storm) + ": built for big storms (fine-scale model at the plot); " +
+            "below it, its chance of 6\" and 10\" or more by the end of each day" });
+          [24, 48, 72].forEach((h) => { const r = row(storm, p.id, h); sz.append(el("div", { text: r ? fmt(r.snowfall_in) + '"' : "–" })); });
+          card.append(el("div", { class: "storm-lab", text: "Storm model" }), sz);
+        }
         const pct = (v) => (v == null ? "–" : Math.round(100 * v) + "%");
         if ([24, 48, 72].some((h) => { const r = row(storm, p.id, h); return r && r.prob_6in != null; })) {
-          const sp = el("div", { class: "hz storm-p" });
+          const sp = el("div", { class: "hz storm-p", title: "Chance of 6\" and of 10\" or more by the end of each day" });
+          chancesShown = true;
           [24, 48, 72].forEach((h) => {
             const r = row(storm, p.id, h);
             sp.append(el("div", {}, '6"+ ', el("b", { text: pct(r && r.prob_6in) }),
@@ -378,7 +384,7 @@
         '": on past days like this, 1"+ fell ' + pct(sf.ge1) + " of the time, 3\"+ " + pct(sf.ge3) },
         "⚠ Surprise snow possible " + when(sf.horizon_h)));
       const r72 = row(ours, p.id, 72);
-      if (r72 && r72.prob_6in != null)
+      if (r72 && r72.prob_6in != null && !(stormIsOurs && chancesShown))
         card.append(el("div", { class: "p6" }, "Chance of 6\"+ by " + day(rd.target_days[2], { weekday: "short" }) + ": ",
           el("b", { text: Math.round(100 * r72.prob_6in) + "%" })));
       // every forecast for this plot
