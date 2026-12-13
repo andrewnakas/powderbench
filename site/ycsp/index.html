@@ -36,6 +36,13 @@
     .hz.storm { margin-top: 2px; font-weight: 600; color: var(--ink); font-size: 1rem; }
     .hz.storm-p { margin-top: 2px; color: var(--muted); font-size: .74rem; line-height: 1.35; }
     .hz.storm-p b { color: var(--ink); font-weight: 600; }
+    .trk { margin: 8px 0 14px; border-color: var(--accent); }
+    .trk .trk-h { font-weight: 700; font-size: 1.05rem; }
+    .trk .trk-s { color: var(--muted); font-size: .85rem; margin-top: 2px; }
+    .trk .trk-g { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-top: 10px; }
+    .trk .trk-n { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+    .trk .trk-t { font-size: 1.6rem; font-weight: 700; color: var(--accent-2); line-height: 1.25; }
+    .trk .trk-r { color: var(--muted); font-size: .82rem; line-height: 1.4; }
     .pick .p6 b { color: var(--ink); }
     /* "surprise snow possible": the middle estimate is small, the upper range is not */
     .warn { border-color: #8a6a1f; border-left: 4px solid #f0b94a; margin: 4px 0 14px; }
@@ -270,6 +277,7 @@
     if (rd && rounds[0] && rd !== rounds[0])
       app.append(el("div", { class: "card note", text: "Round " + rounds[0].round_id + " (" + day(rounds[0].target_days[0]) +
         " on) takes forecasts until " + new Date(rounds[0].cutoff_utc).toLocaleString() + "; they show here once posted." }));
+    renderTracker(app, L);
     if (rd) renderRound(app, L, rd);
     renderRecent(app, L, rd);
     app.append(el("div", { id: "blend" }));
@@ -278,6 +286,32 @@
     renderObserved(app, L);
     renderLoggers(app, L);
     renderBoard(app, L);
+  }
+
+  // storm-day tracker (Bridger): the board so far today plus the rest of the day from the newest HRRR run
+  function renderTracker(app, L) {
+    const T = L.tracker;
+    if (!T || !T.plots) return;
+    const names = Object.fromEntries((L.plots || []).map((p) => [p.id, p.name]));
+    const card = el("div", { class: "card trk" });
+    card.append(el("div", { class: "trk-h", text: "Snow today, as of " + T.hour + ":00 local" }),
+      el("div", { class: "trk-s", text: "Expected by midnight: the board so far plus the rest of the day from the newest " +
+        "HRRR run (" + T.hrrr + "), learned on past storms. Range: 10–90%." }));
+    const g = el("div", { class: "trk-g" });
+    for (const [sid, v] of Object.entries(T.plots)) {
+      const m = v.morning || {};
+      const ev = [];
+      if (m[L.ours] != null) ev.push(fmt(m[L.ours]) + '"');
+      if (L.storm && L.storm !== L.ours && m[L.storm] != null) ev.push("storm model " + fmt(m[L.storm]) + '"');
+      g.append(el("div", { class: "trk-p" },
+        el("div", { class: "trk-n", text: names[sid] || sid }),
+        el("div", { class: "trk-t", text: fmt(v.total_in) + '"' }),
+        el("div", { class: "trk-r", text: fmt(v.p10_in) + "–" + fmt(v.p90_in) + '" by midnight' }),
+        el("div", { class: "trk-r", text: "So far " + fmt(v.so_far_in) + '", last 3 h ' + fmt(v.last3_in) + '"' }),
+        ev.length ? el("div", { class: "trk-r", text: "Last evening's forecast " + ev.join(", ") }) : null));
+    }
+    card.append(g);
+    app.append(card);
   }
 
   function renderRound(app, L, rd) {
