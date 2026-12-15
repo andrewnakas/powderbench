@@ -1,0 +1,4406 @@
+{
+ "round_id": "2026-12-10",
+ "league": "nohrsc",
+ "resolved_utc": "2026-12-15T12:33:11+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 6070,
+  "station_horizons_voided": 2624
+ },
+ "biggest_24h": {
+  "station_id": "MTLT1:TN:NOHRSC",
+  "resort": "Gatlinburg",
+  "inches": 10.0
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.5603,
+   "rmse": 1.6958,
+   "bias": -0.3726,
+   "mae_by_horizon": {
+    "24": 0.2628,
+    "48": 0.4349,
+    "72": 1.0671
+   },
+   "powder_score": 30.39,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.2293,
+     "powder_score": 13.06,
+     "bias": -0.0388
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.6707,
+     "powder_score": -29.05,
+     "bias": -0.0515
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": -0.3,
+     "bias": -0.0231
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.0722,
+     "powder_score": 35.82,
+     "bias": -0.0582
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.4423,
+     "powder_score": -59.27,
+     "bias": 0.0542
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.003,
+     "powder_score": 89.74,
+     "bias": 0.003
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.023,
+     "powder_score": -97.4,
+     "bias": 0.023
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.6145,
+     "powder_score": 9.33,
+     "bias": -0.3192
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0108,
+     "powder_score": -7500.0,
+     "bias": 0.0108
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0015,
+     "powder_score": 70.85,
+     "bias": 0.0015
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1467,
+     "powder_score": null,
+     "bias": 0.1467
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0017,
+     "powder_score": 88.77,
+     "bias": 0.0017
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.4408,
+     "powder_score": -339.04,
+     "bias": 0.3784
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0517,
+     "powder_score": 24.92,
+     "bias": 0.0285
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0657,
+     "powder_score": 77.96,
+     "bias": -0.0082
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.1541,
+     "powder_score": 45.14,
+     "bias": 0.0135
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4441,
+     "powder_score": 7.2,
+     "bias": -0.1914
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.5151,
+     "powder_score": 25.14,
+     "bias": -1.5151
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0203,
+     "powder_score": 20.32,
+     "bias": -0.0106
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.2358,
+     "powder_score": -3074.04,
+     "bias": 0.2357
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0253,
+     "powder_score": 78.21,
+     "bias": 0.0171
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0004,
+     "powder_score": -40.0,
+     "bias": 0.0004
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1612,
+     "powder_score": 0.56,
+     "bias": -1.1569
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.1593,
+     "powder_score": 27.6,
+     "bias": -0.0945
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0897,
+     "powder_score": 66.12,
+     "bias": 0.0606
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0421,
+     "powder_score": -63.75,
+     "bias": 0.04
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.5478,
+     "powder_score": 45.48,
+     "bias": -0.069
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.1581,
+     "powder_score": -54.07,
+     "bias": 0.0205
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.1402,
+     "powder_score": -74.93,
+     "bias": 0.0201
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.7066,
+     "powder_score": 12.84,
+     "bias": -0.5413
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.145,
+     "powder_score": -14400.0,
+     "bias": 0.145
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0986,
+     "powder_score": 78.57,
+     "bias": 0.06
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.5376,
+     "powder_score": -13.67,
+     "bias": -0.4006
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.071,
+     "powder_score": 22.83,
+     "bias": 0.0148
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.3809,
+     "powder_score": 35.32,
+     "bias": -0.2592
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3987,
+     "powder_score": -0.91,
+     "bias": -0.1502
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 277,
+   "n_scored": 269,
+   "coverage": 0.9711,
+   "mae": 0.7892,
+   "rmse": 1.8056,
+   "bias": -0.2086,
+   "mae_by_horizon": {
+    "24": 0.3079,
+    "48": 0.7433,
+    "72": 1.4763
+   },
+   "powder_score": 0.0,
+   "n_skill": 269,
+   "pinball": 0.3301,
+   "n_pinball": 269,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0131,
+   "n_brier6": 103,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 5893,
+     "coverage": 0.9708,
+     "mae": 0.2612,
+     "powder_score": 0.0,
+     "bias": -0.1131
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.5197,
+     "powder_score": 0.0,
+     "bias": -0.3057
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 51,
+     "coverage": 0.9623,
+     "mae": 0.1169,
+     "powder_score": 0.0,
+     "bias": -0.1168
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 969,
+     "coverage": 0.9798,
+     "mae": 0.274,
+     "powder_score": 0.0,
+     "bias": -0.2576
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 62,
+     "coverage": 0.9254,
+     "mae": 0.0253,
+     "powder_score": 0.0,
+     "bias": 0.0253
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 154,
+     "coverage": 0.9809,
+     "mae": 0.0118,
+     "powder_score": 0.0,
+     "bias": -0.0116
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.6777,
+     "powder_score": 0.0,
+     "bias": -0.4992
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 119,
+     "coverage": 0.9917,
+     "mae": 0.0001,
+     "powder_score": 0.0,
+     "bias": 0.0001
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 61,
+     "coverage": 0.9683,
+     "mae": 0.0052,
+     "powder_score": 0.0,
+     "bias": 0.0052
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 200,
+     "coverage": 0.9091,
+     "mae": 0.0122,
+     "powder_score": 0.0,
+     "bias": 0.0122
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.1004,
+     "powder_score": 0.0,
+     "bias": -0.0204
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 180,
+     "coverage": 0.9836,
+     "mae": 0.069,
+     "powder_score": 0.0,
+     "bias": 0.0435
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 340,
+     "coverage": 0.9942,
+     "mae": 0.2999,
+     "powder_score": 0.0,
+     "bias": 0.2779
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 612,
+     "coverage": 0.9474,
+     "mae": 0.2684,
+     "powder_score": 0.0,
+     "bias": -0.1759
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 226,
+     "coverage": 0.9956,
+     "mae": 0.4797,
+     "powder_score": 0.0,
+     "bias": -0.461
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 2.0238,
+     "powder_score": 0.0,
+     "bias": -2.0238
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 76,
+     "coverage": 0.987,
+     "mae": 0.0258,
+     "powder_score": 0.0,
+     "bias": 0.0049
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0074,
+     "powder_score": 0.0,
+     "bias": -0.0074
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 179,
+     "coverage": 0.9676,
+     "mae": 0.1163,
+     "powder_score": 0.0,
+     "bias": 0.1152
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 64,
+     "coverage": 0.9552,
+     "mae": 0.0003,
+     "powder_score": 0.0,
+     "bias": 0.0003
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 81,
+     "coverage": 0.9205,
+     "mae": 1.0951,
+     "powder_score": 0.0,
+     "bias": -1.095
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.22,
+     "powder_score": 0.0,
+     "bias": -0.22
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 506,
+     "coverage": 0.9656,
+     "mae": 0.2641,
+     "powder_score": 0.0,
+     "bias": 0.2527
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 40,
+     "coverage": 0.9524,
+     "mae": 0.0251,
+     "powder_score": 0.0,
+     "bias": 0.0201
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 57,
+     "coverage": 0.9828,
+     "mae": 1.0026,
+     "powder_score": 0.0,
+     "bias": -0.9886
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 123,
+     "coverage": 0.9762,
+     "mae": 0.0921,
+     "powder_score": 0.0,
+     "bias": -0.0104
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 13,
+     "coverage": 0.7222,
+     "mae": 0.0001,
+     "powder_score": 0.0,
+     "bias": 0.0001
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 202,
+     "coverage": 0.9758,
+     "mae": 0.079,
+     "powder_score": 0.0,
+     "bias": -0.065
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 133,
+     "coverage": 0.9638,
+     "mae": 0.8282,
+     "powder_score": 0.0,
+     "bias": -0.8281
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.001,
+     "powder_score": 0.0,
+     "bias": -0.001
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 166,
+     "coverage": 0.9822,
+     "mae": 0.4449,
+     "powder_score": 0.0,
+     "bias": 0.4449
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 93,
+     "coverage": 0.9894,
+     "mae": 0.4779,
+     "powder_score": 0.0,
+     "bias": -0.4167
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 638,
+     "coverage": 0.9681,
+     "mae": 0.0823,
+     "powder_score": 0.0,
+     "bias": 0.0133
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 32,
+     "coverage": 0.9412,
+     "mae": 0.6252,
+     "powder_score": 0.0,
+     "bias": -0.622
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 203,
+     "coverage": 0.9951,
+     "mae": 0.3963,
+     "powder_score": 0.0,
+     "bias": -0.3909
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.4783,
+   "rmse": 1.5074,
+   "bias": -0.3036,
+   "mae_by_horizon": {
+    "24": 0.2546,
+    "48": 0.3302,
+    "72": 0.9184
+   },
+   "powder_score": 40.62,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.1814,
+     "powder_score": 31.5,
+     "bias": -0.0984
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.5883,
+     "powder_score": -13.19,
+     "bias": -0.2032
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": -0.2,
+     "bias": -0.0232
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.0428,
+     "powder_score": 61.95,
+     "bias": 0.0027
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.2713,
+     "powder_score": 2.0,
+     "bias": -0.1498
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0121,
+     "powder_score": -4.86,
+     "bias": 0.0027
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.6183,
+     "powder_score": 8.76,
+     "bias": -0.3999
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0015,
+     "powder_score": -964.71,
+     "bias": 0.0015
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0003,
+     "powder_score": 95.61,
+     "bias": 0.0003
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0001,
+     "powder_score": 98.72,
+     "bias": 0.0001
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.3534,
+     "powder_score": -251.99,
+     "bias": 0.273
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0169,
+     "powder_score": 75.12,
+     "bias": -0.0082
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.053,
+     "powder_score": 82.23,
+     "bias": -0.0314
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.1658,
+     "powder_score": 41.42,
+     "bias": -0.1073
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4391,
+     "powder_score": 8.17,
+     "bias": -0.2564
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.2345,
+     "powder_score": 39.0,
+     "bias": -0.7741
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0197,
+     "powder_score": 22.76,
+     "bias": -0.0117
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0794,
+     "powder_score": -968.75,
+     "bias": 0.0793
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0098,
+     "powder_score": 91.41,
+     "bias": 0.0041
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1655,
+     "powder_score": 0.16,
+     "bias": -1.163
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.1991,
+     "powder_score": 9.49,
+     "bias": -0.0445
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0667,
+     "powder_score": 74.67,
+     "bias": 0.0378
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0153,
+     "powder_score": 36.35,
+     "bias": 0.0131
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.4963,
+     "powder_score": 50.05,
+     "bias": -0.1588
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.0976,
+     "powder_score": 3.59,
+     "bias": 0.0202
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.1035,
+     "powder_score": -31.89,
+     "bias": -0.0311
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.4895,
+     "powder_score": 41.69,
+     "bias": -0.2738
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.141,
+     "powder_score": -14000.0,
+     "bias": 0.1403
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0724,
+     "powder_score": 84.26,
+     "bias": 0.0263
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.4855,
+     "powder_score": -2.66,
+     "bias": -0.4463
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.0578,
+     "powder_score": 39.11,
+     "bias": -0.0225
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.3243,
+     "powder_score": 44.89,
+     "bias": -0.1453
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3482,
+     "powder_score": 11.82,
+     "bias": -0.2322
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.5627,
+   "rmse": 1.6704,
+   "bias": -0.238,
+   "mae_by_horizon": {
+    "24": 0.2745,
+    "48": 0.3885,
+    "72": 1.1113
+   },
+   "powder_score": 30.02,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.2472,
+     "powder_score": 6.45,
+     "bias": -0.0179
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.7111,
+     "powder_score": -36.81,
+     "bias": 0.0904
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0297,
+     "powder_score": -27.7,
+     "bias": -0.0093
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": 64.47,
+     "bias": 0.0
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.4297,
+     "powder_score": -55.73,
+     "bias": 0.0207
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0009,
+     "powder_score": 96.49,
+     "bias": 0.0009
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.1162,
+     "powder_score": -895.31,
+     "bias": 0.1162
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.7001,
+     "powder_score": -3.31,
+     "bias": -0.4147
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0082,
+     "powder_score": -5658.82,
+     "bias": 0.0082
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0001,
+     "powder_score": 98.75,
+     "bias": 0.0001
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1243,
+     "powder_score": null,
+     "bias": 0.1243
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0007,
+     "powder_score": 93.99,
+     "bias": 0.0007
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.1768,
+     "powder_score": -76.1,
+     "bias": 0.0976
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0178,
+     "powder_score": 73.84,
+     "bias": -0.0068
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0678,
+     "powder_score": 77.26,
+     "bias": -0.0043
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.2027,
+     "powder_score": 27.32,
+     "bias": -0.0058
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.516,
+     "powder_score": -7.93,
+     "bias": -0.1703
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.2756,
+     "powder_score": 36.97,
+     "bias": -0.7344
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0184,
+     "powder_score": 27.9,
+     "bias": -0.0148
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.1905,
+     "powder_score": -2463.94,
+     "bias": 0.1904
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0101,
+     "powder_score": 91.19,
+     "bias": 0.004
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1653,
+     "powder_score": 0.19,
+     "bias": -1.1624
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.158,
+     "powder_score": 28.17,
+     "bias": -0.0441
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0801,
+     "powder_score": 69.56,
+     "bias": 0.0498
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0038,
+     "powder_score": 84.26,
+     "bias": -0.0012
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.5409,
+     "powder_score": 46.16,
+     "bias": -0.2789
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.1335,
+     "powder_score": -31.92,
+     "bias": 0.0181
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.1321,
+     "powder_score": -66.47,
+     "bias": 0.0188
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.5744,
+     "powder_score": 32.28,
+     "bias": -0.315
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.143,
+     "powder_score": -14200.0,
+     "bias": 0.1423
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0739,
+     "powder_score": 83.49,
+     "bias": 0.0304
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.442,
+     "powder_score": 6.52,
+     "bias": -0.385
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.2294,
+     "powder_score": -162.8,
+     "bias": 0.2097
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.538,
+     "powder_score": 8.57,
+     "bias": -0.2519
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.4013,
+     "powder_score": -1.73,
+     "bias": -0.1564
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.554,
+   "rmse": 1.5815,
+   "bias": -0.2032,
+   "mae_by_horizon": {
+    "24": 0.3083,
+    "48": 0.4323,
+    "72": 0.9925
+   },
+   "powder_score": 30.67,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.2337,
+     "powder_score": 12.06,
+     "bias": -0.0597
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.8544,
+     "powder_score": -64.39,
+     "bias": 0.1443
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.2634,
+     "powder_score": -134.19,
+     "bias": 0.2629
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.2747,
+     "powder_score": 1.27,
+     "bias": -0.1908
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0345,
+     "powder_score": -198.95,
+     "bias": 0.015
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 1.0043,
+     "powder_score": -48.19,
+     "bias": -0.0567
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0103,
+     "powder_score": -7188.24,
+     "bias": 0.0103
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.025,
+     "powder_score": -254.55,
+     "bias": 0.025
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.5786,
+     "powder_score": -476.29,
+     "bias": 0.5426
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0496,
+     "powder_score": 26.94,
+     "bias": 0.0284
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0869,
+     "powder_score": 70.86,
+     "bias": 0.0396
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.175,
+     "powder_score": 38.44,
+     "bias": -0.102
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4711,
+     "powder_score": 1.51,
+     "bias": -0.3497
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.2736,
+     "powder_score": 37.07,
+     "bias": -0.8753
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.022,
+     "powder_score": 13.9,
+     "bias": -0.012
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0564,
+     "powder_score": -658.65,
+     "bias": 0.0438
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0208,
+     "powder_score": 81.53,
+     "bias": 0.0183
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.001,
+     "powder_score": -250.0,
+     "bias": 0.001
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1614,
+     "powder_score": 0.54,
+     "bias": -1.1579
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.2246,
+     "powder_score": -2.08,
+     "bias": -0.011
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.2504,
+     "powder_score": 8.59,
+     "bias": 0.2491
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.1322,
+     "powder_score": -452.99,
+     "bias": 0.1322
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.7562,
+     "powder_score": 24.54,
+     "bias": -0.3924
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.2555,
+     "powder_score": -142.93,
+     "bias": 0.1997
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.1622,
+     "powder_score": -103.48,
+     "bias": 0.0128
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.5533,
+     "powder_score": 33.57,
+     "bias": -0.3514
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.2383,
+     "powder_score": -23733.33,
+     "bias": 0.2377
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.2854,
+     "powder_score": 39.47,
+     "bias": 0.2574
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.5784,
+     "powder_score": -22.32,
+     "bias": -0.4967
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.055,
+     "powder_score": 42.29,
+     "bias": -0.0138
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.5872,
+     "powder_score": 0.75,
+     "bias": 0.3772
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3479,
+     "powder_score": 12.1,
+     "bias": -0.2327
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.6039,
+   "rmse": 1.7376,
+   "bias": -0.2196,
+   "mae_by_horizon": {
+    "24": 0.2771,
+    "48": 0.486,
+    "72": 1.1386
+   },
+   "powder_score": 24.53,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.2434,
+     "powder_score": 7.84,
+     "bias": -0.0495
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.7963,
+     "powder_score": -53.2,
+     "bias": -0.2109
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.0967,
+     "powder_score": 14.01,
+     "bias": 0.0952
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.2717,
+     "powder_score": 1.85,
+     "bias": -0.1821
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0482,
+     "powder_score": -273.94,
+     "bias": 0.0281
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.623,
+     "powder_score": 8.07,
+     "bias": -0.3589
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.1084,
+     "powder_score": -76352.94,
+     "bias": 0.1084
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0323,
+     "powder_score": -521.63,
+     "bias": 0.0323
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0005,
+     "powder_score": 95.72,
+     "bias": 0.0005
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.7282,
+     "powder_score": -625.3,
+     "bias": 0.7282
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0187,
+     "powder_score": 72.38,
+     "bias": -0.006
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.1234,
+     "powder_score": 58.6,
+     "bias": 0.0577
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.2294,
+     "powder_score": 19.01,
+     "bias": -0.1567
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4991,
+     "powder_score": -2.66,
+     "bias": -0.1053
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.635,
+     "powder_score": 19.21,
+     "bias": -0.031
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0662,
+     "powder_score": -159.67,
+     "bias": 0.0438
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0131,
+     "powder_score": -75.96,
+     "bias": 0.0106
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0158,
+     "powder_score": 86.1,
+     "bias": 0.0112
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.167,
+     "powder_score": 0.0,
+     "bias": -1.167
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.1965,
+     "powder_score": 10.7,
+     "bias": 0.1154
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.1697,
+     "powder_score": 34.86,
+     "bias": 0.1622
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.1684,
+     "powder_score": -575.4,
+     "bias": 0.1684
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.8678,
+     "powder_score": 12.36,
+     "bias": 0.5148
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.2878,
+     "powder_score": -200.64,
+     "bias": 0.2232
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.0775,
+     "powder_score": 4.21,
+     "bias": -0.0634
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.5574,
+     "powder_score": 32.93,
+     "bias": -0.1727
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.4477,
+     "powder_score": -44666.67,
+     "bias": 0.447
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.1038,
+     "powder_score": 77.8,
+     "bias": 0.0577
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.5032,
+     "powder_score": -6.3,
+     "bias": -0.4527
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.2315,
+     "powder_score": -173.84,
+     "bias": 0.1348
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.3535,
+     "powder_score": 39.93,
+     "bias": 0.0804
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3711,
+     "powder_score": 5.92,
+     "bias": -0.3148
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.4465,
+   "rmse": 1.4386,
+   "bias": -0.3599,
+   "mae_by_horizon": {
+    "24": 0.2398,
+    "48": 0.2883,
+    "72": 0.8766
+   },
+   "powder_score": 44.58,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 277,
+     "coverage": 0.0456,
+     "mae": 0.4465,
+     "powder_score": 44.58,
+     "bias": -0.3599
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 9,
+     "coverage": 0.0882,
+     "mae": 0.9608,
+     "powder_score": -13.78,
+     "bias": -0.9608
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 8,
+     "coverage": 0.186,
+     "mae": 0.125,
+     "powder_score": 0.0,
+     "bias": -0.125
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 13,
+     "coverage": 0.2453,
+     "mae": 0.0008,
+     "powder_score": -42.86,
+     "bias": -0.0008
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 14,
+     "coverage": 0.0142,
+     "mae": 0.6914,
+     "powder_score": 24.09,
+     "bias": -0.6365
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 12,
+     "coverage": 0.1791,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 8,
+     "coverage": 0.051,
+     "mae": 0.0931,
+     "powder_score": null,
+     "bias": 0.0931
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 4,
+     "coverage": 0.058,
+     "mae": 0.2217,
+     "powder_score": 64.53,
+     "bias": 0.2217
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 8,
+     "coverage": 0.0667,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 9,
+     "coverage": 0.0409,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 3,
+     "coverage": 0.6,
+     "mae": 0.7667,
+     "powder_score": -360.0,
+     "bias": 0.6333
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 10,
+     "coverage": 0.0546,
+     "mae": 0.0002,
+     "powder_score": 99.82,
+     "bias": -0.0002
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 12,
+     "coverage": 0.0351,
+     "mae": 0.18,
+     "powder_score": 90.2,
+     "bias": -0.0973
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 15,
+     "coverage": 0.0232,
+     "mae": 0.1199,
+     "powder_score": 66.07,
+     "bias": -0.103
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 9,
+     "coverage": 0.0396,
+     "mae": 0.6574,
+     "powder_score": 24.14,
+     "bias": -0.6512
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 12,
+     "coverage": 0.5714,
+     "mae": 0.976,
+     "powder_score": 50.37,
+     "bias": -0.7107
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 8,
+     "coverage": 0.0432,
+     "mae": 0.097,
+     "powder_score": 88.07,
+     "bias": -0.016
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 9,
+     "coverage": 0.1343,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 12,
+     "coverage": 0.1364,
+     "mae": 1.375,
+     "powder_score": 0.0,
+     "bias": -1.375
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 8,
+     "coverage": 0.2286,
+     "mae": 0.0155,
+     "powder_score": 68.92,
+     "bias": -0.0155
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 15,
+     "coverage": 0.0286,
+     "mae": 0.0251,
+     "powder_score": 98.06,
+     "bias": -0.0251
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 6,
+     "coverage": 0.1429,
+     "mae": 0.0003,
+     "powder_score": 0.0,
+     "bias": -0.0003
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 6,
+     "coverage": 0.1034,
+     "mae": 0.492,
+     "powder_score": 10.55,
+     "bias": -0.492
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 8,
+     "coverage": 0.0635,
+     "mae": 0.077,
+     "powder_score": 90.06,
+     "bias": -0.077
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 15,
+     "coverage": 0.0725,
+     "mae": 0.9447,
+     "powder_score": -10.73,
+     "bias": -0.6359
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 7,
+     "coverage": 0.0507,
+     "mae": 3.4379,
+     "powder_score": 14.36,
+     "bias": -3.2367
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 12,
+     "coverage": 0.071,
+     "mae": 0.1105,
+     "powder_score": 87.67,
+     "bias": -0.0262
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 3,
+     "coverage": 0.0319,
+     "mae": 0.0873,
+     "powder_score": 47.6,
+     "bias": 0.0227
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 12,
+     "coverage": 0.0182,
+     "mae": 0.2993,
+     "powder_score": 27.5,
+     "bias": -0.0284
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 8,
+     "coverage": 0.2353,
+     "mae": 0.7014,
+     "powder_score": 59.19,
+     "bias": -0.7014
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 1,
+     "coverage": 0.0049,
+     "mae": 0.5,
+     "powder_score": 0.0,
+     "bias": -0.5
+    }
+   },
+   "late": false
+  },
+  "baseline-nbm": {
+   "n_scorable": 277,
+   "n_scored": 268,
+   "coverage": 0.9675,
+   "mae": 0.3998,
+   "rmse": 1.0162,
+   "bias": -0.2331,
+   "mae_by_horizon": {
+    "24": 0.1805,
+    "48": 0.3212,
+    "72": 0.7516
+   },
+   "powder_score": 50.77,
+   "n_skill": 260,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 5968,
+     "coverage": 0.9832,
+     "mae": 0.1851,
+     "powder_score": 29.69,
+     "bias": -0.0585
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0264,
+     "powder_score": -13.6,
+     "bias": -0.0137
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.0591,
+     "powder_score": 47.42,
+     "bias": 0.0268
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.2622,
+     "powder_score": 5.27,
+     "bias": -0.0155
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0142,
+     "powder_score": -23.14,
+     "bias": -0.0062
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.57,
+     "powder_score": 15.89,
+     "bias": -0.021
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.001,
+     "powder_score": -588.24,
+     "bias": 0.001
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.1958,
+     "powder_score": -95.02,
+     "bias": 0.1154
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0252,
+     "powder_score": 65.73,
+     "bias": -0.0011
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0564,
+     "powder_score": 81.07,
+     "bias": -0.0402
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.2587,
+     "powder_score": 10.32,
+     "bias": -0.2336
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4747,
+     "powder_score": 1.09,
+     "bias": -0.152
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.3057,
+     "powder_score": 35.48,
+     "bias": -0.0045
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0429,
+     "powder_score": -68.08,
+     "bias": 0.0412
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0186,
+     "powder_score": -150.48,
+     "bias": 0.0068
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.008,
+     "powder_score": 92.87,
+     "bias": -0.0001
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1351,
+     "powder_score": 2.9,
+     "bias": -1.0985
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.31,
+     "powder_score": -40.92,
+     "bias": 0.0539
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0457,
+     "powder_score": 83.0,
+     "bias": 0.0055
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0026,
+     "powder_score": 89.14,
+     "bias": -0.0026
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.5572,
+     "powder_score": 43.85,
+     "bias": 0.1244
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.0797,
+     "powder_score": 21.88,
+     "bias": -0.0369
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.0916,
+     "powder_score": -12.31,
+     "bias": -0.0513
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.6135,
+     "powder_score": 26.53,
+     "bias": 0.2642
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0257,
+     "powder_score": -2466.67,
+     "bias": 0.025
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0609,
+     "powder_score": 86.82,
+     "bias": 0.0069
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.4795,
+     "powder_score": 1.99,
+     "bias": 0.0851
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.0631,
+     "powder_score": 35.47,
+     "bias": -0.0507
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.4257,
+     "powder_score": 27.65,
+     "bias": -0.0766
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3338,
+     "powder_score": 15.56,
+     "bias": -0.1952
+    }
+   },
+   "late": false
+  },
+  "baseline-ndfd": {
+   "n_scorable": 277,
+   "n_scored": 172,
+   "coverage": 0.6209,
+   "mae": 0.3485,
+   "rmse": 1.0567,
+   "bias": -0.2422,
+   "mae_by_horizon": {
+    "24": 0.2524,
+    "48": 0.4516
+   },
+   "powder_score": 33.11,
+   "n_skill": 169,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 4038,
+     "coverage": 0.6652,
+     "mae": 0.1091,
+     "powder_score": 2.09,
+     "bias": -0.0192
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 30,
+     "coverage": 0.6977,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 17,
+     "coverage": 0.3208,
+     "mae": 0.2357,
+     "powder_score": -0.05,
+     "bias": -0.2357
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 694,
+     "coverage": 0.7017,
+     "mae": 0.0963,
+     "powder_score": 9.83,
+     "bias": -0.0862
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 46,
+     "coverage": 0.6866,
+     "mae": 0.0754,
+     "powder_score": -2479.44,
+     "bias": 0.0754
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 114,
+     "coverage": 0.7261,
+     "mae": 0.0021,
+     "powder_score": -7900.0,
+     "bias": 0.0021
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 39,
+     "coverage": 0.5652,
+     "mae": 0.3912,
+     "powder_score": 26.15,
+     "bias": -0.3789
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 93,
+     "coverage": 0.775,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 46,
+     "coverage": 0.7302,
+     "mae": 0.0287,
+     "powder_score": -329.97,
+     "bias": 0.0287
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 150,
+     "coverage": 0.6818,
+     "mae": 0.0994,
+     "powder_score": -3866.85,
+     "bias": 0.0994
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 4,
+     "coverage": 0.8,
+     "mae": 0.2225,
+     "powder_score": -194.7,
+     "bias": 0.032
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 126,
+     "coverage": 0.6885,
+     "mae": 0.1871,
+     "powder_score": -514.55,
+     "bias": 0.1616
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 237,
+     "coverage": 0.693,
+     "mae": 0.0639,
+     "powder_score": 63.59,
+     "bias": -0.0084
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 447,
+     "coverage": 0.692,
+     "mae": 0.0016,
+     "powder_score": 95.38,
+     "bias": 0.0016
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 98,
+     "coverage": 0.4317,
+     "mae": 0.2254,
+     "powder_score": -19.67,
+     "bias": -0.0656
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 15,
+     "coverage": 0.7143,
+     "mae": 1.7793,
+     "powder_score": 8.6,
+     "bias": -1.582
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 48,
+     "coverage": 0.6234,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 20,
+     "coverage": 0.7143,
+     "mae": 0.0002,
+     "powder_score": 0.0,
+     "bias": -0.0002
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 127,
+     "coverage": 0.6865,
+     "mae": 0.0969,
+     "powder_score": -113.22,
+     "bias": 0.0969
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 45,
+     "coverage": 0.6716,
+     "mae": 0.1276,
+     "powder_score": -534900.0,
+     "bias": 0.1276
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 61,
+     "coverage": 0.6932,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 20,
+     "coverage": 0.5714,
+     "mae": 0.2295,
+     "powder_score": 0.2,
+     "bias": -0.2106
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 371,
+     "coverage": 0.708,
+     "mae": 0.1489,
+     "powder_score": -49.03,
+     "bias": 0.1129
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 31,
+     "coverage": 0.7381,
+     "mae": 0.069,
+     "powder_score": -610.63,
+     "bias": 0.0689
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 33,
+     "coverage": 0.569,
+     "mae": 0.6917,
+     "powder_score": 20.47,
+     "bias": -0.4635
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 93,
+     "coverage": 0.7381,
+     "mae": 0.1122,
+     "powder_score": -89.21,
+     "bias": 0.0879
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 12,
+     "coverage": 0.6667,
+     "mae": 0.0842,
+     "powder_score": null,
+     "bias": 0.0842
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 145,
+     "coverage": 0.7005,
+     "mae": 0.0611,
+     "powder_score": -8.71,
+     "bias": -0.0562
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 96,
+     "coverage": 0.6957,
+     "mae": 0.3184,
+     "powder_score": 11.26,
+     "bias": -0.2317
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 0.001,
+     "powder_score": 0.0,
+     "bias": -0.001
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 115,
+     "coverage": 0.6805,
+     "mae": 0.1831,
+     "powder_score": 18.3,
+     "bias": 0.168
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 41,
+     "coverage": 0.4362,
+     "mae": 0.3603,
+     "powder_score": 38.32,
+     "bias": -0.3252
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 468,
+     "coverage": 0.7102,
+     "mae": 0.0192,
+     "powder_score": 23.16,
+     "bias": 0.0141
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 24,
+     "coverage": 0.7059,
+     "mae": 0.3631,
+     "powder_score": 29.19,
+     "bias": -0.2208
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 125,
+     "coverage": 0.6127,
+     "mae": 0.2249,
+     "powder_score": 8.45,
+     "bias": -0.2116
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.5275,
+   "rmse": 1.4511,
+   "bias": -0.2092,
+   "mae_by_horizon": {
+    "24": 0.2323,
+    "48": 0.4012,
+    "72": 1.0324
+   },
+   "powder_score": 33.92,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 277,
+     "coverage": 0.0456,
+     "mae": 0.5275,
+     "powder_score": 33.92,
+     "bias": -0.2092
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 9,
+     "coverage": 0.0882,
+     "mae": 2.3548,
+     "powder_score": -178.86,
+     "bias": 1.6881
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 8,
+     "coverage": 0.186,
+     "mae": 0.125,
+     "powder_score": 0.0,
+     "bias": -0.125
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 13,
+     "coverage": 0.2453,
+     "mae": 0.0337,
+     "powder_score": -6157.14,
+     "bias": 0.0331
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 14,
+     "coverage": 0.0142,
+     "mae": 1.0596,
+     "powder_score": -16.35,
+     "bias": -1.0596
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 12,
+     "coverage": 0.1791,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 8,
+     "coverage": 0.051,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 4,
+     "coverage": 0.058,
+     "mae": 0.157,
+     "powder_score": 74.89,
+     "bias": 0.139
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 8,
+     "coverage": 0.0667,
+     "mae": 0.0622,
+     "powder_score": -16500.0,
+     "bias": 0.0622
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 9,
+     "coverage": 0.0409,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 3,
+     "coverage": 0.6,
+     "mae": 0.612,
+     "powder_score": -267.2,
+     "bias": 0.4787
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 10,
+     "coverage": 0.0546,
+     "mae": 0.0002,
+     "powder_score": 99.82,
+     "bias": -0.0002
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 12,
+     "coverage": 0.0351,
+     "mae": 0.2504,
+     "powder_score": 86.37,
+     "bias": -0.0539
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 15,
+     "coverage": 0.0232,
+     "mae": 0.3088,
+     "powder_score": 12.64,
+     "bias": -0.3088
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 9,
+     "coverage": 0.0396,
+     "mae": 0.8562,
+     "powder_score": 1.21,
+     "bias": -0.7338
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 12,
+     "coverage": 0.5714,
+     "mae": 1.4342,
+     "powder_score": 27.07,
+     "bias": 0.3324
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 8,
+     "coverage": 0.0432,
+     "mae": 0.1624,
+     "powder_score": 80.02,
+     "bias": 0.0839
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 9,
+     "coverage": 0.1343,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 12,
+     "coverage": 0.1364,
+     "mae": 1.375,
+     "powder_score": 0.0,
+     "bias": -1.375
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 8,
+     "coverage": 0.2286,
+     "mae": 0.0398,
+     "powder_score": 20.3,
+     "bias": 0.0222
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 15,
+     "coverage": 0.0286,
+     "mae": 0.1893,
+     "powder_score": 85.32,
+     "bias": 0.1891
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 6,
+     "coverage": 0.1429,
+     "mae": 0.177,
+     "powder_score": -53000.0,
+     "bias": 0.177
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 6,
+     "coverage": 0.1034,
+     "mae": 0.0627,
+     "powder_score": 88.61,
+     "bias": -0.0053
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 8,
+     "coverage": 0.0635,
+     "mae": 0.1939,
+     "powder_score": 74.07,
+     "bias": -0.1386
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 15,
+     "coverage": 0.0725,
+     "mae": 0.9023,
+     "powder_score": -5.76,
+     "bias": -0.9023
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 7,
+     "coverage": 0.0507,
+     "mae": 2.8274,
+     "powder_score": 29.57,
+     "bias": -2.8274
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 12,
+     "coverage": 0.071,
+     "mae": 0.3238,
+     "powder_score": 63.87,
+     "bias": 0.2011
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 3,
+     "coverage": 0.0319,
+     "mae": 0.1333,
+     "powder_score": 20.0,
+     "bias": -0.1333
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 12,
+     "coverage": 0.0182,
+     "mae": 0.2832,
+     "powder_score": 31.4,
+     "bias": -0.0078
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 8,
+     "coverage": 0.2353,
+     "mae": 0.3554,
+     "powder_score": 79.32,
+     "bias": -0.3349
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 1,
+     "coverage": 0.0049,
+     "mae": 0.5,
+     "powder_score": 0.0,
+     "bias": -0.5
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.6932,
+   "rmse": 1.8703,
+   "bias": -0.4635,
+   "mae_by_horizon": {
+    "24": 0.3787,
+    "48": 0.5319,
+    "72": 1.2603
+   },
+   "powder_score": 13.08,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6031,
+     "coverage": 0.9936,
+     "mae": 0.2658,
+     "powder_score": -0.34,
+     "bias": -0.16
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.7519,
+     "powder_score": -44.67,
+     "bias": -0.4832
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 52,
+     "coverage": 0.9811,
+     "mae": 0.1157,
+     "powder_score": -0.96,
+     "bias": -0.1157
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.4078,
+     "powder_score": -46.51,
+     "bias": -0.162
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0115,
+     "powder_score": 0.39,
+     "bias": -0.0115
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 60,
+     "coverage": 0.8696,
+     "mae": 1.0334,
+     "powder_score": -76.83,
+     "bias": -0.2369
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 214,
+     "coverage": 0.9727,
+     "mae": 0.0,
+     "powder_score": 99.75,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 3,
+     "coverage": 0.6,
+     "mae": 0.2667,
+     "powder_score": -60.0,
+     "bias": -0.2667
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0756,
+     "powder_score": -11.39,
+     "bias": 0.0494
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 341,
+     "coverage": 0.9971,
+     "mae": 0.0767,
+     "powder_score": 74.35,
+     "bias": -0.0092
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 644,
+     "coverage": 0.9969,
+     "mae": 0.2974,
+     "powder_score": -3.69,
+     "bias": -0.2841
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 223,
+     "coverage": 0.9824,
+     "mae": 0.5696,
+     "powder_score": -15.42,
+     "bias": -0.3777
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 2.0238,
+     "powder_score": 0.0,
+     "bias": -2.0238
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.017,
+     "powder_score": 33.2,
+     "bias": -0.017
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0075,
+     "powder_score": -0.48,
+     "bias": -0.0075
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0115,
+     "powder_score": 89.78,
+     "bias": 0.0071
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.167,
+     "powder_score": -5.07,
+     "bias": -0.9966
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.1914,
+     "powder_score": 13.0,
+     "bias": -0.1913
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 517,
+     "coverage": 0.9866,
+     "mae": 0.0592,
+     "powder_score": 77.69,
+     "bias": 0.0041
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0027,
+     "powder_score": 88.55,
+     "bias": -0.0025
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 1.0449,
+     "powder_score": -4.48,
+     "bias": -1.0449
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 123,
+     "coverage": 0.9762,
+     "mae": 0.0921,
+     "powder_score": 18.48,
+     "bias": -0.0921
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.0692,
+     "powder_score": 16.58,
+     "bias": -0.0691
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 1.0847,
+     "powder_score": -27.64,
+     "bias": -0.5484
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.1268,
+     "powder_score": 71.79,
+     "bias": 0.0558
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.6415,
+     "powder_score": -35.67,
+     "bias": -0.4096
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 658,
+     "coverage": 0.9985,
+     "mae": 0.0685,
+     "powder_score": 31.35,
+     "bias": -0.0684
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.6298,
+     "powder_score": -7.03,
+     "bias": -0.6298
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.5472,
+     "powder_score": -38.75,
+     "bias": -0.3265
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.5365,
+   "rmse": 1.5188,
+   "bias": -0.2726,
+   "mae_by_horizon": {
+    "24": 0.288,
+    "48": 0.4263,
+    "72": 0.9658
+   },
+   "powder_score": 33.2,
+   "n_skill": 269,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.1853,
+     "powder_score": 29.94,
+     "bias": -0.0994
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.6708,
+     "powder_score": -29.06,
+     "bias": -0.1494
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.036,
+     "powder_score": 68.03,
+     "bias": -0.0092
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.2862,
+     "powder_score": -3.93,
+     "bias": -0.1578
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0106,
+     "powder_score": 8.06,
+     "bias": 0.0063
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.7549,
+     "powder_score": -11.39,
+     "bias": -0.4393
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.2674,
+     "powder_score": -166.33,
+     "bias": -0.009
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0148,
+     "powder_score": 78.18,
+     "bias": -0.0115
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0542,
+     "powder_score": 81.81,
+     "bias": -0.0542
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.1487,
+     "powder_score": 47.15,
+     "bias": -0.0728
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4597,
+     "powder_score": 3.75,
+     "bias": -0.348
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.2698,
+     "powder_score": 37.26,
+     "bias": -0.3325
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.016,
+     "powder_score": 37.42,
+     "bias": -0.016
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.1979,
+     "powder_score": -2564.42,
+     "bias": 0.1977
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0044,
+     "powder_score": 96.18,
+     "bias": 0.0026
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.167,
+     "powder_score": 0.0,
+     "bias": -1.167
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.2262,
+     "powder_score": -2.82,
+     "bias": -0.0699
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0305,
+     "powder_score": 88.78,
+     "bias": -0.02
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0026,
+     "powder_score": 89.14,
+     "bias": -0.0026
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.5015,
+     "powder_score": 49.18,
+     "bias": -0.3169
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.0704,
+     "powder_score": 34.18,
+     "bias": -0.0656
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.109,
+     "powder_score": -38.82,
+     "bias": -0.0206
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.6002,
+     "powder_score": 29.78,
+     "bias": 0.0019
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.001,
+     "powder_score": 0.0,
+     "bias": -0.001
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0541,
+     "powder_score": 88.51,
+     "bias": -0.008
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.4927,
+     "powder_score": -4.19,
+     "bias": -0.4769
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.0528,
+     "powder_score": 46.66,
+     "bias": -0.0449
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.4186,
+     "powder_score": 28.87,
+     "bias": -0.3503
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3682,
+     "powder_score": 6.64,
+     "bias": -0.0418
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.6561,
+   "rmse": 1.8642,
+   "bias": -0.6561,
+   "mae_by_horizon": {
+    "24": 0.2612,
+    "48": 0.5474,
+    "72": 1.2653
+   },
+   "powder_score": 17.92,
+   "n_skill": 269,
+   "pinball": 0.328,
+   "n_pinball": 277,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0097,
+   "n_brier6": 103,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.2305,
+     "powder_score": 13.42,
+     "bias": -0.2305
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.6777,
+     "powder_score": -30.39,
+     "bias": -0.6777
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0233,
+     "powder_score": 0.0,
+     "bias": -0.0233
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.1135,
+     "powder_score": -0.96,
+     "bias": -0.1135
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.3151,
+     "powder_score": -12.84,
+     "bias": -0.3151
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0115,
+     "powder_score": 0.39,
+     "bias": -0.0115
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.8685,
+     "powder_score": -28.16,
+     "bias": -0.8685
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.1604,
+     "powder_score": -59.76,
+     "bias": -0.1604
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0132,
+     "powder_score": 80.61,
+     "bias": -0.0132
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.056,
+     "powder_score": 81.22,
+     "bias": -0.056
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.2934,
+     "powder_score": -1.93,
+     "bias": -0.2934
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.5174,
+     "powder_score": -7.89,
+     "bias": -0.5174
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 2.0238,
+     "powder_score": 0.0,
+     "bias": -2.0238
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.017,
+     "powder_score": 33.2,
+     "bias": -0.017
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.0075,
+     "powder_score": -0.48,
+     "bias": -0.0075
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.006,
+     "powder_score": 94.66,
+     "bias": -0.006
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.167,
+     "powder_score": 0.0,
+     "bias": -1.167
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.2258,
+     "powder_score": -2.64,
+     "bias": -0.2258
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0305,
+     "powder_score": 88.64,
+     "bias": -0.0305
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0026,
+     "powder_score": 89.14,
+     "bias": -0.0026
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 1.0571,
+     "powder_score": -5.71,
+     "bias": -1.0571
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.0899,
+     "powder_score": 18.5,
+     "bias": -0.0899
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.0836,
+     "powder_score": -2.17,
+     "bias": -0.0836
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.8914,
+     "powder_score": -8.5,
+     "bias": -0.8914
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.001,
+     "powder_score": 0.0,
+     "bias": -0.001
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0494,
+     "powder_score": 89.5,
+     "bias": -0.0494
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.5779,
+     "powder_score": -22.21,
+     "bias": -0.5779
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.0684,
+     "powder_score": 31.35,
+     "bias": -0.0684
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.6298,
+     "powder_score": -7.03,
+     "bias": -0.6298
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.4683,
+     "powder_score": -18.74,
+     "bias": -0.4683
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 277,
+   "n_scored": 277,
+   "coverage": 1.0,
+   "mae": 0.4318,
+   "rmse": 1.2013,
+   "bias": -0.2551,
+   "mae_by_horizon": {
+    "24": 0.2449,
+    "48": 0.3315,
+    "72": 0.7738
+   },
+   "powder_score": 46.85,
+   "n_skill": 269,
+   "pinball": 0.1983,
+   "n_pinball": 277,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0096,
+   "n_brier6": 103,
+   "tracks": {
+    "full": {
+     "n_scorable": 6070,
+     "n_scored": 6070,
+     "coverage": 1.0,
+     "mae": 0.1997,
+     "powder_score": 24.48,
+     "bias": -0.0525
+    },
+    "region:AK": {
+     "n_scorable": 102,
+     "n_scored": 102,
+     "coverage": 1.0,
+     "mae": 0.5293,
+     "powder_score": -1.84,
+     "bias": -0.1328
+    },
+    "region:AZ": {
+     "n_scorable": 43,
+     "n_scored": 43,
+     "coverage": 1.0,
+     "mae": 0.0251,
+     "powder_score": -8.0,
+     "bias": -0.0195
+    },
+    "region:CA": {
+     "n_scorable": 53,
+     "n_scored": 53,
+     "coverage": 1.0,
+     "mae": 0.0795,
+     "powder_score": 29.34,
+     "bias": 0.0793
+    },
+    "region:CO": {
+     "n_scorable": 989,
+     "n_scored": 989,
+     "coverage": 1.0,
+     "mae": 0.3133,
+     "powder_score": -13.2,
+     "bias": -0.0703
+    },
+    "region:CT": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0042,
+     "powder_score": 86.62,
+     "bias": 0.0042
+    },
+    "region:IA": {
+     "n_scorable": 157,
+     "n_scored": 157,
+     "coverage": 1.0,
+     "mae": 0.0351,
+     "powder_score": -194.09,
+     "bias": 0.0312
+    },
+    "region:ID": {
+     "n_scorable": 69,
+     "n_scored": 69,
+     "coverage": 1.0,
+     "mae": 0.6914,
+     "powder_score": -2.02,
+     "bias": -0.259
+    },
+    "region:IL": {
+     "n_scorable": 120,
+     "n_scored": 120,
+     "coverage": 1.0,
+     "mae": 0.0195,
+     "powder_score": -13664.71,
+     "bias": 0.0195
+    },
+    "region:IN": {
+     "n_scorable": 63,
+     "n_scored": 63,
+     "coverage": 1.0,
+     "mae": 0.0089,
+     "powder_score": -50.47,
+     "bias": 0.0089
+    },
+    "region:KS": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": null,
+     "bias": 0.05
+    },
+    "region:MA": {
+     "n_scorable": 220,
+     "n_scored": 220,
+     "coverage": 1.0,
+     "mae": 0.0041,
+     "powder_score": 65.45,
+     "bias": 0.0041
+    },
+    "region:MD": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.3596,
+     "powder_score": -258.17,
+     "bias": 0.3156
+    },
+    "region:ME": {
+     "n_scorable": 183,
+     "n_scored": 183,
+     "coverage": 1.0,
+     "mae": 0.0367,
+     "powder_score": 46.38,
+     "bias": 0.0118
+    },
+    "region:MI": {
+     "n_scorable": 342,
+     "n_scored": 342,
+     "coverage": 1.0,
+     "mae": 0.0625,
+     "powder_score": 79.03,
+     "bias": -0.0046
+    },
+    "region:MN": {
+     "n_scorable": 646,
+     "n_scored": 646,
+     "coverage": 1.0,
+     "mae": 0.165,
+     "powder_score": 41.28,
+     "bias": -0.0812
+    },
+    "region:MT": {
+     "n_scorable": 227,
+     "n_scored": 227,
+     "coverage": 1.0,
+     "mae": 0.4622,
+     "powder_score": 3.52,
+     "bias": -0.2237
+    },
+    "region:NC": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.1938,
+     "powder_score": 41.01,
+     "bias": -0.65
+    },
+    "region:ND": {
+     "n_scorable": 77,
+     "n_scored": 77,
+     "coverage": 1.0,
+     "mae": 0.0246,
+     "powder_score": 3.67,
+     "bias": 0.0022
+    },
+    "region:NE": {
+     "n_scorable": 28,
+     "n_scored": 28,
+     "coverage": 1.0,
+     "mae": 0.1201,
+     "powder_score": -1516.83,
+     "bias": 0.12
+    },
+    "region:NH": {
+     "n_scorable": 185,
+     "n_scored": 185,
+     "coverage": 1.0,
+     "mae": 0.0161,
+     "powder_score": 85.97,
+     "bias": 0.0106
+    },
+    "region:NJ": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.003,
+     "powder_score": -750.0,
+     "bias": 0.003
+    },
+    "region:NM": {
+     "n_scorable": 88,
+     "n_scored": 88,
+     "coverage": 1.0,
+     "mae": 1.1602,
+     "powder_score": 0.64,
+     "bias": -1.1545
+    },
+    "region:NV": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.1985,
+     "powder_score": 9.78,
+     "bias": 0.0116
+    },
+    "region:NY": {
+     "n_scorable": 524,
+     "n_scored": 524,
+     "coverage": 1.0,
+     "mae": 0.0925,
+     "powder_score": 65.24,
+     "bias": 0.0748
+    },
+    "region:OH": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": -103.29,
+     "bias": 0.05
+    },
+    "region:OR": {
+     "n_scorable": 58,
+     "n_scored": 58,
+     "coverage": 1.0,
+     "mae": 0.521,
+     "powder_score": 47.46,
+     "bias": -0.123
+    },
+    "region:PA": {
+     "n_scorable": 126,
+     "n_scored": 126,
+     "coverage": 1.0,
+     "mae": 0.1446,
+     "powder_score": -42.88,
+     "bias": 0.0533
+    },
+    "region:RI": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.0028,
+     "powder_score": -1900.0,
+     "bias": 0.0028
+    },
+    "region:SD": {
+     "n_scorable": 207,
+     "n_scored": 207,
+     "coverage": 1.0,
+     "mae": 0.1109,
+     "powder_score": -41.88,
+     "bias": -0.014
+    },
+    "region:UT": {
+     "n_scorable": 138,
+     "n_scored": 138,
+     "coverage": 1.0,
+     "mae": 0.444,
+     "powder_score": 47.13,
+     "bias": -0.113
+    },
+    "region:VA": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1463,
+     "powder_score": -14533.33,
+     "bias": 0.1457
+    },
+    "region:VT": {
+     "n_scorable": 169,
+     "n_scored": 169,
+     "coverage": 1.0,
+     "mae": 0.0998,
+     "powder_score": 78.3,
+     "bias": 0.0679
+    },
+    "region:WA": {
+     "n_scorable": 94,
+     "n_scored": 94,
+     "coverage": 1.0,
+     "mae": 0.4522,
+     "powder_score": 4.81,
+     "bias": -0.3439
+    },
+    "region:WI": {
+     "n_scorable": 659,
+     "n_scored": 659,
+     "coverage": 1.0,
+     "mae": 0.0992,
+     "powder_score": -12.07,
+     "bias": 0.0407
+    },
+    "region:WV": {
+     "n_scorable": 34,
+     "n_scored": 34,
+     "coverage": 1.0,
+     "mae": 0.3913,
+     "powder_score": 33.6,
+     "bias": -0.1089
+    },
+    "region:WY": {
+     "n_scorable": 204,
+     "n_scored": 204,
+     "coverage": 1.0,
+     "mae": 0.3462,
+     "powder_score": 12.37,
+     "bias": -0.1755
+    }
+   },
+   "late": false
+  }
+ }
+}

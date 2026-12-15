@@ -1,0 +1,863 @@
+{
+ "round_id": "2026-12-08",
+ "league": "world",
+ "resolved_utc": "2026-12-15T12:49:34+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 332,
+  "station_horizons_voided": 37
+ },
+ "biggest_24h": {
+  "station_id": "0-20000-0-11457:CZ:CHMI",
+  "resort": "Nov\u00e9 Hut\u011b (4 km)",
+  "inches": 2.8
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 2.6896,
+   "rmse": 3.4636,
+   "bias": -1.4451,
+   "mae_by_horizon": {
+    "24": 0.6453,
+    "48": 3.042,
+    "72": 4.3813
+   },
+   "powder_score": 39.72,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 0.8756,
+     "powder_score": 34.3,
+     "bias": 0.22
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.541,
+     "powder_score": -9.92,
+     "bias": 0.0212
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 2.1123,
+     "powder_score": 52.66,
+     "bias": -1.2257
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.1589,
+     "powder_score": 5.83,
+     "bias": 0.0142
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.1628,
+     "powder_score": 33.12,
+     "bias": 0.4638
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.7316,
+     "powder_score": 50.09,
+     "bias": -0.3751
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 4.4621,
+   "rmse": 6.0197,
+   "bias": -4.4621,
+   "mae_by_horizon": {
+    "24": 0.525,
+    "48": 5.6433,
+    "72": 7.218
+   },
+   "powder_score": 0.0,
+   "n_skill": 9,
+   "pinball": 1.5862,
+   "n_pinball": 9,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0003,
+   "n_brier6": 3,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 329,
+     "coverage": 0.991,
+     "mae": 1.3433,
+     "powder_score": 0.0,
+     "bias": -1.2667
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4922,
+     "powder_score": 0.0,
+     "bias": -0.4922
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 4.4621,
+     "powder_score": 0.0,
+     "bias": -4.4621
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.1688,
+     "powder_score": 0.0,
+     "bias": 0.0389
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 190,
+     "coverage": 0.9845,
+     "mae": 1.7634,
+     "powder_score": 0.0,
+     "bias": -1.7386
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.4657,
+     "powder_score": 0.0,
+     "bias": -1.4657
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.6273,
+   "rmse": 2.4253,
+   "bias": -0.5969,
+   "mae_by_horizon": {
+    "24": 0.87,
+    "48": 1.785,
+    "72": 2.227
+   },
+   "powder_score": 63.53,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 0.8634,
+     "powder_score": 35.63,
+     "bias": 0.302
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4025,
+     "powder_score": 18.22,
+     "bias": -0.1268
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 1.3714,
+     "powder_score": 69.27,
+     "bias": -0.4938
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.2008,
+     "powder_score": -19.0,
+     "bias": 0.065
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.1642,
+     "powder_score": 33.58,
+     "bias": 0.5335
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.0037,
+     "powder_score": 31.52,
+     "bias": -0.7879
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.6623,
+   "rmse": 2.6967,
+   "bias": -1.0154,
+   "mae_by_horizon": {
+    "24": 0.7997,
+    "48": 1.8733,
+    "72": 2.314
+   },
+   "powder_score": 62.75,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 0.8926,
+     "powder_score": 33.06,
+     "bias": 0.1253
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4376,
+     "powder_score": 11.09,
+     "bias": -0.1751
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 1.8107,
+     "powder_score": 59.42,
+     "bias": -0.9343
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.1496,
+     "powder_score": 11.34,
+     "bias": 0.0056
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.2109,
+     "powder_score": 30.4,
+     "bias": 0.3234
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.0722,
+     "powder_score": 26.84,
+     "bias": -0.8849
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 2.4286,
+   "rmse": 3.8942,
+   "bias": -1.8668,
+   "mae_by_horizon": {
+    "24": 1.0343,
+    "48": 2.9163,
+    "72": 3.335
+   },
+   "powder_score": 45.57,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 1.4593,
+     "powder_score": -7.84,
+     "bias": 0.8302
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2483,
+     "powder_score": 49.54,
+     "bias": 0.1275
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 3.7748,
+     "powder_score": 15.4,
+     "bias": 0.1545
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.3499,
+     "powder_score": -107.32,
+     "bias": 0.2172
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.9438,
+     "powder_score": -9.62,
+     "bias": 1.3122
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.0957,
+     "powder_score": 25.24,
+     "bias": -0.9872
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.9072,
+   "rmse": 2.299,
+   "bias": 0.1201,
+   "mae_by_horizon": {
+    "24": 0.8927,
+    "48": 2.15,
+    "72": 2.679
+   },
+   "powder_score": 57.26,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 1.0677,
+     "powder_score": 19.87,
+     "bias": 0.5373
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.3488,
+     "powder_score": 29.12,
+     "bias": 0.0167
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 1.5249,
+     "powder_score": 65.83,
+     "bias": 0.2239
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.161,
+     "powder_score": 4.6,
+     "bias": 0.0289
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.4899,
+     "powder_score": 14.29,
+     "bias": 0.8254
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.8312,
+     "powder_score": 43.29,
+     "bias": -0.5372
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.8881,
+   "rmse": 2.1793,
+   "bias": 1.2283,
+   "mae_by_horizon": {
+    "24": 2.1847,
+    "48": 1.321,
+    "72": 2.1587
+   },
+   "powder_score": 57.69,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 9,
+     "coverage": 0.0271,
+     "mae": 1.8881,
+     "powder_score": 57.69,
+     "bias": 1.2283
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 9,
+     "coverage": 0.6,
+     "mae": 1.8881,
+     "powder_score": 57.69,
+     "bias": 1.2283
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.8842,
+   "rmse": 2.2197,
+   "bias": 1.2387,
+   "mae_by_horizon": {
+    "24": 2.1943,
+    "48": 1.3103,
+    "72": 2.148
+   },
+   "powder_score": 57.77,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 1.0392,
+     "powder_score": 23.19,
+     "bias": 0.5664
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.437,
+     "powder_score": 11.21,
+     "bias": -0.1018
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 1.4853,
+     "powder_score": 66.71,
+     "bias": 0.9913
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.2433,
+     "powder_score": -44.17,
+     "bias": 0.1254
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.3984,
+     "powder_score": 21.11,
+     "bias": 0.7595
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.1704,
+     "powder_score": 20.14,
+     "bias": 0.1642
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 5.0309,
+   "rmse": 6.7188,
+   "bias": -5.0309,
+   "mae_by_horizon": {
+    "24": 0.525,
+    "48": 6.1683,
+    "72": 8.3993
+   },
+   "powder_score": -12.75,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 331,
+     "coverage": 0.997,
+     "mae": 1.4024,
+     "powder_score": -4.32,
+     "bias": -1.4024
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4922,
+     "powder_score": 0.0,
+     "bias": -0.4922
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 4.9347,
+     "powder_score": -10.59,
+     "bias": -4.9347
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 90,
+     "coverage": 0.989,
+     "mae": 0.105,
+     "powder_score": 38.45,
+     "bias": -0.105
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.8299,
+     "powder_score": -4.47,
+     "bias": -1.8299
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.8813,
+     "powder_score": -28.36,
+     "bias": -1.8813
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 2.1914,
+   "rmse": 2.6511,
+   "bias": -1.7759,
+   "mae_by_horizon": {
+    "24": 0.6233,
+    "48": 2.852,
+    "72": 3.099
+   },
+   "powder_score": 50.89,
+   "n_skill": 9,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 1.005,
+     "powder_score": 25.36,
+     "bias": 0.1318
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.532,
+     "powder_score": -8.09,
+     "bias": -0.3127
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 2.7129,
+     "powder_score": 39.2,
+     "bias": -2.4635
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.4361,
+     "powder_score": -158.4,
+     "bias": 0.342
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.1699,
+     "powder_score": 33.74,
+     "bias": 0.2868
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.1606,
+     "powder_score": 20.82,
+     "bias": -0.9401
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 5.0309,
+   "rmse": 6.7188,
+   "bias": -5.0309,
+   "mae_by_horizon": {
+    "24": 0.525,
+    "48": 6.1683,
+    "72": 8.3993
+   },
+   "powder_score": -12.75,
+   "n_skill": 9,
+   "pinball": 2.5154,
+   "n_pinball": 9,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 3,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 1.3982,
+     "powder_score": -4.32,
+     "bias": -1.3982
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4922,
+     "powder_score": 0.0,
+     "bias": -0.4922
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 4.9347,
+     "powder_score": -10.59,
+     "bias": -4.9347
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.1039,
+     "powder_score": 38.45,
+     "bias": -0.1039
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.8299,
+     "powder_score": -4.47,
+     "bias": -1.8299
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.8813,
+     "powder_score": -28.36,
+     "bias": -1.8813
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 9,
+   "n_scored": 9,
+   "coverage": 1.0,
+   "mae": 1.9409,
+   "rmse": 2.4478,
+   "bias": 0.0436,
+   "mae_by_horizon": {
+    "24": 1.3217,
+    "48": 2.0057,
+    "72": 2.4953
+   },
+   "powder_score": 56.5,
+   "n_skill": 9,
+   "pinball": 0.9357,
+   "n_pinball": 9,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 3,
+   "tracks": {
+    "full": {
+     "n_scorable": 332,
+     "n_scored": 332,
+     "coverage": 1.0,
+     "mae": 0.9457,
+     "powder_score": 29.44,
+     "bias": 0.5045
+    },
+    "region:Alberta": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.3722,
+     "powder_score": 24.38,
+     "bias": 0.0178
+    },
+    "region:Czechia": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 1.7095,
+     "powder_score": 61.69,
+     "bias": 0.162
+    },
+    "region:France": {
+     "n_scorable": 91,
+     "n_scored": 91,
+     "coverage": 1.0,
+     "mae": 0.2412,
+     "powder_score": -42.93,
+     "bias": 0.1266
+    },
+    "region:Germany": {
+     "n_scorable": 193,
+     "n_scored": 193,
+     "coverage": 1.0,
+     "mae": 1.2577,
+     "powder_score": 28.19,
+     "bias": 0.7541
+    },
+    "region:Slovakia": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.7449,
+     "powder_score": 49.18,
+     "bias": -0.5169
+    }
+   },
+   "late": false
+  }
+ }
+}
