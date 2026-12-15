@@ -226,7 +226,8 @@
 
   function leaguesOf(d) {
     const out = [{ key: "yc", short: "Yellowstone Club", title: d.title, ours: d.ours || "yc-gbm", storm: d.storm, text: d.text || {},
-                   plots: d.plots, rounds: d.rounds || [], observed: d.observed, loggers: d.loggers, leaderboard: d.leaderboard }];
+                   plots: d.plots, rounds: d.rounds || [], observed: d.observed, loggers: d.loggers, leaderboard: d.leaderboard,
+                   tracker: d.tracker }];
     const SHORT = { bb: "Bridger Bowl" };
     for (const [k, v] of Object.entries(d.leagues || {})) out.push({ key: k, short: SHORT[k] || v.title || k, ...v });
     return out;
@@ -288,15 +289,16 @@
     renderBoard(app, L);
   }
 
-  // storm-day tracker (Bridger): the board so far today plus the rest of the day from the newest HRRR run
+  // storm-day tracker (either tab): the board so far today plus the rest of the day from the newest HRRR run;
+  // T.note (from the data) replaces the explanation where the league's differs
   function renderTracker(app, L) {
     const T = L.tracker;
     if (!T || !T.plots) return;
     const names = Object.fromEntries((L.plots || []).map((p) => [p.id, p.name]));
     const card = el("div", { class: "card trk" });
     card.append(el("div", { class: "trk-h", text: "Snow today, as of " + T.hour + ":00 local" }),
-      el("div", { class: "trk-s", text: "Expected by midnight: the board so far plus the rest of the day from the newest " +
-        "HRRR run (" + T.hrrr + "), learned on past storms. Range: 10–90%." }));
+      el("div", { class: "trk-s", text: T.note || ("Expected by midnight: the board so far plus the rest of the day from the newest " +
+        "HRRR run (" + T.hrrr + "), learned on past storms. Range: 10–90%.") }));
     const g = el("div", { class: "trk-g" });
     for (const [sid, v] of Object.entries(T.plots)) {
       const m = v.morning || {};
