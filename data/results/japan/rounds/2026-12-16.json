@@ -1,0 +1,3535 @@
+{
+ "round_id": "2026-12-16",
+ "league": "japan",
+ "resolved_utc": "2026-12-19T20:27:49+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 775,
+  "station_horizons_voided": 20
+ },
+ "biggest_24h": {
+  "station_id": "23031:JP:JMA",
+  "resort": "Oshamanbe",
+  "inches": 1.2
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.4272,
+   "rmse": 1.3252,
+   "bias": -0.3304,
+   "mae_by_horizon": {
+    "24": 0.0188,
+    "48": 0.1037,
+    "72": 1.1591
+   },
+   "powder_score": 63.92,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.3337,
+     "powder_score": 71.44,
+     "bias": -0.2258
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.008,
+     "powder_score": 99.46,
+     "bias": 0.008
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.2592,
+     "powder_score": 85.55,
+     "bias": 0.0535
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0201,
+     "powder_score": 98.22,
+     "bias": 0.0201
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.2371,
+     "powder_score": 80.98,
+     "bias": 0.0093
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.6271,
+     "powder_score": 14.68,
+     "bias": -0.5726
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0805,
+     "powder_score": 94.02,
+     "bias": 0.007
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.4485,
+     "powder_score": 47.8,
+     "bias": -0.3371
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.5683,
+     "powder_score": 63.48,
+     "bias": -0.3802
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.3836,
+     "powder_score": 30.43,
+     "bias": -1.3461
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.5273,
+     "powder_score": 21.38,
+     "bias": -0.4834
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.6781,
+     "powder_score": -37.78,
+     "bias": -0.3582
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.5827,
+     "powder_score": 30.63,
+     "bias": -0.4148
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.3219,
+     "powder_score": 78.36,
+     "bias": 0.0882
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5654,
+     "powder_score": 78.72,
+     "bias": -0.0407
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.6274,
+     "powder_score": 78.75,
+     "bias": -0.5675
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.7703,
+     "powder_score": 81.1,
+     "bias": -0.5807
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.7267,
+     "powder_score": 70.65,
+     "bias": -0.6614
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.7151,
+     "powder_score": 21.22,
+     "bias": -0.7151
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0964,
+     "powder_score": 91.84,
+     "bias": 0.0423
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2029,
+     "powder_score": 66.56,
+     "bias": 0.0794
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0726,
+     "powder_score": 87.39,
+     "bias": 0.0726
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0179,
+     "powder_score": 96.32,
+     "bias": 0.0179
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.06,
+     "powder_score": 31.39,
+     "bias": 0.06
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0243,
+     "powder_score": 98.12,
+     "bias": 0.0243
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 1.184,
+   "rmse": 2.023,
+   "bias": 1.047,
+   "mae_by_horizon": {
+    "24": 0.4365,
+    "48": 1.301,
+    "72": 1.8145
+   },
+   "powder_score": 0.0,
+   "n_skill": 69,
+   "pinball": 0.5508,
+   "n_pinball": 69,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0111,
+   "n_brier6": 23,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 772,
+     "coverage": 0.9961,
+     "mae": 1.173,
+     "powder_score": 0.0,
+     "bias": 0.9236
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 1.4811,
+     "powder_score": 0.0,
+     "bias": 1.4811
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 1.7936,
+     "powder_score": 0.0,
+     "bias": 1.7936
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0281,
+     "powder_score": 0.0,
+     "bias": 0.0281
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 1.1303,
+     "powder_score": 0.0,
+     "bias": 1.1303
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.2156,
+     "powder_score": 0.0,
+     "bias": 0.2156
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.2468,
+     "powder_score": 0.0,
+     "bias": 1.2468
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.2843,
+     "powder_score": 0.0,
+     "bias": 0.2843
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.735,
+     "powder_score": 0.0,
+     "bias": -0.2624
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 1.345,
+     "powder_score": 0.0,
+     "bias": 1.345
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.8591,
+     "powder_score": 0.0,
+     "bias": 0.7159
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.556,
+     "powder_score": 0.0,
+     "bias": 1.3686
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.9887,
+     "powder_score": 0.0,
+     "bias": 1.3426
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.6707,
+     "powder_score": 0.0,
+     "bias": -0.5832
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.4921,
+     "powder_score": 0.0,
+     "bias": -0.2734
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.8399,
+     "powder_score": 0.0,
+     "bias": 0.2188
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 1.4873,
+     "powder_score": 0.0,
+     "bias": 1.4435
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 2.6574,
+     "powder_score": 0.0,
+     "bias": 2.548
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 2.9528,
+     "powder_score": 0.0,
+     "bias": 2.9528
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 4.0748,
+     "powder_score": 0.0,
+     "bias": 4.0748
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 2.4762,
+     "powder_score": 0.0,
+     "bias": 2.3933
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.9077,
+     "powder_score": 0.0,
+     "bias": -0.9077
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1805,
+     "powder_score": 0.0,
+     "bias": 0.1805
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0492,
+     "powder_score": 0.0,
+     "bias": 0.0492
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 28,
+     "coverage": 0.9032,
+     "mae": 1.3077,
+     "powder_score": 0.0,
+     "bias": 1.3077
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.607,
+     "powder_score": 0.0,
+     "bias": 0.607
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.576,
+     "powder_score": 0.0,
+     "bias": 0.576
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.4867,
+     "powder_score": 0.0,
+     "bias": 0.4867
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0874,
+     "powder_score": 0.0,
+     "bias": 0.0874
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.2922,
+     "powder_score": 0.0,
+     "bias": 1.2922
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.3411,
+   "rmse": 1.2096,
+   "bias": -0.3395,
+   "mae_by_horizon": {
+    "24": 0.0171,
+    "48": 0.0776,
+    "72": 0.9285
+   },
+   "powder_score": 71.19,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.2769,
+     "powder_score": 76.3,
+     "bias": -0.2125
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0168,
+     "powder_score": 98.87,
+     "bias": 0.0168
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.1538,
+     "powder_score": 91.42,
+     "bias": 0.0092
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0004,
+     "powder_score": 99.96,
+     "bias": 0.0004
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1135,
+     "powder_score": 90.9,
+     "bias": -0.1135
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.6661,
+     "powder_score": 9.37,
+     "bias": -0.6307
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1086,
+     "powder_score": 91.92,
+     "bias": 0.0315
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.4411,
+     "powder_score": 48.65,
+     "bias": -0.3082
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.597,
+     "powder_score": 61.63,
+     "bias": -0.5039
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.2536,
+     "powder_score": 36.96,
+     "bias": -1.1954
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.3015,
+     "powder_score": 55.05,
+     "bias": -0.2235
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5582,
+     "powder_score": -13.43,
+     "bias": -0.4858
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.4296,
+     "powder_score": 48.86,
+     "bias": -0.2576
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2255,
+     "powder_score": 84.84,
+     "bias": -0.1364
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5467,
+     "powder_score": 79.43,
+     "bias": -0.134
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.6011,
+     "powder_score": 79.64,
+     "bias": -0.4921
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.6949,
+     "powder_score": 82.95,
+     "bias": -0.5282
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.6989,
+     "powder_score": 71.78,
+     "bias": -0.6555
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.5029,
+     "powder_score": 44.6,
+     "bias": -0.4803
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0547,
+     "powder_score": 95.37,
+     "bias": -0.0204
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1218,
+     "powder_score": 79.93,
+     "bias": -0.1218
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0059,
+     "powder_score": 98.98,
+     "bias": 0.0059
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0111,
+     "powder_score": 87.29,
+     "bias": 0.0111
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0048,
+     "powder_score": 99.63,
+     "bias": 0.0048
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.3354,
+   "rmse": 1.1717,
+   "bias": -0.2835,
+   "mae_by_horizon": {
+    "24": 0.0189,
+    "48": 0.0984,
+    "72": 0.8891
+   },
+   "powder_score": 71.67,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.3032,
+     "powder_score": 74.05,
+     "bias": -0.2007
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0441,
+     "powder_score": 97.02,
+     "bias": 0.0441
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.2479,
+     "powder_score": 86.18,
+     "bias": 0.1221
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0002,
+     "powder_score": 99.98,
+     "bias": 0.0002
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0002,
+     "powder_score": 99.91,
+     "bias": 0.0002
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1299,
+     "powder_score": 89.58,
+     "bias": -0.1299
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.002,
+     "powder_score": 99.3,
+     "bias": 0.002
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.6623,
+     "powder_score": 9.89,
+     "bias": -0.5249
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1544,
+     "powder_score": 88.52,
+     "bias": 0.0893
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.4178,
+     "powder_score": 51.37,
+     "bias": -0.296
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.6411,
+     "powder_score": 58.8,
+     "bias": -0.5325
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.3066,
+     "powder_score": 34.3,
+     "bias": -1.223
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.2236,
+     "powder_score": 66.66,
+     "bias": -0.0938
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5915,
+     "powder_score": -20.19,
+     "bias": -0.4244
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.4735,
+     "powder_score": 43.62,
+     "bias": -0.249
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2235,
+     "powder_score": 84.98,
+     "bias": -0.1307
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5689,
+     "powder_score": 78.59,
+     "bias": -0.162
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.5795,
+     "powder_score": 80.37,
+     "bias": -0.2992
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.8074,
+     "powder_score": 80.19,
+     "bias": -0.637
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.7812,
+     "powder_score": 68.45,
+     "bias": -0.7502
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.6206,
+     "powder_score": 31.63,
+     "bias": -0.6074
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0743,
+     "powder_score": 93.71,
+     "bias": 0.008
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1514,
+     "powder_score": 75.06,
+     "bias": -0.1514
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0219,
+     "powder_score": 96.19,
+     "bias": 0.0219
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0038,
+     "powder_score": 99.22,
+     "bias": 0.0038
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0293,
+     "powder_score": 66.45,
+     "bias": 0.0293
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0248,
+     "powder_score": 98.08,
+     "bias": 0.0248
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.2698,
+   "rmse": 0.9931,
+   "bias": -0.2401,
+   "mae_by_horizon": {
+    "24": 0.0267,
+    "48": 0.0666,
+    "72": 0.7161
+   },
+   "powder_score": 77.22,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.378,
+     "powder_score": 67.65,
+     "bias": 0.0316
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0421,
+     "powder_score": 97.15,
+     "bias": 0.0421
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.1692,
+     "powder_score": 90.57,
+     "bias": 0.0215
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1128,
+     "powder_score": 90.95,
+     "bias": -0.1128
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.8513,
+     "powder_score": -15.82,
+     "bias": -0.7962
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1816,
+     "powder_score": 86.5,
+     "bias": 0.116
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.5049,
+     "powder_score": 41.23,
+     "bias": -0.1023
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.7426,
+     "powder_score": 52.27,
+     "bias": -0.0005
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.3811,
+     "powder_score": 30.55,
+     "bias": -0.2394
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.5471,
+     "powder_score": 18.42,
+     "bias": -0.0432
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5538,
+     "powder_score": -12.53,
+     "bias": -0.5416
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 1.1516,
+     "powder_score": -37.1,
+     "bias": 0.6866
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2704,
+     "powder_score": 81.82,
+     "bias": -0.0601
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.6651,
+     "powder_score": 74.97,
+     "bias": 0.4184
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.53,
+     "powder_score": 82.05,
+     "bias": -0.3194
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.8944,
+     "powder_score": 78.05,
+     "bias": 0.1645
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.8363,
+     "powder_score": 66.23,
+     "bias": -0.0577
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.8529,
+     "powder_score": 6.04,
+     "bias": 0.5931
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.1377,
+     "powder_score": 88.34,
+     "bias": 0.0615
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1051,
+     "powder_score": 82.68,
+     "bias": -0.0261
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0049,
+     "powder_score": 99.15,
+     "bias": 0.0049
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0183,
+     "powder_score": 79.03,
+     "bias": 0.0183
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0014,
+     "powder_score": 99.89,
+     "bias": 0.0014
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.4063,
+   "rmse": 1.0742,
+   "bias": 0.0152,
+   "mae_by_horizon": {
+    "24": 0.0177,
+    "48": 0.4382,
+    "72": 0.7631
+   },
+   "powder_score": 65.68,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.491,
+     "powder_score": 57.98,
+     "bias": 0.2054
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0368,
+     "powder_score": 97.52,
+     "bias": 0.0368
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.2579,
+     "powder_score": 85.62,
+     "bias": 0.141
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0302,
+     "powder_score": 97.33,
+     "bias": 0.0302
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1299,
+     "powder_score": 89.58,
+     "bias": -0.1212
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.6261,
+     "powder_score": 14.82,
+     "bias": -0.2678
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0859,
+     "powder_score": 93.62,
+     "bias": -0.0397
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.6779,
+     "powder_score": 21.09,
+     "bias": 0.0679
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 1.5153,
+     "powder_score": 2.61,
+     "bias": 0.9541
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.2586,
+     "powder_score": 36.71,
+     "bias": 0.2592
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 1.1373,
+     "powder_score": -69.58,
+     "bias": 0.904
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5691,
+     "powder_score": -15.63,
+     "bias": -0.4938
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.6355,
+     "powder_score": 24.34,
+     "bias": 0.1919
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2209,
+     "powder_score": 85.15,
+     "bias": -0.167
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 1.5172,
+     "powder_score": 42.91,
+     "bias": 1.2408
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.5863,
+     "powder_score": 80.14,
+     "bias": -0.4471
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 1.6901,
+     "powder_score": 58.52,
+     "bias": 1.4116
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.7783,
+     "powder_score": 68.57,
+     "bias": -0.4621
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 1.9584,
+     "powder_score": -115.76,
+     "bias": 1.6285
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0573,
+     "powder_score": 95.15,
+     "bias": -0.0376
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1141,
+     "powder_score": 81.2,
+     "bias": -0.1141
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.03,
+     "powder_score": 94.8,
+     "bias": 0.03
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1798,
+     "powder_score": -105.59,
+     "bias": 0.1798
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": 98.45,
+     "bias": 0.02
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.3519,
+   "rmse": 1.2092,
+   "bias": -0.3519,
+   "mae_by_horizon": {
+    "24": 0.0159,
+    "48": 0.1154,
+    "72": 0.9245
+   },
+   "powder_score": 70.28,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 69,
+     "coverage": 0.089,
+     "mae": 0.3519,
+     "powder_score": 70.28,
+     "bias": -0.3519
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 3,
+     "coverage": 0.0667,
+     "mae": 1.0617,
+     "powder_score": 77.84,
+     "bias": -1.0617
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 3,
+     "coverage": 0.0968,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 3,
+     "coverage": 0.1429,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.073,
+     "powder_score": 94.14,
+     "bias": -0.073
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 6,
+     "coverage": 0.6667,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 3,
+     "coverage": 0.1429,
+     "mae": 0.2531,
+     "powder_score": 72.44,
+     "bias": -0.2531
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 6,
+     "coverage": 0.1538,
+     "mae": 2.2014,
+     "powder_score": -24.24,
+     "bias": -2.2014
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 6,
+     "coverage": 0.2222,
+     "mae": 1.0788,
+     "powder_score": 68.98,
+     "bias": -1.0788
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 3,
+     "coverage": 0.25,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 21,
+     "coverage": 0.7778,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 3,
+     "coverage": 0.0833,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    }
+   },
+   "late": false
+  },
+  "baseline-jma": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.4434,
+   "rmse": 1.3935,
+   "bias": -0.3528,
+   "mae_by_horizon": {
+    "24": 0.0171,
+    "48": 0.1757,
+    "72": 1.1372
+   },
+   "powder_score": 62.55,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 69,
+     "coverage": 0.089,
+     "mae": 0.4434,
+     "powder_score": 62.55,
+     "bias": -0.3528
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 3,
+     "coverage": 0.0667,
+     "mae": 1.8937,
+     "powder_score": 60.47,
+     "bias": -1.8937
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 3,
+     "coverage": 0.0968,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 3,
+     "coverage": 0.1429,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.238,
+     "powder_score": 80.91,
+     "bias": 0.1505
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 6,
+     "coverage": 0.6667,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 3,
+     "coverage": 0.1429,
+     "mae": 0.2008,
+     "powder_score": 78.14,
+     "bias": -0.2008
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 6,
+     "coverage": 0.1538,
+     "mae": 2.1967,
+     "powder_score": -23.98,
+     "bias": -2.1967
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 6,
+     "coverage": 0.2222,
+     "mae": 1.2683,
+     "powder_score": 63.53,
+     "bias": -1.2683
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 3,
+     "coverage": 0.25,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 21,
+     "coverage": 0.7778,
+     "mae": 0.0655,
+     "powder_score": 90.16,
+     "bias": 0.0655
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 3,
+     "coverage": 0.0833,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.3356,
+   "rmse": 1.1692,
+   "bias": -0.2282,
+   "mae_by_horizon": {
+    "24": 0.0171,
+    "48": 0.1135,
+    "72": 0.8762
+   },
+   "powder_score": 71.66,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.3089,
+     "powder_score": 73.56,
+     "bias": -0.216
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0544,
+     "powder_score": 96.33,
+     "bias": 0.0544
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.0867,
+     "powder_score": 95.17,
+     "bias": 0.0587
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.016,
+     "powder_score": 98.58,
+     "bias": 0.016
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.238,
+     "powder_score": 80.91,
+     "bias": 0.1505
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.7672,
+     "powder_score": -4.38,
+     "bias": -0.7672
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.3596,
+     "powder_score": 73.26,
+     "bias": 0.2789
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.439,
+     "powder_score": 48.9,
+     "bias": -0.2919
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.7013,
+     "powder_score": 54.93,
+     "bias": -0.6383
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.4279,
+     "powder_score": 28.2,
+     "bias": -1.3972
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.3493,
+     "powder_score": 47.92,
+     "bias": -0.2187
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.4587,
+     "powder_score": 6.8,
+     "bias": -0.3869
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.5057,
+     "powder_score": 39.79,
+     "bias": -0.2265
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.3036,
+     "powder_score": 79.59,
+     "bias": -0.0656
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.4675,
+     "powder_score": 82.41,
+     "bias": -0.34
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.5897,
+     "powder_score": 80.03,
+     "bias": -0.4024
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.7933,
+     "powder_score": 80.53,
+     "bias": -0.6578
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.8055,
+     "powder_score": 67.47,
+     "bias": -0.7996
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.5179,
+     "powder_score": 42.94,
+     "bias": -0.465
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0352,
+     "powder_score": 97.02,
+     "bias": -0.0321
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.141,
+     "powder_score": 76.76,
+     "bias": -0.141
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.1061,
+     "powder_score": 81.58,
+     "bias": 0.1061
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0551,
+     "powder_score": 36.98,
+     "bias": 0.0551
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0134,
+     "powder_score": 98.96,
+     "bias": 0.0134
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 1.1982,
+   "rmse": 3.1432,
+   "bias": 0.833,
+   "mae_by_horizon": {
+    "24": 0.6847,
+    "48": 1.2325,
+    "72": 1.6775
+   },
+   "powder_score": -1.2,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 1.1857,
+     "powder_score": -0.96,
+     "bias": 0.9703
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.1925,
+     "powder_score": 89.27,
+     "bias": 0.1225
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1312,
+     "powder_score": 89.47,
+     "bias": -0.1312
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.5512,
+     "powder_score": 25.01,
+     "bias": -0.1837
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.3281,
+     "powder_score": 75.61,
+     "bias": 0.3281
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 1.0021,
+     "powder_score": -16.65,
+     "bias": 0.8948
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 6.7679,
+     "powder_score": -334.96,
+     "bias": 6.7679
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.918,
+     "powder_score": 3.56,
+     "bias": 0.8884
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 1.2978,
+     "powder_score": -93.49,
+     "bias": 1.0061
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.9186,
+     "powder_score": -86.66,
+     "bias": 0.4374
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 3.1409,
+     "powder_score": -273.94,
+     "bias": 2.7559
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 1.1155,
+     "powder_score": 25.0,
+     "bias": 1.1155
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 4.4182,
+     "powder_score": -66.26,
+     "bias": 4.4182
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 5.1327,
+     "powder_score": -73.83,
+     "bias": 5.0452
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 3.0577,
+     "powder_score": 24.96,
+     "bias": 2.9265
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 4.2271,
+     "powder_score": -70.71,
+     "bias": 3.6469
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.9405,
+     "powder_score": -3.62,
+     "bias": -0.6124
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.508,
+     "powder_score": 69.89,
+     "bias": 0.4826
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.4265,
+     "powder_score": 29.73,
+     "bias": 0.4265
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.4123,
+   "rmse": 1.4114,
+   "bias": -0.3843,
+   "mae_by_horizon": {
+    "24": 0.0207,
+    "48": 0.1621,
+    "72": 1.0539
+   },
+   "powder_score": 65.18,
+   "n_skill": 69,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.3345,
+     "powder_score": 71.37,
+     "bias": -0.3085
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0001,
+     "powder_score": 100.0,
+     "bias": 0.0001
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.1259,
+     "powder_score": 92.98,
+     "bias": -0.0855
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1312,
+     "powder_score": 89.47,
+     "bias": -0.1312
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.6623,
+     "powder_score": 9.89,
+     "bias": -0.6623
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0656,
+     "powder_score": 95.12,
+     "bias": -0.0656
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.4988,
+     "powder_score": 41.94,
+     "bias": -0.3991
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.8428,
+     "powder_score": 45.84,
+     "bias": -0.7922
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 1.3623,
+     "powder_score": 31.5,
+     "bias": -1.353
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.6221,
+     "powder_score": 7.25,
+     "bias": -0.5776
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7421,
+     "powder_score": -50.79,
+     "bias": -0.7421
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.6666,
+     "powder_score": 20.64,
+     "bias": -0.4419
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.1969,
+     "powder_score": 86.76,
+     "bias": -0.1969
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5418,
+     "powder_score": 79.61,
+     "bias": -0.5245
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.7009,
+     "powder_score": 76.26,
+     "bias": -0.6948
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.8019,
+     "powder_score": 80.32,
+     "bias": -0.7606
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.6681,
+     "powder_score": 73.02,
+     "bias": -0.65
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.7769,
+     "powder_score": 14.4,
+     "bias": -0.7407
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0489,
+     "powder_score": 95.86,
+     "bias": -0.0489
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.105,
+     "powder_score": 82.71,
+     "bias": -0.105
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.5021,
+   "rmse": 1.7168,
+   "bias": -0.5021,
+   "mae_by_horizon": {
+    "24": 0.0171,
+    "48": 0.1369,
+    "72": 1.3523
+   },
+   "powder_score": 57.59,
+   "n_skill": 69,
+   "pinball": 0.2511,
+   "n_pinball": 69,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 23,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.4577,
+     "powder_score": 60.83,
+     "bias": -0.4577
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.14,
+     "powder_score": 92.2,
+     "bias": -0.14
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1312,
+     "powder_score": 89.47,
+     "bias": -0.1312
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.9711,
+     "powder_score": -32.13,
+     "bias": -0.9711
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0656,
+     "powder_score": 95.12,
+     "bias": -0.0656
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.5011,
+     "powder_score": 41.67,
+     "bias": -0.5011
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.8811,
+     "powder_score": 43.37,
+     "bias": -0.8811
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 2.2007,
+     "powder_score": -10.66,
+     "bias": -2.2007
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.8311,
+     "powder_score": -23.92,
+     "bias": -0.8311
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7437,
+     "powder_score": -51.11,
+     "bias": -0.7437
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.9711,
+     "powder_score": -15.62,
+     "bias": -0.9711
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.1969,
+     "powder_score": 86.76,
+     "bias": -0.1969
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.6999,
+     "powder_score": 73.66,
+     "bias": -0.6999
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.7291,
+     "powder_score": 75.31,
+     "bias": -0.7291
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 1.2467,
+     "powder_score": 69.4,
+     "bias": -1.2467
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.891,
+     "powder_score": 64.02,
+     "bias": -0.891
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 1.203,
+     "powder_score": -32.53,
+     "bias": -1.203
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0508,
+     "powder_score": 95.7,
+     "bias": -0.0508
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.164,
+     "powder_score": 72.97,
+     "bias": -0.164
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 69,
+   "n_scored": 69,
+   "coverage": 1.0,
+   "mae": 0.2529,
+   "rmse": 0.8386,
+   "bias": -0.1447,
+   "mae_by_horizon": {
+    "24": 0.0202,
+    "48": 0.1051,
+    "72": 0.6335
+   },
+   "powder_score": 78.64,
+   "n_skill": 69,
+   "pinball": 0.1224,
+   "n_pinball": 69,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 23,
+   "tracks": {
+    "full": {
+     "n_scorable": 775,
+     "n_scored": 775,
+     "coverage": 1.0,
+     "mae": 0.2991,
+     "powder_score": 74.41,
+     "bias": 0.0287
+    },
+    "region:Akita": {
+     "n_scorable": 42,
+     "n_scored": 42,
+     "coverage": 1.0,
+     "mae": 0.0264,
+     "powder_score": 98.22,
+     "bias": 0.0264
+    },
+    "region:Aomori": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.1158,
+     "powder_score": 93.55,
+     "bias": 0.0509
+    },
+    "region:Fukui": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Fukushima": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0055,
+     "powder_score": 99.51,
+     "bias": 0.0055
+    },
+    "region:Gifu": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Gunma": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0785,
+     "powder_score": 93.71,
+     "bias": -0.009
+    },
+    "region:Hiroshima": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Hokkaido (Hidaka)": {
+     "n_scorable": 15,
+     "n_scored": 15,
+     "coverage": 1.0,
+     "mae": 0.5245,
+     "powder_score": 28.64,
+     "bias": -0.4378
+    },
+    "region:Hokkaido (Hiyama)": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 92.57,
+     "bias": 0.0344
+    },
+    "region:Hokkaido (Iburi)": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.5016,
+     "powder_score": 41.61,
+     "bias": -0.0356
+    },
+    "region:Hokkaido (Ishikari)": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.7091,
+     "powder_score": 54.43,
+     "bias": 0.1779
+    },
+    "region:Hokkaido (Kamikawa)": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.9229,
+     "powder_score": 53.59,
+     "bias": -0.3743
+    },
+    "region:Hokkaido (Kushiro)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.3591,
+     "powder_score": 46.45,
+     "bias": 0.2126
+    },
+    "region:Hokkaido (Nemuro)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.5378,
+     "powder_score": -9.28,
+     "bias": -0.3487
+    },
+    "region:Hokkaido (Okhotsk)": {
+     "n_scorable": 45,
+     "n_scored": 45,
+     "coverage": 1.0,
+     "mae": 0.6123,
+     "powder_score": 27.11,
+     "bias": 0.2566
+    },
+    "region:Hokkaido (Oshima)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.2196,
+     "powder_score": 85.23,
+     "bias": -0.0763
+    },
+    "region:Hokkaido (Rumoi)": {
+     "n_scorable": 18,
+     "n_scored": 18,
+     "coverage": 1.0,
+     "mae": 0.7829,
+     "powder_score": 70.54,
+     "bias": 0.2912
+    },
+    "region:Hokkaido (Shiribeshi)": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.4927,
+     "powder_score": 83.31,
+     "bias": -0.3091
+    },
+    "region:Hokkaido (Sorachi)": {
+     "n_scorable": 30,
+     "n_scored": 30,
+     "coverage": 1.0,
+     "mae": 0.8815,
+     "powder_score": 78.37,
+     "bias": 0.4039
+    },
+    "region:Hokkaido (Soya)": {
+     "n_scorable": 19,
+     "n_scored": 19,
+     "coverage": 1.0,
+     "mae": 0.6626,
+     "powder_score": 73.24,
+     "bias": -0.361
+    },
+    "region:Hokkaido (Tokachi)": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.8456,
+     "powder_score": 6.84,
+     "bias": 0.6117
+    },
+    "region:Hyogo": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Ishikawa": {
+     "n_scorable": 16,
+     "n_scored": 16,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Iwate": {
+     "n_scorable": 31,
+     "n_scored": 31,
+     "coverage": 1.0,
+     "mae": 0.0867,
+     "powder_score": 92.66,
+     "bias": 0.0286
+    },
+    "region:Kyoto": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Miyagi": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0847,
+     "powder_score": 86.05,
+     "bias": -0.0265
+    },
+    "region:Nagano": {
+     "n_scorable": 27,
+     "n_scored": 27,
+     "coverage": 1.0,
+     "mae": 0.0515,
+     "powder_score": 91.06,
+     "bias": 0.0515
+    },
+    "region:Niigata": {
+     "n_scorable": 36,
+     "n_scored": 36,
+     "coverage": 1.0,
+     "mae": 0.0022,
+     "powder_score": 99.54,
+     "bias": 0.0022
+    },
+    "region:Shimane": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tochigi": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0222,
+     "powder_score": 74.59,
+     "bias": 0.0222
+    },
+    "region:Tottori": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Toyama": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Yamagata": {
+     "n_scorable": 39,
+     "n_scored": 39,
+     "coverage": 1.0,
+     "mae": 0.0118,
+     "powder_score": 99.09,
+     "bias": 0.0118
+    }
+   },
+   "late": false
+  }
+ }
+}
