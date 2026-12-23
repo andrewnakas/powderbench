@@ -87,3 +87,25 @@ def test_negative_model_snowfall_is_read_as_zero():
     assert out["snowfall_in"].tolist()[:2] == [0.0, 2.0]
     assert pd.isna(out["snowfall_in"].iloc[2]) and out["snowfall_in"].iloc[3] == 0.0
     assert (out["snowfall_in"].dropna() >= 0).all()
+
+
+def test_regional_openmeteo_model_skips_stations_outside_its_domain(monkeypatch):
+    from types import SimpleNamespace
+
+    from powderbench import baselines
+
+    st = [SimpleNamespace(station_id="a", latitude=45.0, longitude=-111.0, state="MT"),
+          SimpleNamespace(station_id="ak", latitude=61.0, longitude=-149.0, state="AK")]
+    seen = {}
+
+    def fake(stations, start, end, model):
+        seen[model] = [s.station_id for s in stations]
+        return pd.DataFrame(columns=["station_id", "date", "snowfall_in"])
+
+    monkeypatch.setattr(baselines, "load_stations", lambda *a, **k: st)
+    monkeypatch.setattr(baselines.openmeteo, "forecast_daily_snowfall", fake)
+    monkeypatch.setattr(baselines, "_cumulative", lambda df, d: df)
+    lg = SimpleNamespace(name="x")
+    baselines.openmeteo_prediction(lg, date(2026, 12, 1), "ncep_hrrr_conus")
+    baselines.openmeteo_prediction(lg, date(2026, 12, 1), "ecmwf_ifs025")
+    assert seen == {"ncep_hrrr_conus": ["a"], "ecmwf_ifs025": ["a", "ak"]}
