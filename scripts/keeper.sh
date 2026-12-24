@@ -14,6 +14,11 @@ last_open=0
 SLOTS="1300:S 1630:N 2030:all"
 SLOT_GRACE_MIN=180
 
+# Scoring: resolve.yml's 16:00 cron is dropped too (the 11-30 one fired 12-01 06:29,
+# the 12-01 one 12-02 13:36), which held every leaderboard a day behind. From 16:10 UTC
+# on, start it here if no resolve run has been created since 16:00 today.
+RESOLVE_AFTER="1610"
+
 scrape_started() {  # scrape_started <hemisphere> <slot start, ISO UTC>
   gh run list -w scrape-resorts.yml --created ">=$2" -L 20 --json displayTitle \
     -q "[.[] | select(.displayTitle | endswith(\"[$1]\"))] | length" 2>/dev/null
@@ -40,6 +45,14 @@ while :; do
       sleep 20  # let the run appear in the listing before the next pass
     fi
   done
+  r_iso="${today}T${RESOLVE_AFTER:0:2}:${RESOLVE_AFTER:2:2}:00Z"
+  if [ "$now" -ge "$(date -u -d "$r_iso" +%s)" ]; then
+    n=$(gh run list -w resolve.yml --created ">=${today}T16:00:00Z" -L 5 --json databaseId -q 'length' 2>/dev/null)
+    if [ "${n:-}" = "0" ]; then  # empty = API error: try again next pass
+      gh workflow run resolve.yml && echo "$(date -u +%H:%MZ) resolve dispatched"
+      sleep 20  # let the run appear in the listing before the next pass
+    fi
+  fi
   [ $(( $(date +%s) + SLEEP_S )) -ge "$end" ] && break
   sleep "$SLEEP_S"
 done

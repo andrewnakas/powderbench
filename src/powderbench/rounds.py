@@ -237,9 +237,14 @@ def resolve_round(league: League, d: date, enforce_deadline: bool = True) -> dic
     return payload
 
 
-def resolve_matured(league: League | None = None) -> list[str]:
+def resolve_matured(league: League | None = None, failures: list[str] | None = None) -> list[str]:
     """Resolve every open round that has matured (all leagues by default).
-    Returns resolved round ids as '<league>/<date>'."""
+    Returns resolved round ids as '<league>/<date>'.
+
+    A round whose truth or scoring fails is logged, appended to `failures`
+    ('<league>/<date>: <error>') and left open for the next run; the other
+    rounds still resolve. Before this, one source outage (Frost 503 on
+    2026-12-01) stopped the run and lost every round it had already scored."""
     resolved = []
     for lg in [league] if league else load_leagues():
         rounds_root = data_dir() / "rounds" / lg.name
@@ -253,6 +258,14 @@ def resolve_matured(league: League | None = None) -> list[str]:
             if manifest.get("status") == "resolved":
                 continue
             d = date.fromisoformat(manifest["round_id"])
-            if resolve_round(lg, d):
-                resolved.append(f"{lg.name}/{manifest['round_id']}")
+            rid = f"{lg.name}/{manifest['round_id']}"
+            try:
+                ok = resolve_round(lg, d)
+            except Exception as exc:  # noqa: BLE001 - one source outage must not stop the others
+                log.exception("resolving %s failed; left open for the next run", rid)
+                if failures is not None:
+                    failures.append(f"{rid}: {type(exc).__name__}: {exc}")
+                continue
+            if ok:
+                resolved.append(rid)
     return resolved
