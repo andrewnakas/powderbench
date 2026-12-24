@@ -633,6 +633,65 @@
    },
    "late": false
   },
+  "deep-powder": {
+   "n_scorable": 45,
+   "n_scored": 45,
+   "coverage": 1.0,
+   "mae": 0.6752,
+   "rmse": 1.0305,
+   "bias": -0.4207,
+   "mae_by_horizon": {
+    "24": 0.7478,
+    "48": 0.5649,
+    "72": 0.713
+   },
+   "powder_score": 64.65,
+   "n_skill": 42,
+   "pinball": 0.2898,
+   "n_pinball": 45,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0,
+   "n_brier6": 15,
+   "tracks": {
+    "full": {
+     "n_scorable": 579,
+     "n_scored": 579,
+     "coverage": 1.0,
+     "mae": 1.0041,
+     "powder_score": 47.5,
+     "bias": -0.3718
+    },
+    "region:Finland": {
+     "n_scorable": 147,
+     "n_scored": 147,
+     "coverage": 1.0,
+     "mae": 0.553,
+     "powder_score": 13.43,
+     "bias": -0.0477
+    },
+    "region:Norway": {
+     "n_scorable": 291,
+     "n_scored": 291,
+     "coverage": 1.0,
+     "mae": 1.1358,
+     "powder_score": 51.74,
+     "bias": -0.3588
+    },
+    "region:Sweden": {
+     "n_scorable": 141,
+     "n_scored": 141,
+     "coverage": 1.0,
+     "mae": 1.2028,
+     "powder_score": 48.47,
+     "bias": -0.7364
+    }
+   },
+   "late": false,
+   "outage_pr": 1718
+  },
   "house-blend": {
    "n_scorable": 45,
    "n_scored": 45,
@@ -690,6 +749,65 @@
     }
    },
    "late": false
+  },
+  "open-powder-ml": {
+   "n_scorable": 45,
+   "n_scored": 45,
+   "coverage": 1.0,
+   "mae": 1.2854,
+   "rmse": 1.84,
+   "bias": -0.9732,
+   "mae_by_horizon": {
+    "24": 1.2518,
+    "48": 1.2115,
+    "72": 1.3929
+   },
+   "powder_score": 34.37,
+   "n_skill": 42,
+   "pinball": 0.5065,
+   "n_pinball": 45,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0005,
+   "n_brier6": 15,
+   "tracks": {
+    "full": {
+     "n_scorable": 579,
+     "n_scored": 579,
+     "coverage": 1.0,
+     "mae": 1.2822,
+     "powder_score": 33.04,
+     "bias": -0.1287
+    },
+    "region:Finland": {
+     "n_scorable": 147,
+     "n_scored": 147,
+     "coverage": 1.0,
+     "mae": 0.4965,
+     "powder_score": 22.28,
+     "bias": -0.3313
+    },
+    "region:Norway": {
+     "n_scorable": 291,
+     "n_scored": 291,
+     "coverage": 1.0,
+     "mae": 1.5718,
+     "powder_score": 33.21,
+     "bias": 0.3411
+    },
+    "region:Sweden": {
+     "n_scorable": 141,
+     "n_scored": 141,
+     "coverage": 1.0,
+     "mae": 1.5038,
+     "powder_score": 35.93,
+     "bias": -0.8869
+    }
+   },
+   "late": false,
+   "outage_pr": 1728
   }
  }
 }

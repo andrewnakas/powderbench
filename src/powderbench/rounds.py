@@ -11,10 +11,16 @@ the main branch (merge commit time, which GitHub sets and authors can't forge)
 before the cutoff. Late files are still scored but flagged and excluded from
 official leaderboard aggregation. The rule applies to baselines and house
 agents too (they're generated 2.5-9 h before the cutoff).
+
+One exception: auto-merge was down from 2026-12-02 to 2026-12-23, a fault on the
+benchmark's side. Files listed in data/outage_2026-12.csv count by the time
+GitHub received them in their pull request instead (see docs/RULES.md).
 """
 
 from __future__ import annotations
 
+import csv
+import hashlib
 import io
 import json
 import logging
@@ -157,6 +163,49 @@ def counted_version(path: Path, deadline: datetime) -> tuple[str | None, bool]:
     return None, True
 
 
+OUTAGE_FILE = "outage_2026-12.csv"
+
+
+def outage_receipt(league: League, d: date, path: Path, deadline: datetime) -> dict | None:
+    """The outage list's row for this submission, if GitHub received exactly
+    this file by the deadline. The hash ties the row to that version: a file
+    changed since then is late, as usual."""
+    listed = data_dir() / OUTAGE_FILE
+    if not listed.exists():
+        return None
+    with listed.open(newline="") as f:
+        for row in csv.DictReader(f):
+            if (row["league"], row["round"], row["team"]) != (league.name, d.isoformat(), path.stem):
+                continue
+            if datetime.fromisoformat(row["received_utc"]) > deadline:
+                return None
+            return row if hashlib.sha256(path.read_bytes()).hexdigest() == row["sha256"] else None
+    return None
+
+
+def score_submission(league: League, d: date, sub_path: Path, truth_d: pd.DataFrame, climo_pred: pd.DataFrame,
+                     stations: list, ids: list[str], deadline: datetime | None) -> dict:
+    """One team's entry in the round result. deadline None: not enforced."""
+    text, late, receipt = None, False, None
+    if deadline is not None:  # everyone, baselines and house agents included
+        text, late = counted_version(sub_path, deadline)
+        if late:
+            receipt = outage_receipt(league, d, sub_path, deadline)
+            late = receipt is None
+
+    def source():
+        return io.StringIO(text) if text is not None else sub_path
+
+    res = validate_submission(source(), league=league, round_stations=ids)
+    if not res.ok:
+        return {"invalid": True, "errors": res.errors}
+    metrics = scoring.score_tracks(pd.read_csv(source()), truth_d, climo_pred, stations)
+    metrics["late"] = late
+    if receipt:
+        metrics["outage_pr"] = int(receipt["pr"])
+    return metrics
+
+
 def round_station_ids(league: League, d: date) -> list[str]:
     """The round's station set: the manifest snapshot taken at open time
     (falls back to the live registry for rounds opened before snapshots)."""
@@ -187,21 +236,8 @@ def resolve_round(league: League, d: date, enforce_deadline: bool = True) -> dic
     deadline = league.cutoff_utc(d) + timedelta(minutes=GRACE_MINUTES)
     teams: dict[str, dict] = {}
     for sub_path in sorted(submissions_dir(league, d).glob("*.csv")):
-        team = sub_path.stem
-        text, late = None, False
-        if enforce_deadline:  # everyone, baselines and house agents included
-            text, late = counted_version(sub_path, deadline)
-
-        def source(text=text, sub_path=sub_path):
-            return io.StringIO(text) if text is not None else sub_path
-
-        res = validate_submission(source(), league=league, round_stations=ids)
-        if not res.ok:
-            teams[team] = {"invalid": True, "errors": res.errors}
-            continue
-        metrics = scoring.score_tracks(pd.read_csv(source()), truth_d, climo_pred, stations)
-        metrics["late"] = late
-        teams[team] = metrics
+        teams[sub_path.stem] = score_submission(
+            league, d, sub_path, truth_d, climo_pred, stations, ids, deadline if enforce_deadline else None)
 
     obs_ref = None
     try:
