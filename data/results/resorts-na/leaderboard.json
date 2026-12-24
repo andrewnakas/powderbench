@@ -40,6 +40,24 @@
    "rank": 2
   },
   {
+   "team": "deep-powder",
+   "is_baseline": false,
+   "is_house": false,
+   "rounds": 34,
+   "avg_coverage": 1.0,
+   "powder_score": 25.937,
+   "mae": 1.764,
+   "rmse": 3.328,
+   "bias": -1.3,
+   "pinball": 0.667,
+   "brier6": 0.05,
+   "swe_accuracy": null,
+   "density_accuracy": null,
+   "swe_rounds": 0,
+   "eligible": true,
+   "rank": 3
+  },
+  {
    "team": "baseline-consensus",
    "is_baseline": true,
    "is_house": false,
@@ -55,7 +73,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 3
+   "rank": 4
   },
   {
    "team": "baseline-icon",
@@ -73,7 +91,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 4
+   "rank": 5
   },
   {
    "team": "baseline-ecmwf",
@@ -91,7 +109,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 5
+   "rank": 6
   },
   {
    "team": "baseline-wpc",
@@ -109,7 +127,25 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 6
+   "rank": 7
+  },
+  {
+   "team": "open-powder-ensemble",
+   "is_baseline": false,
+   "is_house": false,
+   "rounds": 50,
+   "avg_coverage": 1.0,
+   "powder_score": 21.172,
+   "mae": 1.564,
+   "rmse": 3.368,
+   "bias": -0.79,
+   "pinball": 0.624,
+   "brier6": 0.048,
+   "swe_accuracy": null,
+   "density_accuracy": null,
+   "swe_rounds": 0,
+   "eligible": true,
+   "rank": 8
   },
   {
    "team": "baseline-aifs",
@@ -127,7 +163,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 7
+   "rank": 9
   },
   {
    "team": "baseline-nbm",
@@ -145,25 +181,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 8
-  },
-  {
-   "team": "deep-powder",
-   "is_baseline": false,
-   "is_house": false,
-   "rounds": 17,
-   "avg_coverage": 1.0,
-   "powder_score": 17.704,
-   "mae": 1.381,
-   "rmse": 2.765,
-   "bias": -0.936,
-   "pinball": 0.538,
-   "brier6": 0.044,
-   "swe_accuracy": null,
-   "density_accuracy": null,
-   "swe_rounds": 0,
-   "eligible": true,
-   "rank": 9
+   "rank": 10
   },
   {
    "team": "house-blend",
@@ -181,25 +199,25 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 10
+   "rank": 11
   },
   {
-   "team": "open-powder-ensemble",
+   "team": "open-powder-ml",
    "is_baseline": false,
    "is_house": false,
-   "rounds": 33,
+   "rounds": 50,
    "avg_coverage": 1.0,
-   "powder_score": 11.355,
-   "mae": 1.383,
-   "rmse": 3.333,
-   "bias": -0.628,
-   "pinball": 0.567,
-   "brier6": 0.043,
+   "powder_score": 5.785,
+   "mae": 1.665,
+   "rmse": 3.579,
+   "bias": -0.782,
+   "pinball": 0.643,
+   "brier6": 0.047,
    "swe_accuracy": null,
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 11
+   "rank": 12
   },
   {
    "team": "baseline-zeros",
@@ -217,7 +235,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 12
+   "rank": 13
   },
   {
    "team": "baseline-gem",
@@ -235,7 +253,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 13
+   "rank": 14
   },
   {
    "team": "baseline-climatology",
@@ -253,7 +271,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 14
+   "rank": 15
   },
   {
    "team": "baseline-gfs",
@@ -271,7 +289,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 15
+   "rank": 16
   },
   {
    "team": "baseline-openmeteo",
@@ -289,7 +307,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 16
+   "rank": 17
   },
   {
    "team": "baseline-ukmo",
@@ -303,24 +321,6 @@
    "bias": -1.065,
    "pinball": null,
    "brier6": null,
-   "swe_accuracy": null,
-   "density_accuracy": null,
-   "swe_rounds": 0,
-   "eligible": true,
-   "rank": 17
-  },
-  {
-   "team": "open-powder-ml",
-   "is_baseline": false,
-   "is_house": false,
-   "rounds": 33,
-   "avg_coverage": 1.0,
-   "powder_score": -10.439,
-   "mae": 1.486,
-   "rmse": 3.547,
-   "bias": -0.564,
-   "pinball": 0.584,
-   "brier6": 0.041,
    "swe_accuracy": null,
    "density_accuracy": null,
    "swe_rounds": 0,
@@ -349,14 +349,14 @@
    "team": "weihaoyang-codex",
    "is_baseline": false,
    "is_house": false,
-   "rounds": 1,
+   "rounds": 4,
    "avg_coverage": 1.0,
-   "powder_score": 18.66,
-   "mae": 1.766,
-   "rmse": 3.664,
-   "bias": -1.467,
-   "pinball": null,
-   "brier6": null,
+   "powder_score": 18.807,
+   "mae": 1.304,
+   "rmse": 2.727,
+   "bias": -0.964,
+   "pinball": 0.517,
+   "brier6": 0.044,
    "swe_accuracy": null,
    "density_accuracy": null,
    "swe_rounds": 0,
@@ -420,6 +420,24 @@
    "rank": 2
   },
   {
+   "team": "open-powder-ensemble",
+   "is_baseline": false,
+   "is_house": false,
+   "rounds": 30,
+   "avg_coverage": 1.0,
+   "powder_score": 31.417,
+   "mae": 1.543,
+   "rmse": 2.807,
+   "bias": -0.766,
+   "pinball": 0.584,
+   "brier6": 0.048,
+   "swe_accuracy": null,
+   "density_accuracy": null,
+   "swe_rounds": 0,
+   "eligible": true,
+   "rank": 3
+  },
+  {
    "team": "house-blend",
    "is_baseline": false,
    "is_house": true,
@@ -435,7 +453,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 3
+   "rank": 4
   },
   {
    "team": "baseline-nbm",
@@ -453,7 +471,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 4
+   "rank": 5
   },
   {
    "team": "baseline-consensus",
@@ -471,7 +489,43 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 5
+   "rank": 6
+  },
+  {
+   "team": "open-powder-ml",
+   "is_baseline": false,
+   "is_house": false,
+   "rounds": 30,
+   "avg_coverage": 1.0,
+   "powder_score": 25.004,
+   "mae": 1.634,
+   "rmse": 3.05,
+   "bias": -0.779,
+   "pinball": 0.607,
+   "brier6": 0.049,
+   "swe_accuracy": null,
+   "density_accuracy": null,
+   "swe_rounds": 0,
+   "eligible": true,
+   "rank": 7
+  },
+  {
+   "team": "deep-powder",
+   "is_baseline": false,
+   "is_house": false,
+   "rounds": 30,
+   "avg_coverage": 1.0,
+   "powder_score": 24.965,
+   "mae": 1.716,
+   "rmse": 3.179,
+   "bias": -1.244,
+   "pinball": 0.641,
+   "brier6": 0.048,
+   "swe_accuracy": null,
+   "density_accuracy": null,
+   "swe_rounds": 0,
+   "eligible": true,
+   "rank": 8
   },
   {
    "team": "baseline-wpc",
@@ -489,7 +543,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 6
+   "rank": 9
   },
   {
    "team": "baseline-icon",
@@ -507,7 +561,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 7
+   "rank": 10
   },
   {
    "team": "baseline-aifs",
@@ -525,25 +579,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 8
-  },
-  {
-   "team": "open-powder-ensemble",
-   "is_baseline": false,
-   "is_house": false,
-   "rounds": 13,
-   "avg_coverage": 1.0,
-   "powder_score": 19.893,
-   "mae": 1.057,
-   "rmse": 1.988,
-   "bias": -0.322,
-   "pinball": 0.389,
-   "brier6": 0.037,
-   "swe_accuracy": null,
-   "density_accuracy": null,
-   "swe_rounds": 0,
-   "eligible": true,
-   "rank": 9
+   "rank": 11
   },
   {
    "team": "baseline-ecmwf",
@@ -561,7 +597,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 10
+   "rank": 12
   },
   {
    "team": "baseline-gfs",
@@ -579,25 +615,7 @@
    "density_accuracy": null,
    "swe_rounds": 0,
    "eligible": true,
-   "rank": 11
-  },
-  {
-   "team": "deep-powder",
-   "is_baseline": false,
-   "is_house": false,
-   "rounds": 13,
-   "avg_coverage": 1.0,
-   "powder_score": 12.928,
-   "mae": 1.153,
-   "rmse": 2.249,
-   "bias": -0.696,
-   "pinball": 0.438,
-   "brier6": 0.036,
-   "swe_accuracy": null,
-   "density_accuracy": null,
-   "swe_rounds": 0,
-   "eligible": true,
-   "rank": 12
+   "rank": 13
   },
   {
    "team": "baseline-gem",
@@ -611,24 +629,6 @@
    "bias": -0.878,
    "pinball": null,
    "brier6": null,
-   "swe_accuracy": null,
-   "density_accuracy": null,
-   "swe_rounds": 0,
-   "eligible": true,
-   "rank": 13
-  },
-  {
-   "team": "open-powder-ml",
-   "is_baseline": false,
-   "is_house": false,
-   "rounds": 13,
-   "avg_coverage": 1.0,
-   "powder_score": 8.955,
-   "mae": 1.142,
-   "rmse": 2.276,
-   "bias": -0.221,
-   "pinball": 0.409,
-   "brier6": 0.038,
    "swe_accuracy": null,
    "density_accuracy": null,
    "swe_rounds": 0,
@@ -729,14 +729,14 @@
    "team": "weihaoyang-codex",
    "is_baseline": false,
    "is_house": false,
-   "rounds": 1,
+   "rounds": 4,
    "avg_coverage": 1.0,
-   "powder_score": 18.66,
-   "mae": 1.766,
-   "rmse": 3.664,
-   "bias": -1.467,
-   "pinball": null,
-   "brier6": null,
+   "powder_score": 18.807,
+   "mae": 1.304,
+   "rmse": 2.727,
+   "bias": -0.964,
+   "pinball": 0.517,
+   "brier6": 0.044,
    "swe_accuracy": null,
    "density_accuracy": null,
    "swe_rounds": 0,
@@ -836,15 +836,15 @@
      "is_house": true
     },
     {
-     "team": "house-blend",
-     "powder_score": 34.629,
+     "team": "open-powder-ensemble",
+     "powder_score": 38.069,
      "is_baseline": false,
-     "is_house": true
+     "is_house": false
     },
     {
-     "team": "baseline-nbm",
-     "powder_score": 33.108,
-     "is_baseline": true,
+     "team": "open-powder-ml",
+     "powder_score": 35.445,
+     "is_baseline": false,
      "is_house": false
     }
    ]
@@ -887,24 +887,6 @@
  "tracks": {
   "region:Northern Michigan": [
    {
-    "team": "deep-powder",
-    "is_baseline": false,
-    "is_house": false,
-    "rounds": 17,
-    "avg_coverage": 1.0,
-    "powder_score": 91.825,
-    "mae": 0.038,
-    "rmse": null,
-    "bias": -0.036,
-    "pinball": null,
-    "brier6": null,
-    "swe_accuracy": null,
-    "density_accuracy": null,
-    "swe_rounds": 0,
-    "eligible": true,
-    "rank": 1
-   },
-   {
     "team": "baseline-zeros",
     "is_baseline": true,
     "is_house": false,
@@ -914,6 +896,24 @@
     "mae": 0.158,
     "rmse": null,
     "bias": -0.158,
+    "pinball": null,
+    "brier6": null,
+    "swe_accuracy": null,
+    "density_accuracy": null,
+    "swe_rounds": 0,
+    "eligible": true,
+    "rank": 1
+   },
+   {
+    "team": "deep-powder",
+    "is_baseline": false,
+    "is_house": false,
+    "rounds": 34,
+    "avg_coverage": 1.0,
+    "powder_score": 71.254,
+    "mae": 0.187,
+    "rmse": null,
+    "bias": 0.011,
     "pinball": null,
     "brier6": null,
     "swe_accuracy": null,
@@ -1103,6 +1103,42 @@
     "rank": 12
    },
    {
+    "team": "open-powder-ensemble",
+    "is_baseline": false,
+    "is_house": false,
+    "rounds": 50,
+    "avg_coverage": 1.0,
+    "powder_score": -250.437,
+    "mae": 0.153,
+    "rmse": null,
+    "bias": 0.02,
+    "pinball": null,
+    "brier6": null,
+    "swe_accuracy": null,
+    "density_accuracy": null,
+    "swe_rounds": 0,
+    "eligible": true,
+    "rank": 13
+   },
+   {
+    "team": "open-powder-ml",
+    "is_baseline": false,
+    "is_house": false,
+    "rounds": 50,
+    "avg_coverage": 1.0,
+    "powder_score": -259.194,
+    "mae": 0.161,
+    "rmse": null,
+    "bias": 0.054,
+    "pinball": null,
+    "brier6": null,
+    "swe_accuracy": null,
+    "density_accuracy": null,
+    "swe_rounds": 0,
+    "eligible": true,
+    "rank": 14
+   },
+   {
     "team": "baseline-nbm",
     "is_baseline": true,
     "is_house": false,
@@ -1118,7 +1154,7 @@
     "density_accuracy": null,
     "swe_rounds": 0,
     "eligible": true,
-    "rank": 13
+    "rank": 15
    },
    {
     "team": "baseline-gem",
@@ -1136,25 +1172,7 @@
     "density_accuracy": null,
     "swe_rounds": 0,
     "eligible": true,
-    "rank": 14
-   },
-   {
-    "team": "open-powder-ensemble",
-    "is_baseline": false,
-    "is_house": false,
-    "rounds": 33,
-    "avg_coverage": 1.0,
-    "powder_score": -477.6,
-    "mae": 0.07,
-    "rmse": null,
-    "bias": 0.001,
-    "pinball": null,
-    "brier6": null,
-    "swe_accuracy": null,
-    "density_accuracy": null,
-    "swe_rounds": 0,
-    "eligible": true,
-    "rank": 15
+    "rank": 16
    },
    {
     "team": "baseline-wpc",
@@ -1166,24 +1184,6 @@
     "mae": 0.191,
     "rmse": null,
     "bias": 0.073,
-    "pinball": null,
-    "brier6": null,
-    "swe_accuracy": null,
-    "density_accuracy": null,
-    "swe_rounds": 0,
-    "eligible": true,
-    "rank": 16
-   },
-   {
-    "team": "open-powder-ml",
-    "is_baseline": false,
-    "is_house": false,
-    "rounds": 33,
-    "avg_coverage": 1.0,
-    "powder_score": -490.621,
-    "mae": 0.079,
-    "rmse": null,
-    "bias": 0.022,
     "pinball": null,
     "brier6": null,
     "swe_accuracy": null,
@@ -1232,12 +1232,12 @@
     "team": "weihaoyang-codex",
     "is_baseline": false,
     "is_house": false,
-    "rounds": 1,
+    "rounds": 4,
     "avg_coverage": 1.0,
-    "powder_score": 100.0,
-    "mae": 0.0,
+    "powder_score": 93.465,
+    "mae": 0.024,
     "rmse": null,
-    "bias": 0.0,
+    "bias": 0.024,
     "pinball": null,
     "brier6": null,
     "swe_accuracy": null,

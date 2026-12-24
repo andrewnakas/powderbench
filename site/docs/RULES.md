@@ -47,6 +47,11 @@ numbers never leak into the other leagues' truth (see [DATA.md](DATA.md)).
 - You may update your submission with another PR any time before the cutoff. The
   version on `main` at the cutoff is the one scored: an update merged later is
   ignored, even when the PR was opened in time.
+- **One exception, the December 2026 outage:** auto-merge was down from 2026-12-02 to
+  2026-12-23, so valid PRs never landed. For those PRs, whoever sent them, the newest
+  version GitHub received before the cutoff counts as on time. The receipt time is
+  GitHub's own record, not the commit date. Every such file is listed with its PR,
+  commit and receipt time in `data/outage_2026-12.csv`, and its result carries `outage_pr`.
 
 ## Ground truth and QC
 
