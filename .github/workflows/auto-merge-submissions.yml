@@ -109,7 +109,17 @@ jobs:
           fi
 
           gh pr review "$PR" --approve --body "Valid \`$TEAM\` submission ✅" || true
-          gh pr merge "$PR" --squash \
-            --subject "Submission: $TEAM ($(echo $ROUNDS | xargs))" \
-            || review "validation passed but the merge failed (conflict with main? rebase your branch and push again)"
+          # GitHub's API fails now and then (a 502 left #2187 open), so try a few times.
+          # --match-head-commit: only the version checked above can merge.
+          for i in 1 2 3 4 5; do
+            gh pr merge "$PR" --squash --match-head-commit "$HEAD_SHA" \
+              --subject "Submission: $TEAM ($(echo $ROUNDS | xargs))" && break
+            STATE=$(gh pr view "$PR" --json state,mergeable --jq '.state + " " + .mergeable' || echo unknown)
+            case "$STATE" in
+              MERGED*) break ;;  # it went through although the reply was an error
+              *CONFLICTING) review "validation passed but it conflicts with main: rebase your branch and push again" ;;
+            esac
+            [ "$i" -lt 5 ] || review "validation passed but GitHub could not merge it after 5 tries ($STATE)"
+            sleep $((i * 15))
+          done
           gh pr comment "$PR" --body "✅ **Merged automatically.** \`$TEAM\` is in for$(echo "$ROUNDS" | tr ' ' '\n' | sort -u | tr '\n' ' ')— on time iff this merge beat the round cutoff (the resolver checks the merge timestamp). Scores land when the round resolves. 🏔" || true
